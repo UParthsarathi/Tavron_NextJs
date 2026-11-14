@@ -1,5 +1,5 @@
 import { notFound } from "next/navigation";
-import { NewsBand, NewsMeta, NewsRow, s } from "@/components/News";
+import { NewsBand, NewsCard, NewsMeta, s } from "@/components/News";
 import { Site } from "@/components/Site";
 import { formatDate, getNews, getNewsItem } from "@/lib/news";
 import { SITE } from "@/lib/site";
@@ -88,7 +88,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
         {others.length > 0 && (
           <section className={`${s.wrap} ${s.more}`} aria-labelledby="more">
             <h2 className={s.moreTitle} id="more">More news</h2>
-            <div className={s.moreItems}>{others.map((n) => <NewsRow key={n.slug} item={n} />)}</div>
+            <div className={s.cards}>{others.map((n) => <NewsCard key={n.slug} item={n} />)}</div>
           </section>
         )}
 

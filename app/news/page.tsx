@@ -1,11 +1,13 @@
-import { NewsBand, NewsRow, s } from "@/components/News";
+import { NewsBand, NewsCard, NewsLine, s } from "@/components/News";
 import { Site } from "@/components/Site";
-import { getNews } from "@/lib/news";
+import { formatDate, getNews } from "@/lib/news";
 import { SITE } from "@/lib/site";
 
 export default async function Page() {
   const news = await getNews();
-  const years = [...new Set(news.map((n) => n.date.slice(0, 4)))];
+  // the three newest as cards, then everything older as one line each, under its month
+  const older = news.slice(3);
+  const months = [...new Set(older.map((n) => n.date.slice(0, 7)))];
   return (
     <Site
       title="News | Tavron Engineers"
@@ -16,7 +18,7 @@ export default async function Page() {
     >
       <link rel="alternate" type="application/rss+xml" title="Tavron Engineers news" href={`${SITE}news/rss.xml`} />
       <main id="main" className={s.page}>
-        <header className={`${s.wrap} ${s.hero}`}>
+        <header className={`${s.wrap} ${s.head}`}>
           <ol className={s.crumb}>
             <li><a href="index.html">Home</a></li>
             <li aria-current="page">News</li>
@@ -26,14 +28,17 @@ export default async function Page() {
         </header>
 
         <div className={s.wrap}>
-          {years.map((year, y) => (
-            <section className={s.year} key={year} aria-labelledby={`y${year}`}>
-              <h2 className={s.yearNum} id={`y${year}`}>{year}</h2>
-              <div className={s.yearItems}>
-                {news.filter((n) => n.date.startsWith(year)).map((item, i) => (
-                  <NewsRow key={item.slug} item={item} lead={y === 0 && i === 0} />
-                ))}
-              </div>
+          {news.length > 0 && (
+            <div className={s.cards}>
+              {news.slice(0, 3).map((item, i) => <NewsCard key={item.slug} item={item} eager={i === 0} />)}
+            </div>
+          )}
+          {months.map((month) => (
+            <section className={s.month} key={month} aria-labelledby={`m${month}`}>
+              <h2 className={s.monthName} id={`m${month}`}>{formatDate(month)}</h2>
+              <ul className={s.lines}>
+                {older.filter((n) => n.date.slice(0, 7) === month).map((item) => <NewsLine key={item.slug} item={item} />)}
+              </ul>
             </section>
           ))}
           {news.length === 0 && <p className={s.lede}>There's no news yet. Follow us on LinkedIn for updates from the factory.</p>}

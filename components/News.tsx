@@ -3,6 +3,15 @@ import s from "./News.module.css";
 
 export { s };
 
+const MON = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split(" ");
+
+/** "2026-11-05" → "05 Nov", "2022-03" → "Mar", "2023" → "2023"; with the year: "05 Nov 2026" */
+function shortDate(date: string, year = false) {
+  const [y, m, d] = date.split("-");
+  if (!m) return y;
+  return [d, MON[Number(m) - 1], year && y].filter(Boolean).join(" ");
+}
+
 /** the item's type, in its colour, and its date */
 export function NewsMeta({ item }: { item: NewsItem }) {
   return (
@@ -13,13 +22,50 @@ export function NewsMeta({ item }: { item: NewsItem }) {
   );
 }
 
-/** a compact row: photo, meta and title, the whole row a link to the item */
-export function NewsRow({ item, lead = false }: { item: NewsItem; lead?: boolean }) {
+/** one of the newest items: a small photo at the side (or a plain block of the same size), then date
+    and type, title and summary; the whole card a link to the item */
+export function NewsCard({ item, eager = false }: { item: NewsItem; eager?: boolean }) {
   return (
-    <article className={lead ? `${s.row} ${s.lead}` : s.row} data-type={item.type.toLowerCase()}>
+    <article className={s.card} data-type={item.type.toLowerCase()}>
+      {item.image ? (
+        <figure className={`${s.cardPhoto} tv-num`}>
+          <img src={item.image.src} width={item.image.width} height={item.image.height} loading={eager ? undefined : "lazy"} alt={item.image.alt} />
+        </figure>
+      ) : (
+        <div className={s.cardPhoto} />
+      )}
+      <div className={s.cardText}>
+        <p className={`${s.meta} ${s.cardMeta}`}>
+          <time dateTime={item.date}>{shortDate(item.date, true)}</time>
+          <span className={s.tag}>{item.type}</span>
+        </p>
+        <h3 className={s.cardTitle}><a href={`news/${item.slug}`}>{item.title}</a></h3>
+        <p className={s.cardSummary}>{item.summary}</p>
+      </div>
+    </article>
+  );
+}
+
+/** an older item: one line of date, type and title, the whole line a link to the item */
+export function NewsLine({ item }: { item: NewsItem }) {
+  return (
+    <li className={s.line} data-type={item.type.toLowerCase()}>
+      <a href={`news/${item.slug}`}>
+        <time className={s.lineDate} dateTime={item.date}>{shortDate(item.date)}</time>
+        <span className={s.tag}>{item.type}</span>
+        <span className={s.lineTitle}>{item.title}</span>
+      </a>
+    </li>
+  );
+}
+
+/** a card for the home page: photo, meta, title and summary, the whole card a link to the item */
+export function NewsRow({ item }: { item: NewsItem }) {
+  return (
+    <article className={s.row} data-type={item.type.toLowerCase()}>
       {item.image && (
         <figure className={`${s.rowPhoto} tv-num`}>
-          <img src={item.image.src} width={item.image.width} height={item.image.height} loading={lead ? undefined : "lazy"} alt={item.image.alt} />
+          <img src={item.image.src} width={item.image.width} height={item.image.height} loading="lazy" alt={item.image.alt} />
         </figure>
       )}
       <div className={s.rowText}>

@@ -1,6 +1,6 @@
 /* Videos: neutral and quiet. White page, near-black type, neutral greys; the videos are the only
-   colour. Thumbnails are shown about the size YouTube makes them (480px), so they stay sharp, and
-   a video plays in a player over the page.
+   colour. Small thumbnails, six to a row, so months of videos stay easy to scan; a video plays in
+   a player over the page.
    Every rule starts with .page or .dialog: two classes outrank the global ".tv h2", ".tv p" and ".tv a". */
 
 .page {
@@ -17,13 +17,15 @@
 .page a:focus-visible { outline: 2px solid var(--text); outline-offset: 4px; border-radius: 6px; }
 
 /* ---- head ---- */
-.page .hero { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 20px 40px; padding-top: 140px; padding-bottom: 56px; }
-.page .crumb { list-style: none; display: flex; gap: 6px; margin: 0 0 32px; padding: 0; font-size: 14px; color: var(--soft); }
+/* the title and its line of text side by side, just under the fixed site header */
+.page .hero { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 8px 40px; padding-top: 92px; padding-bottom: 24px; }
+.page .hero > div { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 20px; }
+.page .crumb { flex-basis: 100%; list-style: none; display: flex; gap: 6px; margin: 0 0 6px; padding: 0; font-size: 14px; color: var(--soft); }
 .page .crumb li + li::before { content: "/"; margin-right: 6px; color: rgba(0, 0, 0, .2); }
 .page .crumb a { color: var(--soft); }
 .page .crumb a:hover { color: var(--text); }
-.page .title { font: 600 clamp(2.8rem, 1.5rem + 4vw, 5rem)/1 var(--f-display); letter-spacing: -.045em; color: var(--text); margin: 0 0 16px; }
-.page .lede { font-size: 1.25rem; line-height: 1.5; color: var(--soft); margin: 0; }
+.page .title { font: 600 clamp(1.85rem, 3.3vw, 2.5rem)/1.1 var(--f-display); letter-spacing: -.03em; color: var(--text); margin: 0; }
+.page .lede { font-size: 1.05rem; line-height: 1.5; color: var(--soft); margin: 0; }
 .page .channel {
   display: inline-flex; align-items: center; gap: 8px; padding-bottom: 3px;
   font-size: 15px; font-weight: 600; color: var(--text);
@@ -33,10 +35,10 @@
 .page .channel svg { width: 11px; height: 11px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; }
 
 /* ---- the gallery ---- */
-.page .grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 52px 28px; }
+.page .grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 16px 14px; }
 .page .card { display: block; color: var(--text); }
 .page .card:hover { color: var(--text); }
-.page .thumb { position: relative; display: block; aspect-ratio: 16 / 9; overflow: hidden; isolation: isolate; border-radius: 14px; background: var(--ground); }
+.page .thumb { position: relative; display: block; aspect-ratio: 16 / 9; overflow: hidden; isolation: isolate; border-radius: 8px; background: var(--ground); }
 .page .media { position: absolute; inset: 0; display: block; transition: transform .6s var(--ease); }
 .page .card:hover .media { transform: scale(1.035); }
 /* hqdefault is 4:3 with the video letterboxed in it; cover crops the bars away */
@@ -47,21 +49,24 @@
 .page .strip { position: absolute; top: 0; bottom: 0; left: 50%; aspect-ratio: 9 / 16; overflow: hidden; transform: translateX(-50%); box-shadow: 0 0 40px rgba(0, 0, 0, .25); }
 .page .strip img { position: absolute; left: 50%; top: 50%; height: 133.4%; width: auto; max-width: none; transform: translate(-50%, -50%); }
 .page .badge {
-  position: absolute; right: 12px; bottom: 12px; display: inline-flex; /* right: the videos carry their maker's name bottom-left */ align-items: center; gap: 7px;
-  padding: 6px 11px 6px 10px; border-radius: 999px;
+  position: absolute; right: 6px; bottom: 6px; display: inline-flex; /* right: the videos carry their maker's name bottom-left */ align-items: center; gap: 4px;
+  padding: 3px 6px 3px 5px; border-radius: 999px;
   background: rgba(255, 255, 255, .86); -webkit-backdrop-filter: blur(12px) saturate(1.4); backdrop-filter: blur(12px) saturate(1.4);
-  font: 600 12.5px/1 var(--f-body); color: var(--text); font-variant-numeric: tabular-nums;
+  font: 600 11px/1 var(--f-body); color: var(--text); font-variant-numeric: tabular-nums;
 }
-.page .badge svg { width: 8px; height: 10px; fill: currentColor; }
-.page .cardTitle { font: 600 1.15rem/1.3 var(--f-display); letter-spacing: -.015em; color: var(--text); margin: 18px 0 4px; }
-.page .cardMeta { display: block; font-size: 14px; color: var(--soft); }
+.page .badge svg { width: 6px; height: 8px; fill: currentColor; }
+.page .cardTitle {
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+  font: 600 .84rem/1.4 var(--f-display); letter-spacing: -.01em; color: var(--text); margin: 8px 0 1px;
+}
+.page .cardMeta { display: block; font-size: 12px; color: var(--soft); }
 .page .empty { margin: 0; padding: 24px 0 48px; font-size: 1.1rem; color: var(--soft); }
 .page .empty a { color: var(--text); text-decoration: underline; text-underline-offset: 3px; }
 
 /* ---- closing ---- */
 .page .end {
   display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 28px 56px; align-items: center;
-  margin: 120px 0 120px; padding: clamp(32px, 5vw, 64px); border-radius: 28px; background: var(--ground);
+  margin: 72px 0 72px; padding: clamp(32px, 5vw, 64px); border-radius: 28px; background: var(--ground);
 }
 .page .endTitle { font: 600 clamp(1.6rem, 1.2rem + 1.1vw, 2.2rem)/1.15 var(--f-display); letter-spacing: -.03em; color: var(--text); margin: 0; }
 .page .endText { margin: 12px 0 0; font-size: 1.05rem; line-height: 1.6; color: var(--soft); max-width: 52ch; }
@@ -95,13 +100,19 @@
   .page .media { transition: none; }
   .page .card:hover .media { transform: none; }
 }
+@media (max-width: 1200px) {
+  .page .grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
 @media (max-width: 1000px) {
-  .page .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .page .end { grid-template-columns: minmax(0, 1fr); }
   .page .endActions { justify-content: flex-start; }
 }
 @media (max-width: 620px) {
-  .page .hero { padding-top: 112px; padding-bottom: 40px; }
-  .page .grid { grid-template-columns: minmax(0, 1fr); gap: 40px; }
-  .page .end { margin: 80px 0 88px; border-radius: 22px; }
+  .page .hero { padding-top: 84px; padding-bottom: 20px; }
+  .page .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px 10px; }
+  .page .end { margin: 56px 0 56px; border-radius: 22px; }
+}
+/* the narrowest phones: two to a row, so a title still reads */
+@media (max-width: 360px) {
+  .page .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }

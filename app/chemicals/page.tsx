@@ -24,10 +24,15 @@ export default function Page() {
       sources={[
         ["NPTEL (IITs and IISc): Chemical Engineering Design II, module 3, Design of evaporator", "https://archive.nptel.ac.in/content/storage2/courses/103103027/pdf/mod3.pdf"],
         ["Northwestern University, Process Design Open Textbook: Materials of construction", "https://processdesign.mccormick.northwestern.edu/index.php/Materials_of_construction"],
+        ["Northwestern University, Process Design Open Textbook: Reactors", "https://processdesign.mccormick.northwestern.edu/index.php/Reactors"],
       ]}
       faq={[
         ["Which evaporator suits my solution?", "It turns on throughput, viscosity and how it rises as you concentrate, heat sensitivity, corrosiveness, fouling and foaming. Falling film suits thin, heat-sensitive and scale-forming solutions; rising film, viscous and fouling ones; forced circulation, viscous liquids with suspended solids, and caustic, brine and corrosive solutions."],
         ["How much steam will an evaporator use?", "A single effect evaporates about 0.8 kg of water per kg of steam; n effects about 0.8n kg. Each effect adds pumps, pipes and valves, so the number of effects is a trade between steam and equipment cost. Thermal or mechanical vapour recompression cuts steam further."],
+        ["Forward feed or backward feed?", "Forward feed is the usual arrangement: the liquid moves from effect to effect without pumps, and the thickest liquid meets the lowest temperature, which protects a product that heat would damage. Backward feed sends the thickest liquid to the hottest effect, where it flows more easily, so it suits viscous products; it needs a pump between every pair of effects."],
+        ["Why does a concentrated solution need more heating surface?", "Because it boils hotter than water at the same pressure. This boiling point elevation eats into the temperature difference that drives the evaporator, so it has to be allowed for when the heating surface is sized."],
+        ["Jacket, coil or external heat exchanger?", "A jacket, as long as it gives enough heat transfer area. If it doesn't, a coil inside the vessel adds area, at the cost of volume, or the liquid can be pumped through a heat exchanger outside and back."],
+        ["Which agitator suits a viscous batch?", "Paddle, anchor and helical ribbon agitators are used for the more viscous liquids. Propellers and pitched-blade turbines are for bulk mixing of thinner ones, and flat-bladed turbines for work that needs turbulence."],
         ["Which materials do you build chemical equipment in?", "SS 304 and SS 316 as standard. Evaporator calandria shells, thermal vapour recompressors and dryer cyclones are also made in carbon steel."],
         ["Can you build jacketed reactors to a design code?", "Yes. Tanks and reactors are designed to ASME, or to another code on request, with laser-welded dimple, limpet or conventional jackets."],
         ["Which chemicals can your pumps handle?", "Our SS centrifugal pumps are used for acids, alkalis, cellulose and starch solutions, yeast and dyes, from 500 to 1,00,000 LPH."],
@@ -97,6 +102,64 @@ export default function Page() {
               </dd>
             </div>
           </dl>
+        </div>
+      </section>
+
+      <section className={s.section} aria-labelledby="feed">
+        <div className={`${s.wrap} ${s.split}`}>
+          <div>
+            <h2 className={s.h2} id="feed">How the effects are fed</h2>
+            <p className={s.note}>
+              In a multiple-effect evaporator the steam always enters the first, hottest effect. Which way the liquid travels is a
+              separate choice, and it decides where the thickest liquid meets the most heat.<Ref n={1} />
+            </p>
+            <p className={s.how}>
+              A concentrated solution also boils hotter than water at the same pressure. This boiling point elevation cuts the
+              temperature difference that drives each effect, so it has to be known before the heating surface is sized.<Ref n={1} /> Tell
+              us the solution&apos;s concentration going in and coming out.
+            </p>
+          </div>
+          <table className={s.table}>
+            <thead>
+              <tr><th scope="col">Feed</th><th scope="col">How the liquid travels</th><th scope="col">When it&apos;s used</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Forward</th><td>In at the first effect and on with the vapour; it moves to each lower pressure without a pump</td><td>The usual arrangement, and the one for a product that would degrade if it met high temperature when concentrated</td></tr>
+              <tr><th scope="row">Backward</th><td>In at the last, coldest effect and pumped back to the first, with a pump between each pair</td><td>Viscous products: the thickest liquid is in the hottest effect, where it flows and takes heat more easily</td></tr>
+              <tr><th scope="row">Mixed</th><td>In at a middle effect, forward to the last, then pumped back to the first effects to finish</td><td>Does without some of the pumps that backward feed needs</td></tr>
+              <tr><th scope="row">Parallel</th><td>Fresh feed into every effect, and product out of every effect</td><td>A saturated feed that gives a slurry of solids: crystallising evaporators</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section className={s.section} aria-labelledby="reactor">
+        <div className={`${s.wrap} ${s.split}`}>
+          <div>
+            <h2 className={s.h2} id="reactor">Heating, cooling and stirring a batch</h2>
+            <p className={s.note}>
+              A stirred vessel is heated and cooled to keep the whole batch at one temperature, with no hot or cold spots.<Ref n={3} /> Two
+              choices follow: how the heat gets in and out, and which agitator moves the liquid.
+            </p>
+            <p className={s.how}>
+              Ours: <a href="dimpleJacket.html">jacketed tanks and reactors</a> with a laser-welded dimple, limpet or conventional
+              jacket, and agitators on geared motors.
+            </p>
+          </div>
+          <table className={s.table}>
+            <tbody>
+              <tr className={s.group}><th scope="rowgroup" colSpan={2}>Getting heat in and out</th></tr>
+              <tr><th scope="row">Jacket</th><td>The first choice, as long as it gives enough heat transfer area<Ref n={3} /></td></tr>
+              <tr><th scope="row">Coil inside the vessel</th><td>Where the jacket&apos;s area falls short; it takes up volume and adds cost<Ref n={3} /></td></tr>
+              <tr><th scope="row">Heat exchanger outside</th><td>The liquid is pumped through it and back, so it can be sized independently of the vessel<Ref n={3} /></td></tr>
+              <tr><th scope="row">Steam straight into the batch</th><td>Only if the batch can take the extra water; that steam can&apos;t be recovered<Ref n={3} /></td></tr>
+              <tr className={s.group}><th scope="rowgroup" colSpan={2}>Choosing the agitator</th></tr>
+              <tr><th scope="row">Propeller, pitched-blade turbine</th><td>Bulk mixing<Ref n={3} /></td></tr>
+              <tr><th scope="row">Flat-bladed turbine</th><td>Processes controlled by turbulent mixing<Ref n={3} /></td></tr>
+              <tr><th scope="row">Paddle, anchor, helical ribbon</th><td>More viscous liquids<Ref n={3} /></td></tr>
+              <tr><th scope="row">Baffles</th><td>About a tenth of the tank&apos;s diameter wide, set off the wall by about a twentieth<Ref n={3} /></td></tr>
+            </tbody>
+          </table>
         </div>
       </section>
 

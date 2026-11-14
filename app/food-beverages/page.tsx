@@ -27,6 +27,7 @@ export default function Page() {
         ["NIFTEM, PM FME scheme: Processing of Ready to Eat Products", "https://niftem.ac.in/newsite/pmfme/wp-content/uploads/2022/07/rteprocessing.pdf"],
         ["US FDA, 21 CFR 114.3: definitions of acid and acidified foods", "https://www.ecfr.gov/current/title-21/section-114.3"],
         ["US FDA, 21 CFR 113.3: definitions of low-acid foods and aseptic processing", "https://www.ecfr.gov/current/title-21/section-113.3"],
+        ["US FDA: Guidance for Industry, Juice HACCP Hazards and Controls Guidance, first edition", "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/guidance-industry-juice-hazard-analysis-critical-control-point-hazards-and-controls-guidance-first"],
       ]}
       clients={{
         title: "Food and beverage brands we work with",
@@ -39,6 +40,8 @@ export default function Page() {
       faq={[
         ["Does my product need a retort?", "Only if it is low-acid, above pH 4.6, and has to keep without a fridge: retorting is for low-acid foods in sealed containers. An acid product can be hot filled or aseptically packed instead. Measure your finished product's pH first; it decides the route."],
         ["What's the difference between juice, nectar and a fruit drink?", "How much fruit is in it. Under FSSAI, a fruit juice is all juice; a nectar needs at least 20 to 40% juice, depending on the fruit; a fruit drink or ready-to-serve beverage needs at least 10%, or 5% for lime and lemon."],
+        ["What temperature pasteurises fruit juice?", "FSSAI doesn't fix one. The US FDA's juice guidance cites 71.1 °C for 3 seconds as a validated process for fruit juice at pH 4.0 or below, and recommends 71.1 °C for 6 seconds for apple juice, which has a hardier target organism. Have your own process checked for your juice and its pH."],
+        ["What is a hot fill and hold process?", "The juice is heated, filled hot and held hot in the pack before cooling, so the pack is treated with the product. The process the FDA's guidance describes as typical for shelf-stable juice heats to 90 °C for 2 seconds, fills at 85 °C and holds for 1 minute."],
         ["How long does a UHT, aseptically packed product keep?", "Up to about 6 months, when it is UHT-treated and then packed aseptically."],
         ["Can your sterilizer handle pouches and plastic bottles?", "Yes. It works with steam and water spray, for cans, bowls, pouches and trays of metal, glass, foil, plastic film or paperboard, and controls the pressure with air so the containers keep their shape. Models are static, oscillating or rotary."],
         ["Which pasteurizer suits juice?", "HTST plate pasteurizers handle milk, juice and other liquids from 50 to 30,000 LPH. Tubular pasteurizers, from 250 LPH, are used for juice heating, milk heating and liquid egg."],
@@ -109,6 +112,40 @@ export default function Page() {
               </dd>
             </div>
           </dl>
+        </div>
+      </section>
+
+      <section className={s.section} aria-labelledby="numbers">
+        <div className={`${s.wrap} ${s.split}`}>
+          <div>
+            <h2 className={s.h2} id="numbers">The numbers behind each treatment</h2>
+            <p className={s.note}>
+              FSSAI leaves the temperature to you, so processors work from validated processes. These are the ones the US FDA&apos;s juice
+              guidance sets out:<Ref n={6} /> its rule asks for a 5-log reduction, a 100,000-fold cut, in the most resistant harmful
+              organism likely to be in the juice.
+            </p>
+            <p className={s.how}>
+              A process is validated for one product: a juice above pH 4.0 may need its own study. Have yours checked before you fix
+              the holding tube.
+            </p>
+          </div>
+          <table className={s.table}>
+            <thead>
+              <tr><th scope="col">Product and treatment</th><th scope="col">Temperature and time</th><th scope="col">What it is validated against</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Fruit juice, pH 4.0 or below: pasteurise</th><td>71.1 °C for 3 seconds<Ref n={6} /></td><td>E. coli O157:H7, Salmonella and Listeria monocytogenes</td></tr>
+              <tr><th scope="row">Apple juice, pH 4.0 or below: pasteurise</th><td>71.1 °C for 6 seconds, or 82.2 °C for 0.3 seconds<Ref n={6} /></td><td>Cryptosporidium parvum, which may resist heat better than the three bacteria</td></tr>
+              <tr><th scope="row">Shelf-stable juice: hot fill and hold</th><td>90 °C for 2 seconds, filled at 85 °C and held for 1 minute<Ref n={6} /></td><td>E. coli O157:H7, Salmonella and Listeria monocytogenes</td></tr>
+              <tr><th scope="row">Juice concentrate: heat before concentrating</th><td>At least 80 °C for 30 seconds<Ref n={6} /></td><td>Well beyond the 5-log standard</td></tr>
+              <tr className={s.group}><th scope="rowgroup" colSpan={3}>Inside a plate pasteurizer</th></tr>
+              <tr><th scope="row">Regeneration</th><td>The cold product is warmed to about 50 °C by the hot product leaving<Ref n={2} /></td><td>The same heat is used twice</td></tr>
+              <tr><th scope="row">Heating</th><td>Hot water kept 5 °C above the pasteurising temperature<Ref n={2} /></td><td>Hot water, not steam, heats the product</td></tr>
+              <tr><th scope="row">Holding</th><td>A holding tube sets the time; product below temperature is diverted back to the balance tank<Ref n={2} /></td><td>Nothing under-heated reaches the filler</td></tr>
+              <tr><th scope="row">Cooling</th><td>Chilled water brings it to 3 to 4 °C<Ref n={2} /></td><td>Ready to pack and keep cold</td></tr>
+              <tr><th scope="row">Thick products</th><td>Wider plate gaps, a faster flow and a slightly higher temperature<Ref n={2} /></td><td>Heat passes slowly through a viscous product</td></tr>
+            </tbody>
+          </table>
         </div>
       </section>
 

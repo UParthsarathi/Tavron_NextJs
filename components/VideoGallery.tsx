@@ -54,7 +54,7 @@ export function VideoGallery({ videos }: { videos: GalleryVideo[] }) {
                   {v.duration ?? "Play"}
                 </span>
               </span>
-              <h2 className={s.cardTitle}>{v.title}</h2>
+              <h2 className={s.cardTitle} title={v.title}>{v.title}</h2>
               <time className={s.cardMeta} dateTime={v.date}>{v.dateLabel}</time>
             </a>
           </li>

@@ -29,6 +29,9 @@ export default function Page() {
         ["Which licence do I need to make cosmetics?", "A manufacturing licence from your State Licensing Authority. Apply in Form COS-5 with a self-declaration in Form COS-7 that your premises, plant and equipment meet the Seventh Schedule; the licence is granted in Form COS-8. A new cosmetic first needs permission from the Central Licensing Authority in Form COS-3."],
         ["How long does the licence last?", "It stays valid as long as you pay the retention fee before each five years are up. The fees are set in the Third Schedule of the Cosmetics Rules."],
         ["What equipment do the Rules ask for creams and lotions?", "Mixing and storage tanks of suitable materials, a heating kettle, a suitable agitator, a colloid mill or homogeniser and a triple roller mill where needed, filling and sealing equipment, and weighing and measuring devices, in a section of about 25 square metres."],
+        ["Which Indian Standard must a skin cream meet?", "IS 6608. The Ninth Schedule of the Cosmetics Rules lists the Bureau of Indian Standards specification for each finished cosmetic: IS 7884 for shampoo, IS 7123 for hair oils, IS 7679 for hair creams, IS 9740 for shaving creams and IS 6356 for toothpaste, among others."],
+        ["Do I need my own testing laboratory?", "Either your own, with adequate staff, premises and equipment, or an arrangement with an approved, NABL-accredited laboratory. Every batch or lot of raw material and every batch of finished product has to be tested."],
+        ["How long must batch records be kept?", "Batch records for three years after the batch's expiry date, and test records for three years from the date of manufacture."],
         ["Can the line handle thick creams?", "Yes. The homogenizer and lobe pumps handle high-viscosity liquids, and both run on drives with speed control for different products."],
         ["Is the equipment CIP cleanable?", "Yes. The homogenizer and lobe pumps are CIP cleanable, tanks have a rotary spray ball that covers the whole tank, and CIP systems run single or multiple circuits."],
       ]}
@@ -145,6 +148,69 @@ export default function Page() {
               <tr><th scope="row">A triple roller mill, where needed</th><td>Not ours</td></tr>
               <tr><th scope="row">Filling and sealing equipment</th><td>Not ours</td></tr>
               <tr><th scope="row">Weighing and measuring devices</th><td>Not ours</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section className={s.section} aria-labelledby="standards">
+        <div className={`${s.wrap} ${s.split}`}>
+          <div>
+            <h2 className={s.h2} id="standards">The standard your product has to meet</h2>
+            <p className={s.note}>
+              No cosmetic may be made unless it meets the specification the Ninth Schedule names for it: an Indian Standard from the
+              Bureau of Indian Standards.<Ref n={1} /> These are the ones for products a cream and liquid line makes.
+            </p>
+            <p className={s.how}>
+              Read the standard for your product before you fix the batch recipe and the tests; it sets what each batch is checked
+              against.
+            </p>
+          </div>
+          <table className={s.table}>
+            <thead>
+              <tr><th scope="col">Product</th><th scope="col">Indian Standard</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Skin creams</th><td>IS 6608</td></tr>
+              <tr><th scope="row">Hair creams</th><td>IS 7679</td></tr>
+              <tr><th scope="row">Hair oils</th><td>IS 7123</td></tr>
+              <tr><th scope="row">Shampoo</th><td>IS 7884; soap-based, IS 7669</td></tr>
+              <tr><th scope="row">Shaving creams</th><td>IS 9740</td></tr>
+              <tr><th scope="row">Liquid toilet soap</th><td>IS 4199</td></tr>
+              <tr><th scope="row">Toothpaste</th><td>IS 6356</td></tr>
+              <tr><th scope="row">Liquid foundation make-up</th><td>IS 14318</td></tr>
+              <tr><th scope="row">Cream bleach</th><td>IS 15608</td></tr>
+              <tr><th scope="row">Face pack</th><td>IS 15153</td></tr>
+              <tr><th scope="row">Raw materials</th><td>Nothing listed in Annex A of IS 4707 Part 2 may be added</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section className={s.section} aria-labelledby="every-batch">
+        <div className={`${s.wrap} ${s.split}`}>
+          <div>
+            <h2 className={s.h2} id="every-batch">What the licence asks of every batch</h2>
+            <p className={s.note}>
+              The licence comes with conditions, and the Seventh Schedule with general requirements for the factory.<Ref n={1} /> These
+              are the ones that shape how the plant is built and run.
+            </p>
+            <p className={s.how}>
+              Equipment that is cleaned in place the same way each time makes the record easier to keep: our tanks carry a rotary spray
+              ball, and our <a href="cipsystem.html">CIP systems</a> run single or multiple circuits.
+            </p>
+          </div>
+          <table className={s.table}>
+            <tbody>
+              <tr><th scope="row">Supervision</th><td>Competent technical staff, with at least one qualified whole-time employee directing the manufacture</td></tr>
+              <tr><th scope="row">Testing</th><td>Every batch or lot of raw material and every batch of finished product, in your own laboratory or an approved, NABL-accredited one</td></tr>
+              <tr><th scope="row">Batch records</th><td>Kept for three years after the batch&apos;s expiry; test records for three years from manufacture</td></tr>
+              <tr><th scope="row">Water</th><td>Of potable quality</td></tr>
+              <tr><th scope="row">Walls and floors</th><td>Free from cracks and open joints; smooth, washable and coved, so they can be cleaned and disinfected</td></tr>
+              <tr><th scope="row">Equipment</th><td>Serviced and calibrated regularly, with records</td></tr>
+              <tr><th scope="row">Waste</th><td>Sewage and effluents disposed of as the Pollution Control Board requires</td></tr>
+              <tr><th scope="row">Premises</th><td>In a sanitary place, well ventilated, and not used as or connected to a residence</td></tr>
+              <tr><th scope="row">Inspection</th><td>The state authority inspects the site within thirty days of granting the licence</td></tr>
             </tbody>
           </table>
         </div>

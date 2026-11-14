@@ -491,7 +491,9 @@ function useTask() {
 
 function explain(e: unknown) {
   const code = (e as { code?: string }).code ?? "";
-  if (/permission-denied|unauthorized/.test(code)) return "This account isn't allowed to do that.";
+  if (code === "auth/unauthorized-domain")
+    return `Google sign-in isn't switched on for ${location.hostname} yet. Add it in the Firebase console: Authentication, Settings, Authorized domains.`;
+  if (/permission-denied|storage\/unauthorized/.test(code)) return "This account isn't allowed to do that.";
   if (/unavailable|network|retry-limit/.test(code)) return "The server couldn't be reached. Check the internet connection and try again.";
   return e instanceof Error ? e.message : String(e);
 }
