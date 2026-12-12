@@ -1,157 +1,93 @@
-import { Ask, Doc, Links, More, Section, Specs } from "@/components/Doc";
+import { Product } from "@/components/Product";
 import { Site } from "@/components/Site";
+
+const dir = "assets/img/evp/";
 
 export default function Page() {
   return (
     <Site
       title={"Falling Film & Multiple Effect Evaporator Manufacturer | Tavron Engineers"}
       description="Falling film, rising film and forced circulation evaporators, single or multiple effect, with TVR, designed, built, erected and commissioned by Tavron."
+      ogType="product"
       path="evaporators.html"
-      image="assets/img/evp/forced-circulation-evaporator.jpg"
+      image={`${dir}forced-circulation-evaporator.jpg`}
       active="menu_evaporators"
       wa="to discuss an evaporator"
     >
-      <Doc
-        parent="products"
+      <Product
         name="Evaporators"
-        label="Separation &amp; concentration"
-        intro="Falling film, rising film and forced circulation evaporators, single or multiple effect, designed, manufactured, erected and commissioned by Tavron Engineers to suit the product."
-      >
-        <div className="tv-doc__top">
-          <figure className="tv-figure tv-doc__photo tv-doc__photo--fit">
-            <img src="assets/img/evp/forced-circulation-evaporator.jpg" width="600" height="676" alt="Rendering of a forced circulation evaporator on a multi-level structure" data-lightbox="assets/img/evp/forced-circulation-evaporator.jpg" />
-          </figure>
-          <Specs
-            items={[
-              ["Types", "Falling film, rising film, forced circulation, or falling film and forced circulation combined"],
-              ["Effects", "Single or multiple"],
-              ["Construction", "SS 304 / SS 316"],
-              ["Calandria tubes", "A 319 or ASTM A 249"],
-              ["Calandria shell", "SS 304 / SS 316 / carbon steel"],
-              ["Vapour recompression", "TVR with single or multiple nozzles; MVR optional"],
-            ]}
-          />
-        </div>
-        <Section id="why" label="Why evaporate" title="What evaporation does">
-          <div className="tv-doc__top">
-            <div className="tv-doc__prose">
-              <h3>Benefits</h3>
-              <ul className="tv-ticks">
-                <li>Removes water from the solution</li>
-                <li>Gives microbial stability</li>
-                <li>Reduces chemical reactions</li>
-                <li>Cuts transport and storage cost</li>
-              </ul>
-            </div>
-            <div className="tv-doc__prose">
-              <h3>What the design has to handle</h3>
-              <ul className="tv-ticks">
-                <li>Concentration of the solution</li>
-                <li>Foaming</li>
-                <li>Scale formation</li>
-                <li>Temperature sensitivity</li>
-                <li>Material of construction</li>
-              </ul>
-            </div>
-          </div>
-        </Section>
-        <Section id="range" label="Range" title="Evaporator types and components">
-          <div className="tv-items">
-            <div className="tv-item">
-              <figure className="tv-item__frame">
-                <img src="assets/img/evp/MULTIPLE-EFFECT-EVAPORATORS.jpg" width="172" height="252" loading="lazy" alt="Stainless-steel evaporator effects" data-lightbox="assets/img/evp/MULTIPLE-EFFECT-EVAPORATORS.jpg" />
-              </figure>
-              <div className="tv-item__body">
-                <h3>Single and multiple effect</h3>
-                <p>In a single effect, vapour from the boiling liquid is condensed and discarded: simple, but it uses steam less effectively. A multiple effect runs a series of evaporators between the steam supply and the condenser, so each kg of steam evaporates more.</p>
-              </div>
-            </div>
-            <div className="tv-item">
-              <figure className="tv-item__frame">
-                <img src="assets/img/evp/calendria.jpg" width="249" height="172" loading="lazy" alt="Calandria tube sheet" data-lightbox="assets/img/evp/calendria.jpg" />
-              </figure>
-              <div className="tv-item__body">
-                <h3>Calandria</h3>
-                <ul className="tv-ticks">
-                  <li>Single-pass or multi-pass</li>
-                  <li>Multi-pass for the food industry, to avoid contamination</li>
-                  <li>Designed for uniform wetting</li>
-                  <li>Finished to hygienic standard</li>
-                </ul>
-              </div>
-            </div>
-            <div className="tv-item">
-              <figure className="tv-item__frame">
-                <img src="assets/img/evp/evaporator-accessories.jpg" width="239" height="162" loading="lazy" alt="Straight-tube pre-heater" data-lightbox="assets/img/evp/evaporator-accessories.jpg" />
-              </figure>
-              <div className="tv-item__body">
-                <h3>Pre-heaters and vapour separator</h3>
-                <ul className="tv-ticks">
-                  <li>Straight-tube pre-heaters</li>
-                  <li>Heated by calandria vapour to warm the incoming product</li>
-                  <li>Vapour separator designed to avoid carry-over</li>
-                </ul>
-              </div>
-            </div>
-            <div className="tv-item">
-              <figure className="tv-item__frame">
-                <img src="assets/img/evp/thermal-vapour-compressor.jpg" width="250" height="166" loading="lazy" alt="Diagram of a thermal vapour recompressor nozzle" data-lightbox="assets/img/evp/thermal-vapour-compressor.jpg" />
-              </figure>
-              <div className="tv-item__body">
-                <h3>Thermal vapour recompressor</h3>
-                <ul className="tv-ticks">
-                  <li>Single or multiple nozzles</li>
-                  <li>SS 304 / SS 316 / carbon steel</li>
-                  <li>Suction and discharge connections to suit the operating conditions</li>
-                </ul>
-              </div>
-            </div>
-            <div className="tv-item">
-              <figure className="tv-item__frame">
-                <img src="assets/img/evp/Evaporator-Plant.jpg" width="700" height="394" loading="lazy" alt="SCADA screen of an evaporator plant" data-lightbox="assets/img/evp/Evaporator-Plant.jpg" />
-              </figure>
-              <div className="tv-item__body">
-                <h3>Evaporator automation</h3>
-                <ul className="tv-ticks">
-                  <li>PLC and SCADA control</li>
-                </ul>
-                <a className="tv-link" href="automation.html">
-                  {"Automation solutions "}
-                  <i className="ri-arrow-right-line"></i>
-                </a>
-              </div>
-            </div>
-          </div>
-        </Section>
-        <Ask
-          photo={<img src="assets/img/evp/Advantages-of-Evaporation.jpg" width="600" height="338" loading="lazy" alt="Rendering of an evaporator plant on a steel structure" />}
-          title="Tell us about your application"
-          text="Send us your product, the capacity you need and how you run your plant, and we'll recommend a configuration and quote for it."
-        />
-        <More>
-          <div>
-            <Links
-              title="Brochures"
-              items={[
-                ["Evaporator", "downloads/Evaporator.pdf", "541 KB"],
-                ["Forced circulation evaporator", "downloads/Evaporator%20Force%20Circulation.pdf", "161 KB"],
-                ["Fruit pulp forced circulation evaporator", "downloads/Fruits%20pulp%20forced%20circulation%20evaporator.pdf", "203 KB"],
-                ["Evaporator & spray dryer", "downloads/EvaporatorSprayDryer.pdf", "11.1 MB"],
-              ]}
-            />
-          </div>
-          <div>
-            <Links
-              title="Related"
-              items={[
-                ["Spray Dryers", "spray.html"],
-                ["Milk Powder Solution", "milkpowder.html"],
-                ["Whey Processing Solution", "whey.html"],
-              ]}
-            />
-          </div>
-        </More>
-      </Doc>
+        category="Evaporator"
+        intro="Falling film, rising film and forced circulation evaporators, single or multiple effect, that concentrate milk, whey, fruit pulp and other liquids under vacuum. We design, build, erect and commission each one."
+        photo={[`${dir}forced-circulation-evaporator.jpg`, 600, 676, "Rendering of a forced circulation evaporator on a multi-level structure"]}
+        facts={[["Types", "Falling film, rising film, forced"], ["Effects", "Single or multiple"], ["Recompression", "TVR; MVR optional"], ["Control", "PLC and SCADA"]]}
+        range={{
+          title: "What an evaporator is made of",
+          table: {
+            head: ["Part", "What it does", "Construction"],
+            rows: [
+              ["Calandria", "The heating surface. Designed for uniform wetting; multi-pass for food duty, finished to hygienic standard", "Tubes A 319 or ASTM A 249; shell SS 304, SS 316 or carbon steel"],
+              ["Pre-heaters", "Straight tubes that warm the incoming product with calandria vapour", "SS 304 or SS 316"],
+              ["Vapour separator", "Separates vapour from the concentrate, designed to avoid carry-over", "SS 304 or SS 316"],
+              ["Thermal vapour recompressor", "Recompresses vapour with motive steam so it heats the next effect again", "Single or multiple nozzles; SS 304, SS 316 or carbon steel"],
+            ],
+          },
+        }}
+        stories={[
+          {
+            title: "What evaporation does",
+            img: [`${dir}Advantages-of-Evaporation.jpg`, 600, 338, "Rendering of an evaporator plant on a steel structure"],
+            text: [
+              "An evaporator removes water from a solution. That gives the product microbial stability, slows chemical reactions in it, and cuts the cost of transporting and storing it. Concentrating before drying is also the usual way to make milk and whey powder.",
+              "Running under vacuum lowers the boiling temperature, so heat-sensitive products such as milk are concentrated without damage. A multiple-effect evaporator runs a series of effects between the steam supply and the condenser, so each kilogram of steam removes more water.",
+            ],
+          },
+          {
+            title: "Run automatically, cleaned in place",
+            img: [`${dir}Evaporator-Plant.jpg`, 700, 394, "SCADA screen of an evaporator plant"],
+            text: [
+              "The evaporator runs continuously from PLC and SCADA, in a compact design that needs only a low building. It is cleaned in place at the end of each run, before deposits harden on the tubes; scale builds up fastest where the product is most concentrated.",
+              "Watch the steam use and the outgoing concentration. If more steam is needed to reach the same concentration, the heating surfaces need cleaning.",
+            ],
+          },
+          {
+            title: "Choosing the design",
+            text: [
+              "Products that stay free-flowing as they concentrate suit falling film. Products that become very thick or tend to scale, such as fruit pulp, suit forced circulation, which pumps the product through the tubes.",
+              "The solids going in and coming out set how much water must be removed, and so the size. More effects use less steam but cost more to build, so the steam price and running hours decide the balance. Send us the product, the feed rate and the solids, and we will propose a design.",
+            ],
+            cta: ["Talk to us about your product", "contact.html"],
+          },
+        ]}
+        specs={[
+          ["Types", "Falling film, rising film, forced circulation, or falling film and forced circulation combined"],
+          ["Effects", "Single or multiple"],
+          ["Vapour recompression", "TVR with single or multiple nozzles; MVR optional"],
+          ["Operation", "Continuous, under vacuum"],
+          ["Material", "SS 304 or SS 316"],
+          ["Calandria tubes", "A 319 or ASTM A 249"],
+          ["Calandria shell", "SS 304, SS 316 or carbon steel"],
+          ["Calandria passes", "Single or multi-pass"],
+          ["Control", "Automatic, PLC and SCADA"],
+          ["Cleaning", "CIP"],
+          ["Products", "Milk, whey, fruit pulp and other liquids"],
+        ]}
+        faq={[
+          ["Falling film or forced circulation?", "Falling film suits products that stay free-flowing as they concentrate. Forced circulation suits products that become very thick or tend to scale, such as fruit pulp."],
+          ["What does a TVR do?", "It uses motive steam to compress part of the vapour so it can heat the next effect again, saving steam."],
+          ["Do you install and commission the evaporator?", "Yes. We design, manufacture, erect and commission each evaporator."],
+        ]}
+        files={[
+          ["Evaporator", "downloads/Evaporator.pdf", "541 KB"],
+          ["Forced circulation evaporator", "downloads/Evaporator%20Force%20Circulation.pdf", "161 KB"],
+          ["Fruit pulp forced circulation evaporator", "downloads/Fruits%20pulp%20forced%20circulation%20evaporator.pdf", "203 KB"],
+          ["Evaporator and spray dryer", "downloads/EvaporatorSprayDryer.pdf", "11.1 MB"],
+        ]}
+        related={[
+          ["Spray dryers", "spray.html"],
+          ["Milk powder plant", "milkpowder.html"],
+          ["Whey processing plant", "whey.html"],
+        ]}
+      />
     </Site>
   );
 }

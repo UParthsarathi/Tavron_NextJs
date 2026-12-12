@@ -1,116 +1,79 @@
-import { Ask, Doc, Links, More, Section, Specs } from "@/components/Doc";
+import { Product } from "@/components/Product";
 import { Site } from "@/components/Site";
+
+const dir = "assets/img/pumps/";
 
 export default function Page() {
   return (
     <Site
       title="SS Centrifugal Pump Manufacturer in Chennai, India | Tavron Engineers"
       description="Stainless-steel sanitary centrifugal pumps from 500 to 1,00,000 LPH, head up to 60 MWC, for milk, juice, syrups, chemicals and pharmaceutical liquids."
+      ogType="product"
       path="pumps.html"
-      image="assets/img/pumps/pumps1b.jpg"
+      image={`${dir}pumps1b.jpg`}
       active="menu_pumps"
       wa="a quotation for SS centrifugal pumps"
     >
-      <Doc
-        parent="products"
-        name="SS Centrifugal Pumps"
-        label="Hygienic flow equipment"
-        intro="Sanitary stainless-steel centrifugal pumps from 500 LPH to 1,00,000 LPH, with heads up to 60 MWC, for milk, juice, syrups and other liquids. Built by Tavron Engineers in Chennai, India, since 2004."
-      >
-        <div className="tv-doc__top">
-          <figure className="tv-figure tv-doc__photo tv-doc__photo--fit">
-            <img src="assets/img/pumps/pumps1b.jpg" width="500" height="400" alt="Three stainless-steel centrifugal pumps" data-lightbox="assets/img/pumps/pumps1b.jpg" />
-          </figure>
-          <Specs
-            items={[
-              ["Capacity", "500 LPH to 1,00,000 LPH"],
-              ["Head", "Up to 60 MWC"],
-              ["Construction", "SS 304 / SS 316"],
-              ["Drive", "Coupled to an electric motor, or monobloc; petrol or diesel engine versions available"],
-              ["Impeller", "Open, for viscous products and pulps"],
-              ["Vacuum", "Suitable for operation under vacuum"],
-              ["Seal", "Durable mechanical shaft seal"],
-              ["Fittings", "SMS / DIN"],
-            ]}
-          />
-        </div>
-        <Section id="how" label="How it works" title="What is a centrifugal pump?">
-          <div className="tv-doc__top">
-            <div className="tv-doc__prose">
-              <p>A centrifugal pump moves a fluid by transferring rotational energy from a driven rotor, the impeller. Fluid enters the rapidly rotating impeller along its axis and is thrown out along its circumference through the vane tips.</p>
-              <h3>Built for hygienic duty</h3>
-              <ul className="tv-ticks">
-                <li>Sanitary construction</li>
-                <li>Quick to dismantle for cleaning</li>
-                <li>Adjustable ball feet</li>
-              </ul>
-            </div>
-            <figure className="tv-doc__fig">
-              <img src="assets/img/pumps/pumps2b.jpg" width="500" height="400" loading="lazy" alt="Stainless-steel centrifugal pumps with motor shrouds" data-lightbox="assets/img/pumps/pumps2b.jpg" />
-            </figure>
-          </div>
-        </Section>
-        <Section id="applications" label="Applications" title="Where they are used">
-          <div className="tv-tablewrap">
-            <table className="tv-table">
-              <thead>
-                <tr>
-                  <th scope="col">Industry</th>
-                  <th scope="col">Pumping</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <th scope="row">Dairy</th>
-                  <td>Milk, cream, butter oil, evaporator plants</td>
-                </tr>
-                <tr>
-                  <th scope="row">Beverage</th>
-                  <td>Juice, sugar syrup, beer, wine</td>
-                </tr>
-                <tr>
-                  <th scope="row">Steel</th>
-                  <td>Water for furnace cooling</td>
-                </tr>
-                <tr>
-                  <th scope="row">Chemical</th>
-                  <td>Acids, alkalis, cellulose solution, starch solution, yeast, dye</td>
-                </tr>
-                <tr>
-                  <th scope="row">Pharmaceutical</th>
-                  <td>Formulations</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-        </Section>
-        <Ask
-          photo={<img src="assets/img/pumps/pumps4b.jpg" width="500" height="400" loading="lazy" alt="Two stainless-steel pumps with motor shrouds" />}
-          title="Tell us about your application"
-          text="Send us your product, the capacity you need and how you run your plant, and we'll recommend a configuration and quote for it."
-        />
-        <More>
-          <div>
-            <Links
-              title="Brochures"
-              items={[
-                ["SS centrifugal pump", "downloads/SS%20Centrifugal%20Pump.pdf", "4.0 MB"],
-                ["Stainless-steel pumps", "downloads/Pumps.pdf", "6.9 MB"],
-              ]}
-            />
-          </div>
-          <div>
-            <Links
-              title="Related"
-              items={[
-                ["Milk Silos & Storage Tanks", "tanks.html"],
-                ["CIP Systems", "cipsystem.html"],
-                ["Liquid Milk Process Solution", "milkprocessing.html"],
-              ]}
-            />
-          </div>
-        </More>
-      </Doc>
+      <Product
+        name="SS centrifugal pumps"
+        category="Centrifugal pump"
+        intro="Sanitary stainless-steel centrifugal pumps for milk, juice, syrups and other liquids. From 500 to 1,00,000 LPH, with heads up to 60 MWC."
+        photo={[`${dir}pumps1b.jpg`, 500, 400, "Three stainless-steel centrifugal pumps"]}
+        facts={[["Capacity", "500 to 1,00,000 LPH"], ["Head", "Up to 60 MWC"], ["Material", "SS 304 or SS 316"], ["Fittings", "SMS or DIN"]]}
+        stories={[
+          {
+            title: "What the pump does in your plant",
+            img: [`${dir}pumps2b.jpg`, 500, 400, "Stainless-steel centrifugal pumps with motor shrouds"],
+            text: [
+              "A centrifugal pump moves liquid by spinning an impeller. The liquid enters at the centre, is flung outward by the vanes and leaves through the casing under pressure. There are no valves or pistons inside, so the flow is smooth and there is little to wear or clean.",
+              "In a dairy or food plant these pumps do most of the liquid transfer: unloading tankers into silos, feeding pasteurizers, moving product between tanks and circulating CIP solution. An open impeller lets the same pump handle viscous products and pulps, and it can work under vacuum.",
+            ],
+          },
+          {
+            title: "Sizing a pump",
+            img: [`${dir}pumps4b.jpg`, 500, 400, "Two stainless-steel pumps with motor shrouds"],
+            text: [
+              "Start with the flow at the busiest point, such as tanker unloading or the pasteurizer feed, and size for that peak rather than the daily average. Then the head: the pressure the pump must develop to lift the liquid and push it through pipes, bends, valves and equipment such as a plate heat exchanger or a CIP spray ball.",
+              "The product matters too. Milk, juice and CIP solutions pump easily; syrups, concentrates and pulps need the open impeller and a larger motor. SS 316 is the better choice for salty or acidic products and strong cleaning chemicals. Tell us the liquid, the flow and the line, and we will select the pump.",
+            ],
+            cta: ["Ask us to size it", "contact.html"],
+          },
+          {
+            title: "Running and care",
+            text: [
+              "Never run a centrifugal pump dry. The mechanical seal relies on the liquid for cooling and lubrication, so start the pump with the suction line full and its valve open, and keep air out of the suction side.",
+              "The pump is usually cleaned in place with the rest of the line, and dismantles quickly when it needs cleaning or inspection by hand. Seal faces and O-rings are the parts that wear, and replacing them is routine maintenance.",
+            ],
+          },
+        ]}
+        specs={[
+          ["Capacity", "500 to 1,00,000 LPH"],
+          ["Head", "Up to 60 MWC"],
+          ["Vacuum", "Suitable for operation under vacuum"],
+          ["Material", "SS 304 or SS 316"],
+          ["Impeller", "Open, for viscous products and pulps"],
+          ["Shaft seal", "Mechanical"],
+          ["Fittings", "SMS or DIN"],
+          ["Feet", "Adjustable ball feet"],
+          ["Drive", "Coupled to an electric motor, or monobloc; petrol and diesel engine versions available"],
+          ["Uses", "Milk, cream, juice, syrups, beer, wine, chemicals, pharmaceutical formulations, furnace cooling water"],
+        ]}
+        faq={[
+          ["Can it pump thick products like fruit pulp or syrup?", "Yes. The open impeller is designed for viscous products and pulps. For very thick products, send us the details and we'll confirm the right pump before you order."],
+          ["What does 60 MWC mean?", "MWC is metres of water column, the usual measure of pump head. A pump rated at 60 MWC can develop pressure equal to a 60-metre column of water."],
+          ["Should I choose SS 304 or SS 316?", "SS 304 suits most milk, juice and food duty. Choose SS 316 for salty or acidic products, or where strong cleaning chemicals are used."],
+          ["Is there a version without an electric motor?", "Yes. Petrol and diesel engine versions are available."],
+        ]}
+        files={[
+          ["SS centrifugal pump", "downloads/SS%20Centrifugal%20Pump.pdf", "4.0 MB"],
+          ["Stainless-steel pumps", "downloads/Pumps.pdf", "6.9 MB"],
+        ]}
+        related={[
+          ["Milk silos and storage tanks", "tanks.html"],
+          ["CIP systems", "cipsystem.html"],
+          ["Liquid milk processing plant", "milkprocessing.html"],
+        ]}
+      />
     </Site>
   );
 }

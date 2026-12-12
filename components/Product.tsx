@@ -1,0 +1,186 @@
+import type { ReactNode } from "react";
+import type { Link } from "./Doc";
+import { ModelPicker, type Img, type Item } from "./ModelPicker";
+import s from "./Product.module.css";
+
+// A product page, laid out like the bulk milk cooler page: a plain white page with the photo beside
+// two sentences, one ruled row of facts, an optional picker for sizes or models (with an optional
+// table), photo-beside-text sections alternating sides, one technical data table, then questions
+// beside downloads and related products. No cards, bullets, numbering or capital-letter labels.
+// Publishes Product (and FAQPage) data for search engines.
+
+export type Story = { title: string; text: string[]; img?: Img; cta?: [label: string, href: string] };
+
+type Props = {
+  /** breadcrumb name */
+  name: string;
+  /** the h1, when it differs from the breadcrumb name */
+  title?: string;
+  intro: string;
+  photo: Img;
+  /** 3–4 [label, value] facts in one ruled row */
+  facts: [string, string][];
+  range?: { title: string; lead?: string; label?: string; items?: Item[]; table?: { head: string[]; rows: string[][] }; note?: string };
+  /** extra sections after the range, e.g. a drawing (use <Extra>) */
+  children?: ReactNode;
+  stories: Story[];
+  specs: [string, string][];
+  faq?: [string, string][];
+  /** brochures; the first is also linked beside the quotation button */
+  files?: Link[];
+  related: Link[];
+  /** Product.category for search engines */
+  category: string;
+};
+
+const abs = (src: string) => `https://tavron.net/${src}`;
+
+function Paras({ st }: { st: Story }) {
+  return (
+    <>
+      {st.text.map((t) => <p key={t.slice(0, 48)}>{t}</p>)}
+      {st.cta && <p className={s.act}><a href={st.cta[1]} className="tv-btn tv-btn--primary">{st.cta[0]}</a></p>}
+    </>
+  );
+}
+
+/** A titled section in the page's rhythm, for content a page needs beyond the standard parts. */
+export function Extra({ title, children }: { title: string; children: ReactNode }) {
+  return (
+    <section className={s.extra}>
+      <h2 className={s.h2}>{title}</h2>
+      {children}
+    </section>
+  );
+}
+
+export function Product(p: Props) {
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Product",
+        name: p.title ?? p.name,
+        category: p.category,
+        description: p.intro,
+        image: [p.photo, ...(p.range?.items ?? []).map((i) => i.img)].map((i) => abs(i[0])),
+        brand: { "@type": "Brand", name: "Tavron Engineers" },
+        manufacturer: { "@type": "Organization", name: "Tavron Engineers", url: "https://tavron.net/", address: { "@type": "PostalAddress", addressLocality: "Chennai", addressCountry: "IN" } },
+      },
+      ...(p.faq ? [{ "@type": "FAQPage", mainEntity: p.faq.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) }] : []),
+    ],
+  };
+  const brochure = p.files?.[0];
+  // photo sections alternate sides; sections without a photo don't count
+  const flips = p.stories.reduce<boolean[]>((acc, st) => {
+    const n = acc.filter((_, j) => p.stories[j].img).length;
+    return [...acc, !!st.img && n % 2 === 1];
+  }, []);
+
+  return (
+    <main id="main" className={s.page}>
+      <div className={s.wrap}>
+        <header className={s.hero}>
+          <div>
+            <ol className={s.crumb}>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="index.html#products">Products</a></li>
+              <li aria-current="page">{p.name}</li>
+            </ol>
+            <h1 className={s.title}>{p.title ?? p.name}</h1>
+            <p className={s.intro}>{p.intro}</p>
+            <div className={s.act}>
+              <a href="contact.html" className="tv-btn tv-btn--primary">Request a quotation</a>
+              {brochure && <a href={brochure[1]} className={s.plain} target="_blank" rel="noopener">{`Brochure, PDF ${brochure[2] ?? ""}`.trim()}</a>}
+            </div>
+          </div>
+          <figure className={s.heroFig}>
+            <img src={p.photo[0]} width={p.photo[1]} height={p.photo[2]} alt={p.photo[3]} />
+          </figure>
+        </header>
+
+        <dl className={s.facts}>
+          {p.facts.map(([k, v]) => <div key={k}><dt>{k}</dt><dd>{v}</dd></div>)}
+        </dl>
+
+        {p.range && (
+          <section className={s.range} aria-labelledby="range">
+            <h2 className={s.h2} id="range">{p.range.title}</h2>
+            {p.range.lead && <p className={s.lead}>{p.range.lead}</p>}
+            {p.range.items && <ModelPicker items={p.range.items} label={p.range.label ?? p.range.title} />}
+            {p.range.table && (
+              <table className={`${s.table} ${s.wideTable}`}>
+                <thead><tr>{p.range.table.head.map((h) => <th key={h} scope="col">{h}</th>)}</tr></thead>
+                <tbody>
+                  {p.range.table.rows.map(([first, ...rest]) => (
+                    <tr key={first}><th scope="row">{first}</th>{rest.map((c, j) => <td key={j}>{c}</td>)}</tr>
+                  ))}
+                </tbody>
+              </table>
+            )}
+            {p.range.note && <p className={s.note}>{p.range.note}</p>}
+          </section>
+        )}
+
+        {p.children}
+
+        {p.stories.map((st, i) =>
+          st.img ? (
+            <section key={st.title} className={flips[i] ? `${s.story} ${s.flip}` : s.story}>
+              <figure className={s.storyFig}>
+                <img src={st.img[0]} width={st.img[1]} height={st.img[2]} loading="lazy" alt={st.img[3]} data-lightbox={st.img[0]} />
+              </figure>
+              <div className={s.storyText}>
+                <h2 className={s.h2}>{st.title}</h2>
+                <Paras st={st} />
+              </div>
+            </section>
+          ) : (
+            <section key={st.title} className={`${s.story} ${s.plainStory}`}>
+              <h2 className={s.h2}>{st.title}</h2>
+              <div className={s.storyText}><Paras st={st} /></div>
+            </section>
+          ),
+        )}
+
+        <section className={s.data} aria-labelledby="data">
+          <h2 className={s.h2} id="data">Technical data</h2>
+          <table className={s.table}>
+            <tbody>{p.specs.map(([k, v]) => <tr key={k}><th scope="row">{k}</th><td>{v}</td></tr>)}</tbody>
+          </table>
+        </section>
+
+        <section className={s.end}>
+          <div>
+            {p.faq && (
+              <>
+                <h2 className={s.h2}>Questions</h2>
+                <div className={s.faq}>
+                  {p.faq.map(([q, a]) => (
+                    <details key={q}>
+                      <summary>{q}</summary>
+                      <p>{a}</p>
+                    </details>
+                  ))}
+                </div>
+              </>
+            )}
+          </div>
+          <div>
+            {p.files && (
+              <>
+                <h2 className={s.h3}>Downloads</h2>
+                {p.files.map(([label, href, size]) => (
+                  <p key={href} className={s.links}><a href={href} target="_blank" rel="noopener">{label}</a>{size && <span>PDF, {size}</span>}</p>
+                ))}
+              </>
+            )}
+            <h2 className={s.h3}>Related</h2>
+            {p.related.map(([label, href]) => <p key={href} className={s.links}><a href={href}>{label}</a></p>)}
+          </div>
+        </section>
+      </div>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+    </main>
+  );
+}

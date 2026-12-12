@@ -1,4 +1,4 @@
-import { Ask, Doc, Links, More, Section, Specs } from "@/components/Doc";
+import { Product } from "@/components/Product";
 import { Site } from "@/components/Site";
 
 export default function Page() {
@@ -6,80 +6,72 @@ export default function Page() {
     <Site
       title="HTST Pasteurizer Manufacturer in Chennai, India | Tavron Engineers"
       description="HTST pasteurizers for milk, juice and other liquids, 50 to 30,000 LPH. Plate heat exchanger, balance tank, pumps, holding tube and controls on one skid."
+      ogType="product"
       path="pasteurisers.html"
       image="assets/img/projects/MilkProcessing/milkpro7b.jpg"
       active="menu_pasteurisers"
       wa="a quotation for an HTST pasteurizer"
     >
-      <Doc
-        parent="products"
-        name="HTST Pasteurizers"
-        label="Dairy equipment"
-        intro="High Temperature Short Time (HTST) pasteurizers for milk, juice and other liquids, from 50 LPH to 30,000 LPH. A continuous process that destroys micro-organisms efficiently, so packing can start as soon as pasteurisation does. Built by Tavron Engineers in Chennai, India, since 2004."
-      >
-        <div className="tv-doc__top">
-          <figure className="tv-figure tv-doc__photo tv-doc__photo--fit">
-            <img src="assets/img/projects/MilkProcessing/milkpro7b.jpg" width="700" height="525" alt="Skid-mounted HTST milk pasteurizer with plate heat exchanger and control panel" data-lightbox="assets/img/projects/MilkProcessing/milkpro7b.jpg" />
-          </figure>
-          <Specs
-            items={[
-              ["Capacity", "50 LPH to 30,000 LPH"],
-              ["Products", "Milk, juice and other liquids"],
-              ["Process", "Heated to at least 74 °C, held for at least 20 seconds, then cooled rapidly"],
-              ["Heat exchanger", "Plate type, SS 304 / SS 316 plates, glue-free NBR / EPDM gaskets"],
-              ["Heat recovery", "Full regeneration"],
-              ["Cleaning", "CIP; easy to clean and sterilise"],
-              ["Operation", "Manual or automatic"],
-              ["Mounting", "Skid-mounted or floor-mounted"],
-            ]}
-          />
-        </div>
-        <Section id="how" label="How it works" title="What is an HTST pasteurizer?">
-          <div className="tv-doc__top">
-            <div className="tv-doc__prose">
-              <p>An HTST pasteurization system is a modular unit: a plate-and-frame heat exchanger, a stainless-steel balance tank, pumps, a holding tube, valves, piping and controls.</p>
-              <p>Product flows on one side of the stainless-steel plates and the heating medium on the other, raising the product to at least 74 °C. It is held there for at least 20 seconds, then cooled rapidly.</p>
-              <h3>Why HTST</h3>
-              <ul className="tv-ticks">
-                <li>Continuous: packing can begin when pasteurisation begins</li>
-                <li>Energy-efficient, with full regeneration</li>
-                <li>Minimal chance of damage to the product</li>
-                <li>Easy to clean and sterilise</li>
-              </ul>
-            </div>
-            <figure className="tv-doc__fig">
-              <img src="assets/img/pasteurisers/pasteuriser_phe.jpg" width="911" height="461" loading="lazy" alt="Flow diagram of an HTST pasteurizer with plate heat exchanger sections, balance tank and holding tube" data-lightbox="assets/img/pasteurisers/pasteuriser_phe.jpg" />
-              <figcaption>Process flow of an HTST pasteurizer.</figcaption>
-            </figure>
-          </div>
-        </Section>
-        <Ask
-          title="Tell us about your application"
-          text="Send us your product, the capacity you need and how you run your plant, and we'll recommend a configuration and quote for it."
-        />
-        <More>
-          <div>
-            <Links
-              title="Brochures"
-              items={[
-                ["Milk & juice pasteurizers", "downloads/Pasteurizers%20.pdf", "555 KB"],
-                ["Juice pasteurizer", "downloads/JUICE-PASTEURIZER.pdf", "369 KB"],
-                ["Batch pasteurizer", "downloads/BatchPasteurizer.pdf", "284 KB"],
-              ]}
-            />
-          </div>
-          <div>
-            <Links
-              title="Related"
-              items={[
-                ["Plate Heat Exchangers", "plateheat.html"],
-                ["Liquid Milk Process Solution", "milkprocessing.html"],
-                ["CIP Systems", "cipsystem.html"],
-              ]}
-            />
-          </div>
-        </More>
-      </Doc>
+      <Product
+        name="HTST pasteurizers"
+        category="HTST pasteurizer"
+        intro="High Temperature Short Time pasteurizers for milk, juice and other liquids, from 50 to 30,000 LPH. Plate heat exchanger, balance tank, pumps, holding tube and controls on one skid."
+        photo={["assets/img/projects/MilkProcessing/milkpro7b.jpg", 700, 525, "Skid-mounted HTST milk pasteurizer with plate heat exchanger and control panel"]}
+        facts={[["Capacity", "50 to 30,000 LPH"], ["Heat and hold", "At least 74 °C for 20 s"], ["Heat recovery", "Full regeneration"], ["Mounting", "Skid or floor"]]}
+        stories={[
+          {
+            title: "How HTST works",
+            img: ["assets/img/pasteurisers/pasteuriser_phe.jpg", 911, 461, "Flow diagram of an HTST pasteurizer with plate heat exchanger sections, balance tank and holding tube"],
+            text: [
+              "Product flows from the balance tank through a plate heat exchanger, with the product on one side of the stainless-steel plates and the heating medium on the other. It is raised to at least 74 °C, held there in the holding tube for at least 20 seconds, then cooled rapidly.",
+              "The process is continuous, so packing can start as soon as pasteurisation does. The hot pasteurised product warms the cold incoming product on its way out. This full regeneration cuts the heating and cooling the plant has to supply.",
+            ],
+          },
+          {
+            title: "Sized to your filling line",
+            text: [
+              "Match the pasteurizer to the hourly flow your filling or packing line takes, not only to the daily volume, because the two run together. Milk, flavoured milk and juice need different temperatures and holding times, and we set the heating, holding tube and controls for your product.",
+              "The heating section needs hot water or steam and the cooling section chilled water or another cold medium, so tell us what you have on site. Manual operation keeps the system simple; automatic control holds the temperatures for you and suits larger lines.",
+            ],
+            cta: ["Ask us to size it", "contact.html"],
+          },
+          {
+            title: "Cleaning and checks",
+            text: [
+              "The whole unit is cleaned in place at the end of every run. Deposits build up in the hottest section first.",
+              "Check the temperature indicators against a reference thermometer at regular intervals, because the process depends on the product reaching and holding its temperature. The plate gaskets are the parts that wear: inspect them when the pack is opened and replace any that are cracked or hard.",
+            ],
+          },
+        ]}
+        specs={[
+          ["Capacity", "50 to 30,000 LPH"],
+          ["Products", "Milk, flavoured milk, juice and other liquids"],
+          ["Process", "At least 74 °C, held at least 20 seconds, then cooled rapidly"],
+          ["Heat recovery", "Full regeneration"],
+          ["Heat exchanger", "Plate type, SS 304 or SS 316 plates"],
+          ["Gaskets", "Glue-free NBR or EPDM"],
+          ["Unit", "Balance tank, pumps, holding tube, valves, piping and controls"],
+          ["Mounting", "Skid-mounted or floor-mounted"],
+          ["Control", "Manual or automatic"],
+          ["Cleaning", "CIP"],
+        ]}
+        faq={[
+          ["What does HTST mean?", "High Temperature Short Time: the product is heated to at least 74 °C, held there for at least 20 seconds in a holding tube, then cooled rapidly."],
+          ["Can the same pasteurizer handle juice?", "Yes. We build HTST pasteurizers for milk, juice and other liquids, with the temperatures and holding time set for the product."],
+          ["Do you make batch pasteurizers too?", "Yes. See the batch pasteurizer brochure under Downloads."],
+          ["What do you need from me for a quotation?", "The product, the flow rate in LPH and hours a day, the final product temperature, and the heating and cooling media you have on site."],
+        ]}
+        files={[
+          ["Milk and juice pasteurizers", "downloads/Pasteurizers%20.pdf", "555 KB"],
+          ["Juice pasteurizer", "downloads/JUICE-PASTEURIZER.pdf", "369 KB"],
+          ["Batch pasteurizer", "downloads/BatchPasteurizer.pdf", "284 KB"],
+        ]}
+        related={[
+          ["Plate heat exchangers", "plateheat.html"],
+          ["Liquid milk processing plant", "milkprocessing.html"],
+          ["CIP systems", "cipsystem.html"],
+        ]}
+      />
     </Site>
   );
 }

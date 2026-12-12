@@ -59,7 +59,7 @@ function Quote({ label = "Request a quotation" }: { label?: string }) {
 }
 
 /** [term, value] rows */
-export function Specs({ items }: { items: [string, string][] }) {
+export function Specs({ items }: { items: [string, React.ReactNode][] }) {
   return (
     <dl className="tv-doc__dl">
       {items.map(([term, value], i) => <div key={i}><dt>{term}</dt><dd>{value}</dd></div>)}

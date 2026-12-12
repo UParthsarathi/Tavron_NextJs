@@ -1,245 +1,94 @@
-import { Ask, Doc, Links, More, Section, Specs } from "@/components/Doc";
+import { Product } from "@/components/Product";
+import type { Item } from "@/components/ModelPicker";
 import { Site } from "@/components/Site";
+
+const dir = "assets/img/projects/Ref_Equi/";
+
+const parts: [string, string, string, string, number][] = [
+  ["Compressors", "A series of reciprocating compressors with loading and unloading devices, designed for partial loading.", "NH3Compressor.jpg", "Ammonia reciprocating compressor", 375],
+  ["Receivers", "Hydro-tested to the required pressure and built to various codes, in IS 2062 or IS 515 steel.", "SeriesOfNH3Reciever.jpg", "Horizontal ammonia receivers", 478],
+  ["Plate condenser", "Designed in software for a good condensing temperature, with a low hold-up volume. Cleanable in place on the cooling water side.", "PlateNH3Condensor.jpg", "Plate-type ammonia condenser", 375],
+  ["Intercooler", "A common intercooler for easy handling, with a sub-cooler on request.", "Intercooler.jpg", "Ammonia intercooler with insulated piping", 375],
+  ["IBT accumulator", "Regulates refrigerant flow to the ice bank coils, with process controls to monitor the system.", "IBTAccumulator.jpg", "IBT accumulator with insulated piping", 321],
+  ["Plate evaporator", "Low hold-up volume and approach temperature, for brine, glycol and water cooling. SS 316 or titanium plates, CR or HNBR gaskets.", "PlateHeatExchangersEvaporator.jpg", "Plate heat exchanger evaporator with refrigerant piping", 375],
+  ["LP receiver", "Sized to the load factor and designed to avoid liquid carry-over.", "LPReciever.jpg", "Low-pressure receiver with insulated piping", 375],
+  ["Liquid pumps", "Hermetic or open refrigerant pumps for even distribution, working at low NPSH.", "HermeticLiquidPump.jpg", "Hermetic liquid refrigerant pumps", 375],
+];
+
+const items: Item[] = parts.map(([name, text, f, alt, h]) => ({ tab: name, name, text, img: [`${dir}${f}`, 500, h, alt] }));
 
 export default function Page() {
   return (
     <Site
       title={"Ammonia & Freon Ice Water Systems for Dairy | Tavron Engineers"}
       description="Ammonia (NH3) and Freon ice water systems for dairy and food plants: compressors, condensers, receivers, ice building tanks and plate evaporators."
+      ogType="product"
       path="RefrigerationEquipments.html"
-      image="assets/img/projects/Ref_Equi/CompressorSection.jpg"
+      image={`${dir}CompressorSection.jpg`}
       active="menu_refrigeration"
       wa="to discuss a refrigeration system"
     >
-      <Doc
-        parent="products"
-        name="Refrigeration Systems"
-        label="Refrigeration"
-        intro="Ammonia (NH3) and Freon refrigeration for dairy and food plants: compressor sections, condensers, receivers, ice building tanks and plate evaporators, plus Freon chilling units. Built by Tavron Engineers in Chennai, India, since 2004."
-        plain
-      >
-        <div className="tv-doc__top">
-          <figure className="tv-figure tv-doc__photo tv-doc__photo--fit">
-            <img src="assets/img/projects/Ref_Equi/CompressorSection.jpg" width="500" height="375" alt="Ammonia compressor section with motors and piping" data-lightbox="assets/img/projects/Ref_Equi/CompressorSection.jpg" />
-          </figure>
-          <Specs
-            items={[
-              ["Refrigerants", "Ammonia (NH3); Freon: R22, R404A, others on request"],
-              ["Compressors", "Reciprocating and screw; single stage for medium and double stage for low-temperature duty"],
-              ["Ammonia IBT", "For 10,000 to 5,00,000 LPD of milk; larger on request"],
-              ["Freon IBT", "For 1,000 to 20,000 LPD"],
-              ["Condensers", "Atmospheric, shell & tube, plate or evaporative"],
-              ["Options", "Return water chiller, falling film chiller, glycol system"],
-              ["Control", "PLC-based controls optional"],
-            ]}
-          />
-        </div>
-        <Section id="ammonia" label="Ammonia" title="Ammonia refrigeration system">
-          <div className="tv-items">
-            <div className="tv-item">
-              <figure className="tv-item__frame">
-                <img src="assets/img/projects/Ref_Equi/NH3Compressor.jpg" width="500" height="375" loading="lazy" alt="Ammonia reciprocating compressor" data-lightbox="assets/img/projects/Ref_Equi/NH3Compressor.jpg" />
-              </figure>
-              <div className="tv-item__body">
-                <h3>NH3 compressors</h3>
-                <ul className="tv-ticks">
-                  <li>Series of reciprocating compressors</li>
-                  <li>Loading and unloading devices</li>
-                  <li>Designed for partial loading</li>
-                </ul>
-              </div>
-            </div>
-            <div className="tv-item">
-              <figure className="tv-item__frame">
-                <img src="assets/img/projects/Ref_Equi/SeriesOfNH3Reciever.jpg" width="500" height="478" loading="lazy" alt="Horizontal ammonia receivers" data-lightbox="assets/img/projects/Ref_Equi/SeriesOfNH3Reciever.jpg" />
-              </figure>
-              <div className="tv-item__body">
-                <h3>NH3 receivers</h3>
-                <ul className="tv-ticks">
-                  <li>IS 2062 / IS 515 material</li>
-                  <li>Hydro-tested to the required pressure</li>
-                  <li>Built to various codes</li>
-                </ul>
-              </div>
-            </div>
-            <div className="tv-item">
-              <figure className="tv-item__frame">
-                <img src="assets/img/projects/Ref_Equi/PlateNH3Condensor.jpg" width="500" height="375" loading="lazy" alt="Plate-type ammonia condenser" data-lightbox="assets/img/projects/Ref_Equi/PlateNH3Condensor.jpg" />
-              </figure>
-              <div className="tv-item__body">
-                <h3>Plate NH3 condenser</h3>
-                <ul className="tv-ticks">
-                  <li>Software-designed for a good condensing temperature</li>
-                  <li>CIP cleanable on the cooling water side</li>
-                  <li>Low hold-up volume</li>
-                </ul>
-              </div>
-            </div>
-            <div className="tv-item">
-              <figure className="tv-item__frame">
-                <img src="assets/img/projects/Ref_Equi/Intercooler.jpg" width="500" height="375" loading="lazy" alt="Ammonia intercooler with insulated piping" data-lightbox="assets/img/projects/Ref_Equi/Intercooler.jpg" />
-              </figure>
-              <div className="tv-item__body">
-                <h3>Intercooler</h3>
-                <ul className="tv-ticks">
-                  <li>Common intercooler for easy handling</li>
-                  <li>Sub-cooler on request</li>
-                </ul>
-              </div>
-            </div>
-            <div className="tv-item">
-              <figure className="tv-item__frame">
-                <img src="assets/img/projects/Ref_Equi/AtmosphericCondensor.jpg" width="288" height="327" loading="lazy" alt="Atmospheric pipe condenser" data-lightbox="assets/img/projects/Ref_Equi/AtmosphericCondensor.jpg" />
-              </figure>
-              <div className="tv-item__body">
-                <h3>Atmospheric condenser</h3>
-                <ul className="tv-ticks">
-                  <li>Pipe condenser, easy to maintain</li>
-                  <li>U-bend or vertical header</li>
-                </ul>
-              </div>
-            </div>
-            <div className="tv-item">
-              <figure className="tv-item__frame">
-                <img src="assets/img/projects/Ref_Equi/IBTAccumulator.jpg" width="500" height="321" loading="lazy" alt="IBT accumulator with insulated piping" data-lightbox="assets/img/projects/Ref_Equi/IBTAccumulator.jpg" />
-              </figure>
-              <div className="tv-item__body">
-                <h3>IBT accumulator</h3>
-                <ul className="tv-ticks">
-                  <li>Regulates flow to the coils</li>
-                  <li>Process controls to monitor the system</li>
-                </ul>
-              </div>
-            </div>
-            <div className="tv-item">
-              <figure className="tv-item__frame">
-                <img src="assets/img/projects/Ref_Equi/IceBuildingTanks.jpg" width="290" height="322" loading="lazy" alt="Ice building tank" data-lightbox="assets/img/projects/Ref_Equi/IceBuildingTanks.jpg" />
-              </figure>
-              <div className="tv-item__body">
-                <h3>Ice building tanks and coils</h3>
-                <ul className="tv-ticks">
-                  <li>Coils form the ice for the process system</li>
-                  <li>Galvanised or painted coils, CAD-designed</li>
-                  <li>Steel structure or civil construction</li>
-                  <li>Insulated for minimum heat loss</li>
-                </ul>
-              </div>
-            </div>
-            <div className="tv-item">
-              <figure className="tv-item__frame">
-                <img src="assets/img/projects/Ref_Equi/PlateHeatExchangersEvaporator.jpg" width="500" height="375" loading="lazy" alt="Plate heat exchanger evaporator with refrigerant piping" data-lightbox="assets/img/projects/Ref_Equi/PlateHeatExchangersEvaporator.jpg" />
-              </figure>
-              <div className="tv-item__body">
-                <h3>Plate heat exchanger evaporator</h3>
-                <ul className="tv-ticks">
-                  <li>Low hold-up volume and approach temperature</li>
-                  <li>For brine, glycol and water cooling</li>
-                  <li>SS 316 or titanium plates; CR / HNBR gaskets</li>
-                </ul>
-              </div>
-            </div>
-            <div className="tv-item">
-              <figure className="tv-item__frame">
-                <img src="assets/img/projects/Ref_Equi/LPReciever.jpg" width="500" height="375" loading="lazy" alt="Low-pressure receiver with insulated piping" data-lightbox="assets/img/projects/Ref_Equi/LPReciever.jpg" />
-              </figure>
-              <div className="tv-item__body">
-                <h3>LP receiver</h3>
-                <ul className="tv-ticks">
-                  <li>Sized to the load factor</li>
-                  <li>Designed to avoid liquid carry-over</li>
-                  <li>Built to various codes</li>
-                </ul>
-              </div>
-            </div>
-            <div className="tv-item">
-              <figure className="tv-item__frame">
-                <img src="assets/img/projects/Ref_Equi/HermeticLiquidPump.jpg" width="500" height="375" loading="lazy" alt="Hermetic liquid refrigerant pumps" data-lightbox="assets/img/projects/Ref_Equi/HermeticLiquidPump.jpg" />
-              </figure>
-              <div className="tv-item__body">
-                <h3>Hermetic liquid pump</h3>
-                <ul className="tv-ticks">
-                  <li>Liquid refrigerant pumps for even distribution</li>
-                  <li>Works at low NPSH</li>
-                  <li>Hermetic or open type</li>
-                </ul>
-              </div>
-            </div>
-          </div>
-        </Section>
-        <Section id="freon" label="Freon" title="Freon systems">
-          <div className="tv-items">
-            <div className="tv-item">
-              <figure className="tv-item__frame">
-                <img src="assets/img/projects/Ref_Equi/FreonChillingUnit.jpg" width="500" height="361" loading="lazy" alt="Freon chilling unit with condensing units on an insulated tank" data-lightbox="assets/img/projects/Ref_Equi/FreonChillingUnit.jpg" />
-              </figure>
-              <div className="tv-item__body">
-                <h3>Freon chilling unit</h3>
-                <ul className="tv-ticks">
-                  <li>Compact cooling for any chilling application</li>
-                  <li>Various refrigerants</li>
-                  <li>Hermetic, semi-hermetic or open compressors</li>
-                </ul>
-              </div>
-            </div>
-            <div className="tv-item">
-              <figure className="tv-item__frame">
-                <img src="assets/img/projects/LiquidEggProcessing/IBT.jpg" width="500" height="361" loading="lazy" alt="Freon ice bank tank with condensing units" data-lightbox="assets/img/projects/LiquidEggProcessing/IBT.jpg" />
-              </figure>
-              <div className="tv-item__body">
-                <h3>Freon IBT system</h3>
-                <ul className="tv-ticks">
-                  <li>R22, R404A or other Freon on request</li>
-                  <li>For 1,000 to 20,000 LPD</li>
-                  <li>Mild steel or stainless-steel construction</li>
-                  <li>Scroll or reciprocating compressor</li>
-                </ul>
-              </div>
-            </div>
-            <div className="tv-item">
-              <figure className="tv-item__frame">
-                <img src="assets/img/projects/Ref_Equi/BulkMilkCooler.jpg" width="450" height="353" loading="lazy" alt="Bulk milk cooler with condensing unit" data-lightbox="assets/img/projects/Ref_Equi/BulkMilkCooler.jpg" />
-              </figure>
-              <div className="tv-item__body">
-                <h3>Bulk milk cooler</h3>
-                <ul className="tv-ticks">
-                  <li>Laser-welded pillow plate</li>
-                  <li>Conforms to ISO 5708</li>
-                </ul>
-                <a className="tv-link" href="bulkCoolers.html">
-                  {"Bulk milk coolers "}
-                  <i className="ri-arrow-right-line"></i>
-                </a>
-              </div>
-            </div>
-          </div>
-        </Section>
-        <Ask
-          title="Tell us about your application"
-          text="Send us your product, the capacity you need and how you run your plant, and we'll recommend a configuration and quote for it."
-        />
-        <More>
-          <div>
-            <Links
-              title="Brochures"
-              items={[
-                ["Refrigeration", "downloads/Refrigeration.pdf", "891 KB"],
-                ["Tube ice plant", "downloads/TubeIcePlant.pdf", "335 KB"],
-                ["Falling film chiller", "downloads/Falling%20Film%20Chiller.pdf", "431 KB"],
-              ]}
-            />
-          </div>
-          <div>
-            <Links
-              title="Related"
-              items={[
-                ["Bulk Milk Coolers", "bulkCoolers.html"],
-                ["Dimple Jacket Tanks", "dimpleJacket.html"],
-                ["Liquid Milk Process Solution", "milkprocessing.html"],
-              ]}
-            />
-          </div>
-        </More>
-      </Doc>
+      <Product
+        name="Refrigeration systems"
+        category="Industrial refrigeration system"
+        intro="Ammonia and Freon ice water systems that keep a dairy or food plant cold all day. Ammonia for 10,000 to 5,00,000 litres of milk a day, Freon for 1,000 to 20,000."
+        photo={[`${dir}CompressorSection.jpg`, 500, 375, "Ammonia compressor section with motors and piping"]}
+        facts={[["Ammonia ice bank", "10,000 to 5,00,000 LPD"], ["Freon ice bank", "1,000 to 20,000 LPD"], ["Refrigerants", "NH3, R22, R404A"], ["Chilling", "Up to 300 TR"]]}
+        range={{ title: "The ammonia plant, part by part", label: "Part", items }}
+        stories={[
+          {
+            title: "How an ice bank works",
+            img: [`${dir}IceBuildingTanks.jpg`, 290, 322, "Ice building tank"],
+            text: [
+              "A dairy needs cold to chill milk as it arrives, to cool it after pasteurising and to keep products in storage. In an ice bank, refrigerant boils inside coils in a tank of water and builds ice on them during quiet hours; when milk arrives, the stored ice chills the water quickly, so the compressors need not be sized for the peak.",
+              "The coils are designed in CAD, galvanised or painted, and the tank is insulated for minimum heat loss, in a steel structure or civil construction. Atmospheric pipe condensers are simple to maintain, and plate condensers and evaporators keep the refrigerant charge low.",
+            ],
+          },
+          {
+            title: "Freon systems for smaller plants",
+            img: [`${dir}FreonChillingUnit.jpg`, 500, 361, "Freon chilling unit with condensing units on an insulated tank"],
+            text: [
+              "Freon ice bank systems serve 1,000 to 20,000 litres of milk a day, with R22, R404A or another refrigerant on request. Compressors are scroll or reciprocating, hermetic, semi-hermetic or open, and tanks are mild steel or stainless steel.",
+              "Freon chilling units give compact cooling for any chilling duty, from 0.5 to 10 TR with brazed heat exchangers. For cooling milk at the farm or collection centre, see our bulk milk coolers.",
+            ],
+          },
+          {
+            title: "Chillers, glycol, cold rooms and controls",
+            text: [
+              "Falling film chillers give continuous, even milk cooling on ammonia or Freon. Glycol systems circulate chilled glycol from insulated buffer tanks through plate heat exchangers for process cooling and fermentation. We also build positive and negative temperature cold rooms with PUF panels and automatic defrost, and ice cream hardening chambers.",
+              "PLC and SCADA control can run the compressors, chillers, glycol and cold rooms together, with alarms, data logging and energy monitoring. Tell us your milk volume, your largest arrival at once and your other cold users, and we will size the plant.",
+            ],
+            cta: ["Ask us to size it", "contact.html"],
+          },
+        ]}
+        specs={[
+          ["Ammonia ice bank capacity", "10,000 to 5,00,000 LPD of milk; larger on request"],
+          ["Ammonia compressors", "Reciprocating and screw; single stage for medium and double stage for low-temperature duty"],
+          ["Condensers", "Atmospheric, shell and tube, plate or evaporative"],
+          ["Ammonia chilling", "Up to 300 TR, with direct expansion plate exchangers"],
+          ["Freon ice bank capacity", "1,000 to 20,000 LPD"],
+          ["Freon refrigerants", "R22, R404A, others on request"],
+          ["Freon compressors", "Scroll or reciprocating; hermetic, semi-hermetic or open"],
+          ["Freon chilling", "0.5 to 10 TR with brazed heat exchangers"],
+          ["Options", "Return water chiller, falling film chiller, glycol system"],
+          ["Control", "PLC and SCADA"],
+        ]}
+        faq={[
+          ["Ammonia or Freon: which should I choose?", "By size: ammonia ice bank systems for 10,000 to 5,00,000 litres of milk a day, Freon for 1,000 to 20,000."],
+          ["What is an ice bank?", "A tank of water where ice is built on refrigerant coils during quiet hours. The stored ice chills water quickly when milk arrives."],
+          ["Do you build cold rooms?", "Yes, positive and negative temperature cold rooms and freezing rooms, and ice cream hardening chambers."],
+        ]}
+        files={[
+          ["Refrigeration", "downloads/Refrigeration.pdf", "891 KB"],
+          ["Tube ice plant", "downloads/TubeIcePlant.pdf", "335 KB"],
+          ["Falling film chiller", "downloads/Falling%20Film%20Chiller.pdf", "431 KB"],
+        ]}
+        related={[
+          ["Bulk milk coolers", "bulkCoolers.html"],
+          ["Dimple jacket tanks and chillers", "dimpleJacket.html"],
+          ["Automation", "automation.html"],
+        ]}
+      />
     </Site>
   );
 }
