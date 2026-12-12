@@ -1,4 +1,4 @@
-import { NewsBand, NewsCard, NewsLine, s } from "@/components/News";
+import { NewsCard, NewsLine, s } from "@/components/News";
 import { Site } from "@/components/Site";
 import { formatDate, getNews } from "@/lib/news";
 import { SITE } from "@/lib/site";
@@ -43,8 +43,6 @@ export default async function Page() {
           ))}
           {news.length === 0 && <p className={s.lede}>There's no news yet. Follow us on LinkedIn for updates from the factory.</p>}
         </div>
-
-        <NewsBand />
       </main>
     </Site>
   );

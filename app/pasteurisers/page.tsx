@@ -33,7 +33,6 @@ export default function Page() {
               "Match the pasteurizer to the hourly flow your filling or packing line takes, not only to the daily volume, because the two run together. Milk, flavoured milk and juice need different temperatures and holding times, and we set the heating, holding tube and controls for your product.",
               "The heating section needs hot water or steam and the cooling section chilled water or another cold medium, so tell us what you have on site. Manual operation keeps the system simple; automatic control holds the temperatures for you and suits larger lines.",
             ],
-            cta: ["Ask us to size it", "contact.html"],
           },
           {
             title: "Cleaning and checks",

@@ -74,21 +74,6 @@ export default function Page() {
             </ol>
           </div>
         </section>
-
-        <section className="tv-section tv-section--tight">
-          <div className="tv-wrap">
-            <div className="tv-cta">
-              <div className="tv-cta__text">
-                <h2 className="tv-h2">Tell us what you want to make.</h2>
-                <p>Send your product, capacity and site. We will reply with a scheme and a budget.</p>
-              </div>
-              <div className="tv-cta__actions">
-                <a href="contact.html" className="tv-btn tv-btn--primary">Contact us</a>
-                <a href="mailto:sales@tavron.net" className="tv-btn tv-btn--on-dark">sales@tavron.net</a>
-              </div>
-            </div>
-          </div>
-        </section>
       </main>
     </Site>
   );

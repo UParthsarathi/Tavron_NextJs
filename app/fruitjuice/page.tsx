@@ -64,15 +64,12 @@ export default function Page() {
           ["What do you need from me for a quote?", "The fruit and product, how much you want to process a day, and your site. We come back with a scheme and a budget."],
         ]}
         close={{
-          title: "Planning a fruit or juice plant?",
-          ask: "the fruit, your product, how much you process a day and your site",
           files: [
             ["Juice pasteuriser brochure", "downloads/JUICE-PASTEURIZER.pdf", "372 KB"],
             ["Fruit pulp evaporator", "downloads/Fruits%20pulp%20forced%20circulation%20evaporator.pdf", "204 KB"],
             ["Aseptic processing", "downloads/ASEPTIC-PROCESSING.pdf", "660 KB"],
           ],
         }}
-        wa="to discuss a fruit or juice plant"
       />
     </Site>
   );

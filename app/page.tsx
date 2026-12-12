@@ -185,27 +185,6 @@ export default async function Page() {
             </div>
           </div>
         </section>
-        <section className="tv-section">
-          <div className="tv-wrap">
-            <div className="tv-cta tv-reveal">
-              <div className="tv-cta__text">
-                <span className="tv-eyebrow">Get in touch</span>
-                <h2 className="tv-h2">Tell us about your line.</h2>
-                <p>Send your capacity and product mix. We'll come back with a scheme and a budget.</p>
-              </div>
-              <div className="tv-cta__actions">
-                <a href="contact.html" className="tv-btn tv-btn--primary">
-                  {"Request a quote "}
-                  <i className="ri-arrow-right-line"></i>
-                </a>
-                <a href="mailto:sales@tavron.net" className="tv-btn tv-btn--on-dark">
-                  <i className="ri-mail-line"></i>
-                  {" sales@tavron.net"}
-                </a>
-              </div>
-            </div>
-          </div>
-        </section>
       </main>
     </Site>
   );

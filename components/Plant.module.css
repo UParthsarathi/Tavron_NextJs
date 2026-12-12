@@ -72,15 +72,14 @@
 .page .faq p { margin: 0 0 22px; max-width: 72ch; line-height: 1.7; color: var(--slate); }
 
 /* ---- the next step: a pale band before the footer ---- */
-.page .close { margin-top: 96px; padding: 80px 0; background: var(--ground); }
-.page .closeIn { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px 64px; }
-.page .files { display: flex; flex-wrap: wrap; gap: 10px 28px; margin-top: 28px; }
+.page .close { margin-top: 96px; padding: 56px 0 96px; border-top: 1px solid var(--line); }
+.page .files { display: flex; flex-wrap: wrap; gap: 10px 28px; margin-top: 20px; }
 .page .files a { font-size: .95rem; font-weight: 600; }
 .page .files small { margin-left: 6px; font-weight: 500; color: var(--soft); }
 
 @media (max-width: 900px) {
   .page { padding-top: 100px; }
-  .page .hero, .page .closeIn { grid-template-columns: 1fr; gap: 28px; }
+  .page .hero { grid-template-columns: 1fr; gap: 28px; }
   .page .block { padding-top: 64px; }
   .page .facts { grid-auto-flow: row; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 20px; margin-top: 48px; border-bottom: 0; }
   .page .facts div, .page .facts div + div { padding: 16px 0; border-left: 0; border-bottom: 1px solid var(--hair); }
@@ -89,7 +88,7 @@
   .page .equip li { grid-template-columns: 64px minmax(0, 1fr); gap: 16px; }
   .page .equip img, .page .equip li > span { width: 64px; height: 64px; }
   .page .specs th { width: 40%; }
-  .page .close { margin-top: 72px; padding: 56px 0; }
+  .page .close { margin-top: 72px; padding: 40px 0 72px; }
 }
 @media (max-width: 560px) {
   .page .act :global(.tv-btn) { flex: 1 1 100%; }

@@ -54,7 +54,6 @@ export default function Page() {
               "Work out how much water must be removed each hour from the feed rate and its solids. Concentrating the feed in an evaporator first leaves far less water to dry.",
               "A rotary atomiser handles a wide range of feeds; nozzles give a coarser, more even particle. Tell us the product, its solids, the powder you need and the heating you have on site, and we will size the dryer.",
             ],
-            cta: ["Talk to us about your product", "contact.html"],
           },
         ]}
         specs={[

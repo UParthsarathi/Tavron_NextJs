@@ -58,7 +58,6 @@ export default function Page() {
               "Falling film chillers give continuous, even milk cooling on ammonia or Freon. Glycol systems circulate chilled glycol from insulated buffer tanks through plate heat exchangers for process cooling and fermentation. We also build positive and negative temperature cold rooms with PUF panels and automatic defrost, and ice cream hardening chambers.",
               "PLC and SCADA control can run the compressors, chillers, glycol and cold rooms together, with alarms, data logging and energy monitoring. Tell us your milk volume, your largest arrival at once and your other cold users, and we will size the plant.",
             ],
-            cta: ["Ask us to size it", "contact.html"],
           },
         ]}
         specs={[

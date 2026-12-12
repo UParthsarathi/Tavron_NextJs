@@ -36,7 +36,6 @@ export default function Page() {
               "Start with the flow at the busiest point, such as tanker unloading or the pasteurizer feed, and size for that peak rather than the daily average. Then the head: the pressure the pump must develop to lift the liquid and push it through pipes, bends, valves and equipment such as a plate heat exchanger or a CIP spray ball.",
               "The product matters too. Milk, juice and CIP solutions pump easily; syrups, concentrates and pulps need the open impeller and a larger motor. SS 316 is the better choice for salty or acidic products and strong cleaning chemicals. Tell us the liquid, the flow and the line, and we will select the pump.",
             ],
-            cta: ["Ask us to size it", "contact.html"],
           },
           {
             title: "Running and care",

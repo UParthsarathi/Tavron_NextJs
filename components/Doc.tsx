@@ -4,7 +4,6 @@
 //     <Specs items={…} />      key facts beside the hero photo
 //     <Section …>…</Section>   a numbered content section
 //       <Faq items={…} />      questions and answers
-//     <Ask … />                enquiry box
 //     <More>                   brochures and related pages, one <div> per column
 //       <div><Links … /></div>
 //     </More>
@@ -87,24 +86,6 @@ export function Faq({ items }: { items: [string, string][] }) {
           <p>{a}</p>
         </details>
       ))}
-    </div>
-  );
-}
-
-type AskProps = { title: string; text: string; button?: string; photo?: React.ReactNode; id?: string };
-
-export function Ask({ title, text, button, photo, id = "enquire" }: AskProps) {
-  return (
-    <div className={photo ? "tv-doc__ask" : "tv-doc__ask tv-doc__ask--plain"} id={id}>
-      {photo && <figure className="tv-doc__ask-photo">{photo}</figure>}
-      <div>
-        <h2>{title}</h2>
-        <p>{text}</p>
-        <div className="tv-doc__cta">
-          <Quote label={button} />
-          <a href="tel:+919176610713" className="tv-btn tv-btn--ghost"><i className="ri-phone-line"></i>{" +91 91766 10713"}</a>
-        </div>
-      </div>
     </div>
   );
 }

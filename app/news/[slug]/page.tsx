@@ -1,5 +1,5 @@
 import { notFound } from "next/navigation";
-import { NewsBand, NewsCard, NewsMeta, s } from "@/components/News";
+import { NewsCard, NewsMeta, s } from "@/components/News";
 import { Site } from "@/components/Site";
 import { formatDate, getNews, getNewsItem } from "@/lib/news";
 import { SITE } from "@/lib/site";
@@ -91,8 +91,6 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
             <div className={s.cards}>{others.map((n) => <NewsCard key={n.slug} item={n} />)}</div>
           </section>
         )}
-
-        <NewsBand />
       </main>
     </Site>
   );

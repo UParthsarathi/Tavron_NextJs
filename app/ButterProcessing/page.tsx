@@ -53,15 +53,12 @@ export default function Page() {
           ["What do you need from me for a quote?", "How much cream or butter a day; whether you want butter, ghee or both; and the site, with its building, space and utilities. We come back with a scheme and a budget."],
         ]}
         close={{
-          title: "Planning a butter and ghee plant?",
-          ask: "how much cream or butter you handle a day, whether you want butter, ghee or both, and your site",
           files: [
             ["Butter & ghee plant brochure", "downloads/Butter%20&%20Ghee%20Plant.pdf", "507 KB"],
             ["Butter churn", "downloads/Butter%20CHURN.pdf", "208 KB"],
             ["Ghee plants", "gheeprocessing.html"],
           ],
         }}
-        wa="to discuss a butter and ghee plant"
       />
     </Site>
   );

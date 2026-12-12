@@ -55,7 +55,6 @@ export default function Page() {
               "Products that stay free-flowing as they concentrate suit falling film. Products that become very thick or tend to scale, such as fruit pulp, suit forced circulation, which pumps the product through the tubes.",
               "The solids going in and coming out set how much water must be removed, and so the size. More effects use less steam but cost more to build, so the steam price and running hours decide the balance. Send us the product, the feed rate and the solids, and we will propose a design.",
             ],
-            cta: ["Talk to us about your product", "contact.html"],
           },
         ]}
         specs={[

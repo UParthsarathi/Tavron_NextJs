@@ -57,15 +57,12 @@ export default function Page() {
           ["What do you need from me for a quote?", "How much milk a day, in litres; the cheese you make; and what you'd like to do with the whey. We come back with a scheme and a budget."],
         ]}
         close={{
-          title: "Planning a cheese plant?",
-          ask: "how much milk you handle a day, the cheese you make and what you'd like to do with the whey",
           files: [
             ["Cheese plant brochure", "downloads/Cheese%20Plant.pdf", "1.1 MB"],
             ["Whey processing plants", "whey.html"],
             ["Paneer plants", "PaneerProcessing.html"],
           ],
         }}
-        wa="to discuss a cheese plant"
       />
     </Site>
   );

@@ -45,7 +45,6 @@ export default function Page() {
               "Size the tank for the largest quantity it has to hold at once: a full day's reception, or the batch waiting for the next process. Horizontal tanks suit low buildings; vertical tanks and silos save floor space, and silos can stand outdoors with only the outlet end inside.",
               "Keep the air vent clear so the tank can breathe as it fills and empties, since a blocked vent can damage a tank, and keep the insulation cladding sealed, because wet insulation loses its effect.",
             ],
-            cta: ["Ask us to size it", "contact.html"],
           },
         ]}
         specs={[

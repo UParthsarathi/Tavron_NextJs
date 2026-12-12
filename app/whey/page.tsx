@@ -51,15 +51,12 @@ export default function Page() {
           ["What do you need from me for a quote?", "How much whey a day, in litres; what you want from it, powder, WPC or lactose; and the site, with its building, space and utilities. We come back with a scheme and a budget."],
         ]}
         close={{
-          title: "Planning a whey plant?",
-          ask: "how much whey you handle a day, what you want from it (powder, WPC or lactose) and your site",
           files: [
             ["Whey processing brochure", "downloads/whey%20processing.pdf", "571 KB"],
             ["Casein & whey plant", "downloads/CASEIN-WHEY-PLANT.pdf", "603 KB"],
             ["Cheese plants", "CheeseProcessing.html"],
           ],
         }}
-        wa="to discuss a whey plant"
       />
     </Site>
   );

@@ -50,15 +50,12 @@ export default function Page() {
           ["What do you need from me for a quote?", "How much milk a day, in litres; your products and packs, curd, yogurt or both; and the site, with its building, space and utilities. We come back with a scheme and a budget."],
         ]}
         close={{
-          title: "Planning a curd and yogurt plant?",
-          ask: "how much milk you handle a day, your products and packs, and your site",
           files: [
             ["Curd plant brochure", "downloads/Curd.pdf", "973 KB"],
             ["Liquid milk plants", "milkprocessing.html"],
             ["Flavoured milk plants", "FlavouredMilkProcessing.html"],
           ],
         }}
-        wa="to discuss a curd and yogurt plant"
       />
     </Site>
   );

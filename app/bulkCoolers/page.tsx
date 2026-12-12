@@ -85,7 +85,6 @@ export default function Page() {
               "Size the tank for all the milk it holds before it is emptied, not for a single collection. If milk comes in morning and evening and the tanker calls once a day, the tank has to hold both.",
               "How fast a delivery cools depends on the refrigeration as much as on the tank. Tell us your daily volume, your largest single delivery and how quickly it must be cooled, and we will size the tank and the condensing unit together.",
             ],
-            cta: ["Ask us to size it", "contact.html"],
           },
         ]}
         specs={[

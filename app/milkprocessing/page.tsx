@@ -67,15 +67,12 @@ export default function Page() {
           ["What happens after the plant is handed over?", "We support it: contract or resident maintenance, replacement of worn equipment, and upgrades of controls and software."],
         ]}
         close={{
-          title: "Planning a liquid milk plant?",
-          ask: "how much milk you handle a day, your product mix and your site",
           files: [
             ["Milk plant brochure", "downloads/Milk%20Plant.pdf", "1.8 MB"],
             ["Milk powder plants", "milkpowder.html"],
             ["Curd and yogurt plants", "CurdYogurtProcessing.html"],
           ],
         }}
-        wa="to discuss a liquid milk plant"
       />
     </Site>
   );

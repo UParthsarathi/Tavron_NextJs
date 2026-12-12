@@ -1240,32 +1240,9 @@
 
 
 /* --------------------------------------------------------------------------
-   18. Image numbers for client review — .tv-numbered on <body> badges every
-   photo in page order, so feedback can say "swap image 7". On for every page while
-   the client reviews; drop the class from each <body> to remove them.
+   18. Photo numbers for the client's photo review: drawn by components/PhotoNumbers.tsx,
+   which styles each badge inline so no page style can reach it.
    -------------------------------------------------------------------------- */
-.tv-numbered { counter-reset: tv-img; }
-.tv-numbered :is(.tv-hero__slide, .tv-ind, .tv-prod__media, .tv-split__figure, .tv-doc__photo, .tv-size__frame, .tv-doc__ask-photo, .tv-viewer__thumbs button, .tv-item__frame, .tv-doc__fig, .tv-person__photo, .tv-strip__img, .tv-uses__img, .tv-doccert, .tv-num)::after {
-  counter-increment: tv-img; content: counter(tv-img);
-  position: absolute; top: 12px; left: 12px; z-index: 2;
-  min-width: 34px; height: 34px; padding: 0 8px; border-radius: 999px;
-  display: grid; place-items: center;
-  background: #00AEEF; color: #0A1A2A; border: 2px solid #fff;
-  font: 700 15px/1 var(--f-display); box-shadow: 0 4px 12px rgba(0,0,0,.25);
-}
-/* .tv-num marks a picture in a component's own CSS module; :where() keeps a sticky photo sticky */
-.tv-numbered :where(.tv-num) { position: relative; }
-/* the closed tank's two views are numbered on their thumbnails, which need a smaller badge */
-.tv-numbered .tv-viewer__thumbs button { position: relative; }
-.tv-numbered .tv-viewer__thumbs button::after {
-  top: 2px; left: 2px; min-width: 18px; height: 18px; padding: 0 4px;
-  border-width: 1px; font-size: 11px;
-}
-/* hero slides start under the fixed header */
-.tv-numbered .tv-hero__slide::after { top: 84px; left: 16px; }
-@media (max-width: 991px) {
-  .tv-numbered .tv-hero__slide::after { top: 12px; }
-}
 
 /* --------------------------------------------------------------------------
    19. Shared document pages — every product, plant and company page

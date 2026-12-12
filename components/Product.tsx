@@ -9,7 +9,7 @@ import s from "./Product.module.css";
 // beside downloads and related products. No cards, bullets, numbering or capital-letter labels.
 // Publishes Product (and FAQPage) data for search engines.
 
-export type Story = { title: string; text: string[]; img?: Img; cta?: [label: string, href: string] };
+export type Story = { title: string; text: string[]; img?: Img };
 
 type Props = {
   /** breadcrumb name */
@@ -36,12 +36,7 @@ type Props = {
 const abs = (src: string) => `https://tavron.net/${src}`;
 
 function Paras({ st }: { st: Story }) {
-  return (
-    <>
-      {st.text.map((t) => <p key={t.slice(0, 48)}>{t}</p>)}
-      {st.cta && <p className={s.act}><a href={st.cta[1]} className="tv-btn tv-btn--primary">{st.cta[0]}</a></p>}
-    </>
-  );
+  return <>{st.text.map((t) => <p key={t.slice(0, 48)}>{t}</p>)}</>;
 }
 
 /** A titled section in the page's rhythm, for content a page needs beyond the standard parts. */

@@ -70,15 +70,12 @@ export default function Page() {
           ["What do you need from me for a quote?", "The product, how much water you need to evaporate an hour or how much powder you want, and your site. We come back with a scheme and a budget."],
         ]}
         close={{
-          title: "Planning a spray dryer?",
-          ask: "your product, the capacity you need and your site",
           files: [
             ["Spray dryer brochure", "downloads/Spray%20Dryer.pdf", "532 KB"],
             ["Coffee & tea extract dryer", "downloads/Cofee%20Tea%20Extract%20Evaporator%20and%20Spray%20Dryer.pdf", "672 KB"],
             ["Table-top spray dryer", "downloads/Table%20Top%20Spray%20Dryer.pdf", "676 KB"],
           ],
         }}
-        wa="to discuss a spray dryer plant"
       />
     </Site>
   );

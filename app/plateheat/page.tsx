@@ -43,7 +43,6 @@ export default function Page() {
               "The flow and the temperatures on both sides decide the heat load, and from that the plate area. High-theta plates give more heat transfer but more pressure drop; low-theta plates give less of both. Products with fibre, pulp or suspended solids need wide-gap plates, and very thick products may suit a tubular exchanger better.",
               "SS 304 suits most food duty, SS 316 or 316L salty or acidic products, and titanium high-chloride liquids such as brine. Gaskets are nitrile, EPDM or Viton, chosen for the temperature and the cleaning chemicals, and fitted without glue.",
             ],
-            cta: ["Send us the duty", "contact.html"],
           },
           {
             title: "Cleaning and re-gasketing",

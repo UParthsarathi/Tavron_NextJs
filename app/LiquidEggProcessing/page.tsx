@@ -45,15 +45,12 @@ export default function Page() {
         ]}
         dairies={false}
         close={{
-          title: "Planning a liquid egg plant?",
-          ask: "how much egg liquid you handle a day, whether you want liquid egg, egg powder or both, and your site",
           files: [
             ["Liquid egg plant brochure", "downloads/Egg%20Liquid.pdf", "769 KB"],
             ["Tubular heat exchangers", "tubularheat.html"],
             ["Food & beverage equipment", "food-beverages.html"],
           ],
         }}
-        wa="to discuss a liquid egg plant"
       />
     </Site>
   );

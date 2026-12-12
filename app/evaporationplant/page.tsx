@@ -70,15 +70,12 @@ export default function Page() {
           ["What do you need from me for a quote?", "The product, how much you feed an hour and how concentrated you want it, and your site. We come back with a scheme and a budget."],
         ]}
         close={{
-          title: "Planning an evaporator?",
-          ask: "your product, the feed an hour, the concentration you need and your site",
           files: [
             ["Evaporator brochure", "downloads/Evaporator.pdf", "544 KB"],
             ["Forced circulation evaporator", "downloads/Evaporator%20Force%20Circulation.pdf", "164 KB"],
             ["Fruit pulp evaporator", "downloads/Fruits%20pulp%20forced%20circulation%20evaporator.pdf", "204 KB"],
           ],
         }}
-        wa="to discuss an evaporation plant"
       />
     </Site>
   );

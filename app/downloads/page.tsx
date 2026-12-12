@@ -1,4 +1,4 @@
-import { Ask, Doc, Links, More } from "@/components/Doc";
+import { Doc, Links, More } from "@/components/Doc";
 import { Site } from "@/components/Site";
 
 export default function Page() {
@@ -120,11 +120,6 @@ export default function Page() {
             />
           </div>
         </More>
-        <Ask
-          title="Tell us about your line."
-          text="Send your capacity and product mix. We'll come back with a scheme and a budget."
-          button="Contact us"
-        />
       </Doc>
     </Site>
   );

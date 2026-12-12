@@ -62,14 +62,11 @@ export default function Page() {
           ["What do you need from me for a quote?", "Your product (coconut milk, cream or powder), how much you want to make a day, and your site. We come back with a scheme and a budget."],
         ]}
         close={{
-          title: "Planning a coconut milk plant?",
-          ask: "your product, how much you make a day and your site",
           files: [
             ["Coconut milk plant brochure", "downloads/Coconut%20Milk%20Plant.pdf", "840 KB"],
             ["Spray dryer plants", "spraydryerplant.html"],
           ],
         }}
-        wa="to discuss a coconut milk plant"
       />
     </Site>
   );

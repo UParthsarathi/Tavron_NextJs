@@ -46,7 +46,6 @@ export default function Page() {
               "Each tank holds one solution: pre-rinse water, caustic, acid or hot water. Separate caustic and acid tanks let the solutions be reused across cycles instead of being made up fresh each time.",
               "If tanks and lines must be cleaned while other equipment is still producing, you need more than one circuit. The pipe sizes in your plant decide the supply pump. A standard sequence suits most plants, and a customised one handles special equipment.",
             ],
-            cta: ["Ask us to size it", "contact.html"],
           },
           {
             title: "Cleaning you can check",

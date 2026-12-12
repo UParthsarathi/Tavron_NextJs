@@ -58,15 +58,12 @@ export default function Page() {
           ["What do you need from me for a quote?", "How much mix a day, in litres; your products, cups, cones, sticks or bulk; and the site, with its building, space and utilities. We come back with a scheme and a budget."],
         ]}
         close={{
-          title: "Planning an ice cream plant?",
-          ask: "how much mix you make a day, your products (cups, cones, sticks or bulk) and your site",
           files: [
             ["Ice cream plant brochure", "downloads/Ice%20Cream%20Plant.pdf", "754 KB"],
             ["Softy ice cream machine", "downloads/Ice%20cream%20Softy.pdf", "390 KB"],
             ["Flavoured milk plants", "FlavouredMilkProcessing.html"],
           ],
         }}
-        wa="to discuss an ice cream plant"
       />
     </Site>
   );

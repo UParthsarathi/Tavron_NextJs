@@ -28,7 +28,7 @@ export function NewsCard({ item, eager = false }: { item: NewsItem; eager?: bool
   return (
     <article className={s.card} data-type={item.type.toLowerCase()}>
       {item.image ? (
-        <figure className={`${s.cardPhoto} tv-num`}>
+        <figure className={`${s.cardPhoto}`}>
           <img src={item.image.src} width={item.image.width} height={item.image.height} loading={eager ? undefined : "lazy"} alt={item.image.alt} />
         </figure>
       ) : (
@@ -64,7 +64,7 @@ export function NewsRow({ item }: { item: NewsItem }) {
   return (
     <article className={s.row} data-type={item.type.toLowerCase()}>
       {item.image && (
-        <figure className={`${s.rowPhoto} tv-num`}>
+        <figure className={`${s.rowPhoto}`}>
           <img src={item.image.src} width={item.image.width} height={item.image.height} loading="lazy" alt={item.image.alt} />
         </figure>
       )}
@@ -99,20 +99,3 @@ export function NewsStrip({ items }: { items: NewsItem[] }) {
   );
 }
 
-/** closing band on the news pages */
-export function NewsBand() {
-  return (
-    <section className={s.band}>
-      <div className={`${s.wrap} ${s.bandGrid}`}>
-        <div>
-          <h2 className={s.bandTitle}>Tell us about your line.</h2>
-          <p className={s.bandText}>Send your capacity and product mix. We&apos;ll come back with a scheme and a budget.</p>
-        </div>
-        <div className={s.bandActions}>
-          <a href="contact.html" className="tv-btn tv-btn--primary">Request a quotation</a>
-          <a href="https://www.linkedin.com/company/tavron-engineers" target="_blank" rel="noopener" className="tv-btn tv-btn--on-dark">Follow us on LinkedIn</a>
-        </div>
-      </div>
-    </section>
-  );
-}

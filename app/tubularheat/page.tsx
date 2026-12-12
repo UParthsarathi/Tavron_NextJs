@@ -50,7 +50,6 @@ export default function Page() {
               "Thin, clean liquids are usually handled most economically on plates. Concentrates, pulps and products with fibre or particles are the reason to choose tubular.",
               "Tube-in-tube suits viscous food products and pasteurising; shell-and-tube suits large utility and process duties. Send us the product, how thick it is, the flow and the temperatures, and we will recommend one.",
             ],
-            cta: ["Ask us which one", "contact.html"],
           },
         ]}
         specs={[

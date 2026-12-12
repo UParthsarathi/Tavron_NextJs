@@ -58,15 +58,12 @@ export default function Page() {
           ["What do you need from me for a quote?", "How much milk a day, in litres; your packs, glass or PET bottles, or aseptic; and the site, with its building, space and utilities. We come back with a scheme and a budget."],
         ]}
         close={{
-          title: "Planning a flavoured milk plant?",
-          ask: "how much milk you handle a day, your packs (glass or PET bottles, or aseptic) and your site",
           files: [
             ["Flavoured milk plant brochure", "downloads/Flavour%20Milk%20Plant.pdf", "572 KB"],
             ["Sterilizer", "downloads/Sterlizer.pdf", "463 KB"],
             ["Liquid milk plants", "milkprocessing.html"],
           ],
         }}
-        wa="to discuss a flavoured milk plant"
       />
     </Site>
   );

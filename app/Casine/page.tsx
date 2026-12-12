@@ -53,15 +53,12 @@ export default function Page() {
           ["What do you need from me for a quote?", "How much skim milk a day, in litres; what you'd like to do with the whey; and the site, with its building, space and utilities. We come back with a scheme and a budget."],
         ]}
         close={{
-          title: "Planning a casein plant?",
-          ask: "how much skim milk you handle a day, what you'd like to do with the whey, and your site",
           files: [
             ["Casein & whey plant brochure", "downloads/CASEIN-WHEY-PLANT.pdf", "603 KB"],
             ["Whey processing plants", "whey.html"],
             ["Milk powder plants", "milkpowder.html"],
           ],
         }}
-        wa="to discuss a casein plant"
       />
     </Site>
   );

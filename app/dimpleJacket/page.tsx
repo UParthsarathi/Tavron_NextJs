@@ -43,7 +43,6 @@ export default function Page() {
               "Steam and high-pressure media need a jacket built for the pressure, which laser-welded dimple and limpet jackets handle best; chilled water and glycol work in any type. How fast the product must be heated or cooled decides the jacket area, and we calculate it with design software.",
               "Tanks are cleaned in place with a spray ball, and process and service valves can be automated under PLC control. Keep the jacket's drain and vent working so condensate or air does not collect and cut heat transfer.",
             ],
-            cta: ["Ask us to size it", "contact.html"],
           },
         ]}
         specs={[

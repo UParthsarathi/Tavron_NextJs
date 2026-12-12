@@ -32,7 +32,6 @@ export default function Page() {
               "If your plant has a boiler, the steam-heated khova pan is the natural choice. Without steam, the multi-purpose vat makes the same products, heated by its own LPG or diesel burner.",
               "Vats start from 60 L, in SS 304 or SS 316. Tell us the product, the batch size and whether you have steam, and we will recommend a pan or a vat.",
             ],
-            cta: ["Ask us which one", "contact.html"],
           },
         ]}
         specs={[

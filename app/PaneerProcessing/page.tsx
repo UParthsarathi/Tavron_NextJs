@@ -51,15 +51,12 @@ export default function Page() {
           ["What do you need from me for a quote?", "How much milk a day, in litres; the batch size and how many batches a day; and the site, with its building, space and utilities. We come back with a scheme and a budget."],
         ]}
         close={{
-          title: "Planning a paneer plant?",
-          ask: "how much milk you handle a day, your batch size and batches a day, and your site",
           files: [
             ["Paneer plant brochure", "downloads/Paneer%20Plant.pdf", "881 KB"],
             ["Liquid milk plants", "milkprocessing.html"],
             ["Cheese plants", "CheeseProcessing.html"],
           ],
         }}
-        wa="to discuss a paneer plant"
       />
     </Site>
   );

@@ -1,5 +1,6 @@
 import type { Viewport } from "next";
 import { Behaviour } from "@/components/Behaviour";
+import { PhotoNumbers } from "@/components/PhotoNumbers";
 
 // The old pages say "1.0", and the markup has to match character for character.
 export const viewport: Viewport = { width: "device-width", initialScale: "1.0" as unknown as number };
@@ -37,13 +38,15 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       </head>
       {/* The data-aos-* attributes are what main.js's AOS.init() left on every old page. Nothing on
           the site uses AOS, but they are part of the markup, so they stay until a separate decision. */}
-      <body className="tv tv--light-top tv-numbered" data-aos-easing="ease" data-aos-duration="1000" data-aos-delay="0">
+      <body className="tv tv--light-top" data-aos-easing="ease" data-aos-duration="1000" data-aos-delay="0">
         {children}
         <link href="assets/img/favicon.png" rel="icon" />
         <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon" />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="" />
         <Behaviour />
+        {/* photo number badges for the client's photo review; remove to switch off */}
+        <PhotoNumbers />
       </body>
     </html>
   );

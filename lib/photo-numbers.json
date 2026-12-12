@@ -1,0 +1,311 @@
+{
+"": [
+"assets/img/hero/hero-aisle.jpg",
+"assets/img/hero/hero-tank.jpg",
+"assets/img/hero/hero-vessels.jpg",
+"assets/img/news/foodpro23-stand.jpg",
+"assets/img/news/dispatch-2022-03.jpg",
+"assets/img/news/dispatch-2022-02.jpg",
+"assets/img/industries/dairy.jpg",
+"assets/img/industries/food-beverages.jpg",
+"assets/img/industries/chemicals.jpg",
+"assets/img/industries/nutraceuticals.jpg",
+"assets/img/industries/pharma.jpg",
+"assets/img/industries/cosmetics.jpg",
+"assets/img/home-phe.jpg",
+"assets/img/coolers/dx-horizontal-open.jpg",
+"assets/img/dimpleJacket/dimple-jacket.jpg",
+"assets/img/evp/forced-circulation-evaporator.jpg",
+"assets/img/spray/spray-dryer.jpg",
+"assets/img/pumps/pumps1b.jpg",
+"assets/img/projects/MilkProcessing/milkpro2b.jpg",
+"assets/img/projects/Ref_Equi/CompressorSection.jpg",
+"assets/img/slides/slide2x1366.jpg"
+],
+"about": [
+"assets/img/team/tavron_samuel.jpg",
+"assets/img/team/tavron_mani.jpg"
+],
+"team": [
+"assets/img/team/tavron_samuel.jpg",
+"assets/img/team/tavron_mani.jpg",
+"assets/img/team-hierarchy.png"
+],
+"why": [
+"assets/img/hero/hero-aisle.jpg"
+],
+"dairy": [
+"assets/img/industries/dairy.jpg"
+],
+"food-beverages": [
+"assets/img/industries/food-beverages.jpg"
+],
+"chemicals": [
+"assets/img/industries/chemicals.jpg"
+],
+"nutraceuticals": [
+"assets/img/industries/nutraceuticals.jpg"
+],
+"pharma": [
+"assets/img/industries/pharma.jpg"
+],
+"cosmetics": [
+"assets/img/industries/cosmetics.jpg"
+],
+"milkprocessing": [
+"assets/img/projects/MilkProcessing/milkpro7b.jpg",
+"assets/img/projects/MilkProcessing/milkpro1b.jpg",
+"assets/img/projects/MilkProcessing/milkpro6b.jpg",
+"assets/img/projects/LiquidEggProcessing/IBT.jpg",
+"assets/img/pumps/pumps1b.jpg",
+"assets/img/projects/MilkProcessing/milkpro2b.jpg"
+],
+"milkpowder": [
+"assets/img/projects/MilkProcessing/milkpro5b.jpg",
+"assets/img/projects/milk-powder-processing/triple-effect-evaporator.jpg",
+"assets/img/projects/milk-powder-processing/multi-pass-calindria.jpg",
+"assets/img/projects/milk-powder-processing/thermal-vapour-re-compressor.jpg",
+"assets/img/projects/milk-powder-processing/spray-dryer.jpg",
+"assets/img/projects/milk-powder-processing/efficient-cyclone-system.jpg",
+"assets/img/projects/milk-powder-processing/vibro-fluid-bed.jpg",
+"assets/img/projects/MilkProcessing/milkpro2b.jpg"
+],
+"ButterProcessing": [
+"assets/img/projects/butter-processing/ButterChurn.jpg",
+"assets/img/projects/butter-processing/ButterMeltingVAT.jpg",
+"assets/img/projects/ghee-processing/ghee_boiler.jpg",
+"assets/img/projects/ghee-processing/ghee-setting-tank.jpg",
+"assets/img/projects/ghee-processing/ghee-clarifier.jpg",
+"assets/img/projects/MilkProcessing/milkpro2b.jpg"
+],
+"gheeprocessing": [
+"assets/img/projects/ghee-processing/ghee_boiler.jpg",
+"assets/img/pumps/pumps1b.jpg",
+"assets/img/projects/ghee-processing/ghee-setting-tank.jpg",
+"assets/img/projects/ghee-processing/ghee-clarifier.jpg",
+"assets/img/projects/MilkProcessing/milkpro2b.jpg"
+],
+"PaneerProcessing": [
+"assets/img/projects/paneer-processing/MILK-HEATING-SYSTEM.jpg",
+"assets/img/projects/paneer-processing/PANEER-COAGULATION-TANK.jpg",
+"assets/img/projects/paneer-processing/Paneer-Hoops.jpg",
+"assets/img/projects/paneer-processing/PANEER-PRESS.jpg",
+"assets/img/projects/paneer-processing/PANEER-COOLING-TANK.jpg",
+"assets/img/projects/paneer-processing/PANEER-COLD-STORE.jpg"
+],
+"CheeseProcessing": [
+"assets/img/projects/cheese-processing/Cheese-VAT.jpg",
+"assets/img/projects/MilkProcessing/milkpro7b.jpg",
+"assets/img/projects/cheese-processing/chees-press.jpg",
+"assets/img/projects/cheese-processing/Cheese-Cooker.jpg",
+"assets/img/projects/cheese-processing/Cold-Store-Room.jpg",
+"assets/img/projects/cheese-processing/WheyCollectionTank.jpg",
+"assets/img/projects/cheese-processing/WheyProcessingLine.jpg",
+"assets/img/projects/MilkProcessing/milkpro2b.jpg"
+],
+"Casine": [
+"assets/img/projects/casein/wet-casein-line.jpg",
+"assets/img/projects/casein/Decanters.jpg",
+"assets/img/projects/casein/RingDryer.jpg",
+"assets/img/projects/casein/Whey-Filtration-System.jpg",
+"assets/img/projects/whey/falling-film-evaporator.jpg",
+"assets/img/projects/MilkProcessing/milkpro5b.jpg",
+"assets/img/projects/MilkProcessing/milkpro2b.jpg"
+],
+"CurdYogurtProcessing": [
+"assets/img/projects/MilkProcessing/milkpro7b.jpg",
+"assets/img/projects/MilkProcessing/milkpro6b.jpg",
+"assets/img/pumps/pumps1b.jpg",
+"assets/img/projects/MilkProcessing/milkpro1b.jpg",
+"assets/img/projects/MilkProcessing/milkpro2b.jpg"
+],
+"IcecreamProcessing": [
+"assets/img/projects/MilkProcessing/milkpro7b.jpg",
+"assets/img/projects/IceCreamProcessing/MixPreparationSection.jpg",
+"assets/img/projects/IceCreamProcessing/PlateHeatExchanger.jpg",
+"assets/img/projects/IceCreamProcessing/Homoginizer.jpg",
+"assets/img/projects/IceCreamProcessing/AgingTank.jpg",
+"assets/img/projects/MilkProcessing/milkpro2b.jpg"
+],
+"FlavouredMilkProcessing": [
+"assets/img/projects/FlavouredMilkPro/flamilkpro5b.jpg",
+"assets/img/projects/FlavouredMilkPro/Multi Purpose Vat.jpg",
+"assets/img/projects/FlavouredMilkPro/flamilkpro3b.jpg",
+"assets/img/projects/FlavouredMilkPro/sterlizer.png",
+"assets/img/projects/FlavouredMilkPro/Delta HMI Screen.jpg",
+"assets/img/pumps/pumps1b.jpg",
+"assets/img/projects/FlavouredMilkPro/flamilkpro2b.jpg"
+],
+"whey": [
+"assets/img/projects/whey/whey-filtration-system.jpeg",
+"assets/img/projects/MilkProcessing/milkpro6b.jpg",
+"assets/img/projects/whey/falling-film-evaporator.jpg",
+"assets/img/projects/MilkProcessing/milkpro5b.jpg",
+"assets/img/pumps/pumps1b.jpg",
+"assets/img/projects/MilkProcessing/milkpro2b.jpg"
+],
+"beverage": [
+"assets/img/projects/beverage/phe-pasteuriser.jpg",
+"assets/img/projects/beverage/plate-heat-exchangers.jpg",
+"assets/img/projects/beverage/tubular-pasteuriser.jpg",
+"assets/img/projects/beverage/tanks.jpg",
+"assets/img/pumps/pumps1b.jpg",
+"assets/img/projects/beverage/glycol-chilling.jpg",
+"assets/img/projects/beverage/nh3-compressor.jpg",
+"assets/img/projects/MilkProcessing/milkpro2b.jpg"
+],
+"coconutmilk": [
+"assets/img/projects/coconut/tubular-pasteuriser.jpg",
+"assets/img/projects/MilkProcessing/milkpro6b.jpg",
+"assets/img/projects/coconut/ice-bank.jpg",
+"assets/img/projects/coconut/spray-dryer-plant.jpg",
+"assets/img/projects/coconut/cip-skid.jpg"
+],
+"fruitjuice": [
+"assets/img/projects/LiquidEggProcessing/TubularPasteuriser.jpg",
+"assets/img/pumps/pumps1b.jpg",
+"assets/img/projects/MilkProcessing/milkpro1b.jpg",
+"assets/img/evp/forced-circulation-evaporator.jpg",
+"assets/img/projects/MilkProcessing/milkpro6b.jpg",
+"assets/img/projects/MilkProcessing/milkpro2b.jpg"
+],
+"LiquidEggProcessing": [
+"assets/img/projects/LiquidEggProcessing/TubularPasteuriser.jpg",
+"assets/img/projects/MilkProcessing/milkpro6b.jpg",
+"assets/img/projects/LiquidEggProcessing/IBT.jpg",
+"assets/img/projects/MilkProcessing/milkpro5b.jpg",
+"assets/img/projects/MilkProcessing/milkpro2b.jpg"
+],
+"spraydryerplant": [
+"assets/img/projects/MilkProcessing/milkpro5b.jpg",
+"assets/img/projects/MilkProcessing/milkpro6b.jpg",
+"assets/img/evp/MULTIPLE-EFFECT-EVAPORATORS.jpg",
+"assets/img/spray/spray-dryer.jpg",
+"assets/img/spray/efficient-cyclone-system.jpg",
+"assets/img/spray/vibro-fluied-bed.jpg",
+"assets/img/projects/spraydryerplant.jpg",
+"assets/img/projects/MilkProcessing/milkpro2b.jpg"
+],
+"evaporationplant": [
+"assets/img/evp/Advantages-of-Evaporation.jpg",
+"assets/img/projects/MilkProcessing/milkpro6b.jpg",
+"assets/img/evp/evaporator-accessories.jpg",
+"assets/img/evp/calendria.jpg",
+"assets/img/evp/MULTIPLE-EFFECT-EVAPORATORS.jpg",
+"assets/img/evp/thermal-vapour-compressor.jpg",
+"assets/img/evp/Evaporator-Plant.jpg",
+"assets/img/pumps/pumps1b.jpg",
+"assets/img/projects/MilkProcessing/milkpro2b.jpg"
+],
+"bulkCoolers": [
+"assets/img/coolers/bulk-milk-cooler-open-tanks-condensing-units.jpg",
+"assets/img/coolers/bulk-milk-cooler-vertical-open-tank.jpg",
+"assets/img/coolers/bulk-milk-cooler-horizontal-closed-tank.jpg",
+"assets/img/coolers/bulk-milk-cooler-factory-row.jpg",
+"assets/img/coolers/vertical-tank-dimension-drawing.jpg",
+"assets/img/coolers/bulk-milk-cooler-horizontal-open-tank.jpg",
+"assets/img/coolers/horizontal-open-tank-dimension-drawing.jpg",
+"assets/img/coolers/bulk-milk-cooler-closed-tank-control-panel.jpg",
+"assets/img/coolers/horizontal-closed-tank-dimension-drawing.jpg"
+],
+"pasteurisers": [
+"assets/img/projects/MilkProcessing/milkpro7b.jpg",
+"assets/img/pasteurisers/pasteuriser_phe.jpg"
+],
+"plateheat": [
+"assets/img/projects/MilkProcessing/milkpro1b.jpg"
+],
+"tubularheat": [
+"assets/img/tubular/tubular.jpg",
+"assets/img/projects/LiquidEggProcessing/TubularPasteuriser.jpg"
+],
+"tanks": [
+"assets/img/tank/VerticalMilkStorageTank.jpg",
+"assets/img/tank/HorizontalMilkStorageTank.jpg",
+"assets/img/tank/MilkSilos.jpg",
+"assets/img/tank/RoadMilkTanker.jpg"
+],
+"pumps": [
+"assets/img/pumps/pumps1b.jpg",
+"assets/img/pumps/pumps2b.jpg",
+"assets/img/pumps/pumps4b.jpg"
+],
+"evaporators": [
+"assets/img/evp/forced-circulation-evaporator.jpg",
+"assets/img/evp/Advantages-of-Evaporation.jpg",
+"assets/img/evp/Evaporator-Plant.jpg"
+],
+"spray": [
+"assets/img/projects/MilkProcessing/milkpro5b.jpg",
+"assets/img/spray/lab-model-spray-dryer.jpg"
+],
+"RefrigerationEquipments": [
+"assets/img/projects/Ref_Equi/CompressorSection.jpg",
+"assets/img/projects/Ref_Equi/NH3Compressor.jpg",
+"assets/img/projects/Ref_Equi/IceBuildingTanks.jpg",
+"assets/img/projects/Ref_Equi/FreonChillingUnit.jpg",
+"assets/img/projects/Ref_Equi/SeriesOfNH3Reciever.jpg",
+"assets/img/projects/Ref_Equi/PlateNH3Condensor.jpg",
+"assets/img/projects/Ref_Equi/Intercooler.jpg",
+"assets/img/projects/Ref_Equi/IBTAccumulator.jpg",
+"assets/img/projects/Ref_Equi/PlateHeatExchangersEvaporator.jpg",
+"assets/img/projects/Ref_Equi/LPReciever.jpg",
+"assets/img/projects/Ref_Equi/HermeticLiquidPump.jpg"
+],
+"cipsystem": [
+"assets/img/projects/MilkProcessing/milkpro2b.jpg",
+"assets/img/projects/cip/CIPTechnicalData.jpg",
+"assets/img/projects/cip/CIPAdvantages.png"
+],
+"bsterilizer": [
+"assets/img/Sterlizer/BOTTLE-STERILIZER.jpg",
+"assets/img/Sterlizer/Highlights.jpg",
+"assets/img/Sterlizer/Features.jpg"
+],
+"blenders": [
+"assets/img/blenders/RibbonBlender.jpg"
+],
+"dimpleJacket": [
+"assets/img/dimpleJacket/dimple-jacket.jpg",
+"assets/img/dimpleJacket/limpet-jacket.jpg",
+"assets/img/dimpleJacket/Conventional-Jacket.jpg",
+"assets/img/dimpleJacket/Falling-film-chiller.jpg"
+],
+"KhovaProcessing": [
+"assets/img/projects/khova/khova3b.jpg",
+"assets/img/projects/FlavouredMilkPro/Multi Purpose Vat.jpg"
+],
+"automation": [
+"assets/img/automation/PanelBuilding.jpg",
+"assets/img/automation/plc.jpg",
+"assets/img/automation/AUTOMATION-PROJECT.jpg",
+"assets/img/automation/HMI.jpg",
+"assets/img/automation/SCADA1.jpg",
+"assets/img/automation/INSTALLATION-AND-COMISIONING.jpg",
+"assets/img/automation/RETROFITTING.jpg"
+],
+"news": [
+"assets/img/news/foodpro23-stand.jpg",
+"assets/img/news/dispatch-2022-03.jpg",
+"assets/img/news/dispatch-2022-02.jpg"
+],
+"news/food-pro-2023": [
+"assets/img/news/foodpro23-stand.jpg",
+"assets/img/news/dispatch-2022-03.jpg",
+"assets/img/news/dispatch-2022-02.jpg"
+],
+"news/dispatches-march-2022": [
+"assets/img/news/dispatch-2022-03.jpg",
+"assets/img/news/foodpro23-stand.jpg",
+"assets/img/news/dispatch-2022-02.jpg"
+],
+"news/dispatches-february-2022": [
+"assets/img/news/dispatch-2022-02.jpg",
+"assets/img/news/foodpro23-stand.jpg",
+"assets/img/news/dispatch-2022-03.jpg"
+],
+"videos": [],
+"clients": [],
+"downloads": [],
+"contact": []
+}

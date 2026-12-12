@@ -1,4 +1,4 @@
-import { Ask, Doc, Links, More } from "@/components/Doc";
+import { Doc, Links, More } from "@/components/Doc";
 import { Site } from "@/components/Site";
 
 export default function Page() {
@@ -95,11 +95,6 @@ export default function Page() {
             <li><img src="assets/img/clients/vka.png" loading="lazy" alt="Client logo" /></li>
           </ul>
         </section>
-        <Ask
-          title="Tell us about your line."
-          text="Send your capacity and product mix. We'll come back with a scheme and a budget."
-          button="Contact us"
-        />
         <More>
           <div>
             <Links

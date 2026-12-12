@@ -64,14 +64,11 @@ export default function Page() {
           ["What do you need from me for a quote?", "Your product, how much you want to make an hour or a day, and your site. We come back with a scheme and a budget."],
         ]}
         close={{
-          title: "Planning a beverage plant?",
-          ask: "your product, how much you make and your site",
           files: [
             ["Beverage equipment brochure", "downloads/Beverage%20Eqipments.pdf", "1.2 MB"],
             ["Fruit and juice plants", "fruitjuice.html"],
           ],
         }}
-        wa="to discuss a beverage plant"
       />
     </Site>
   );

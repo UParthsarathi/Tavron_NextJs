@@ -98,7 +98,7 @@ export function Industry(p: Props) {
                 </div>
               </div>
               {/* the photo through a tank's sight glass */}
-              <figure className={`${s.glass} tv-num`}>
+              <figure className={`${s.glass}`}>
                 <span><img src={src} width={width} height={height} alt={alt} /></span>
               </figure>
             </div>

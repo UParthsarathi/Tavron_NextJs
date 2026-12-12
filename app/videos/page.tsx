@@ -66,17 +66,6 @@ export default async function Page() {
               Videos of our equipment and plants will appear here. Until then, <a href="downloads.html">our brochures</a> show what we build.
             </p>
           )}
-
-          <section className={s.end}>
-            <div>
-              <h2 className={s.endTitle}>Want a line like this in your plant?</h2>
-              <p className={s.endText}>Send your capacity and product mix. We&apos;ll come back with a scheme and a budget.</p>
-            </div>
-            <div className={s.endActions}>
-              <a href="contact.html" className="tv-btn tv-btn--primary">Request a quotation</a>
-              <a href="downloads.html" className="tv-btn tv-btn--ghost">Brochures</a>
-            </div>
-          </section>
         </div>
       </main>
     </Site>

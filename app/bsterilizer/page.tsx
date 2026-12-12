@@ -42,7 +42,6 @@ export default function Page() {
               "Sterilizers hold 600, 1,200, 1,800, 2,400 or 3,000 bottles. Match the batch to your filling rate and the number of cycles you can run in a shift. Tell us the product, the container, how many you fill per batch, and the steam and cooling water on site.",
               "The chamber is SS 304 or SS 316 with a quick-opening door and loading rails, designed to pressure vessel and machine safety rules. Check the safety temperature transmitters at regular intervals and keep the spray nozzles and water filter clean.",
             ],
-            cta: ["Ask us to size it", "contact.html"],
           },
         ]}
         specs={[

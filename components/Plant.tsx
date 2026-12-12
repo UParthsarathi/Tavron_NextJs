@@ -29,9 +29,8 @@ type Props = {
   /** "Dairies we work with", shown unless false */
   dairies?: boolean;
   /** `ask` finishes "Tell us …, and we'll come back with a scheme and a budget." */
-  close: { title: string; ask: string; files: Link[] };
+  close: { files: Link[] };
   /** ends the WhatsApp message "Hi Tavron, I'd like …." */
-  wa: string;
 };
 
 const pdf = (href: string) => href.endsWith(".pdf");
@@ -67,7 +66,6 @@ function Row({ id, title, lead, children }: { id: string; title: string; lead?: 
 }
 
 export function Plant(p: Props) {
-  const waHref = "https://wa.me/919176610713?text=" + encodeURIComponent(`Hi Tavron, I'd like ${p.wa}.`).replace(/'/g, "%27");
   const brochure = p.close.files.find(([, href]) => pdf(href));
 
   const hero = p.photo;
@@ -93,7 +91,7 @@ export function Plant(p: Props) {
               )}
             </div>
           </div>
-          <figure className={`${s.fig} tv-num`}>
+          <figure className={`${s.fig}`}>
             <img className={s.photo} src={hero[0]} width={hero[1]} height={hero[2]} alt={hero[3]} data-lightbox={hero[0]} />
           </figure>
         </div>
@@ -174,17 +172,10 @@ export function Plant(p: Props) {
         )}
       </div>
 
-      <section className={s.close} aria-labelledby="pl-close">
-        <div className={`${s.wrap} ${s.closeIn}`}>
-          <div>
-            <h2 className={s.h2} id="pl-close">{p.close.title}</h2>
-            <p className={s.lead}>Tell us {p.close.ask}, and we&apos;ll come back with a scheme and a budget.</p>
-          </div>
-          <div>
-            <div className={s.act}>
-              <a href="contact.html" className="tv-btn tv-btn--primary">{"Plan a plant with us "}<i className="ri-arrow-right-line"></i></a>
-              <a href={waHref} className="tv-btn tv-btn--ghost" target="_blank" rel="noopener">WhatsApp us</a>
-            </div>
+      {p.close.files.length > 0 && (
+        <section className={s.close} aria-labelledby="pl-files">
+          <div className={s.wrap}>
+            <h2 className={s.h2} id="pl-files">Downloads</h2>
             <div className={s.files}>
               {p.close.files.map(([label, href, size]) => (
                 <a key={href} href={href} {...(pdf(href) ? { target: "_blank", rel: "noopener" } : {})}>
@@ -194,8 +185,8 @@ export function Plant(p: Props) {
               ))}
             </div>
           </div>
-        </div>
-      </section>
+        </section>
+      )}
     </main>
   );
 }

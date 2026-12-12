@@ -60,15 +60,12 @@ export default function Page() {
           ["What do you need from me for a quote?", "How much milk a day, in litres; the powder you want to make; and the site, with its building, space and utilities. We come back with a scheme and a budget."],
         ]}
         close={{
-          title: "Planning a milk powder plant?",
-          ask: "how much milk you handle a day, the powder you want to make, and your site",
           files: [
             ["Milk powder plant brochure", "downloads/Milk%20Powder%20Plant.pdf", "787 KB"],
             ["Evaporator & spray dryer", "downloads/EvaporatorSprayDryer.pdf", "11.1 MB"],
             ["Whey processing plants", "whey.html"],
           ],
         }}
-        wa="to discuss a milk powder plant"
       />
     </Site>
   );

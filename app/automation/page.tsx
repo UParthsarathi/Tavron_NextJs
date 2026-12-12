@@ -53,7 +53,6 @@ export default function Page() {
               "A new plant gets panels, programs and SCADA designed together. An existing plant can move from legacy PLC or PID controls to current PLCs, and staying on the platform it already uses keeps spares and skills common.",
               "An HMI on each machine is enough for a single process; SCADA suits plants with a lot of data or equipment far apart. Keep backups of every program and update them after each change. Tell us what the plant makes and what it runs on today, and we will propose a scope.",
             ],
-            cta: ["Talk to us about your plant", "contact.html"],
           },
         ]}
         specs={[

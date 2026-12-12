@@ -32,7 +32,6 @@ export default function Page() {
               "Size the blender for the working volume of your largest batch. Adding a liquid to powder needs the right spray arrangement and a drive sized for the heavier load, and a batch that must be heated or cooled needs a jacket.",
               "Clean the trough and ribbons between products to avoid carry-over, and check the shaft seals and drive regularly. Tell us the products, their densities and the batch size, and we will recommend a blender.",
             ],
-            cta: ["Ask us to size it", "contact.html"],
           },
         ]}
         specs={[
