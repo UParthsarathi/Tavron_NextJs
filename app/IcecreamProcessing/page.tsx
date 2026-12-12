@@ -17,34 +17,36 @@ export default function Page() {
         crumb="Ice cream"
         title="Ice cream plants"
         intro="From mix to cold store: mix preparation from 150 to 5,000 LPH, pasteurisation, homogenisers, ageing tanks, continuous freezers, filling and hardening, batch or fully automatic."
-        plant={<>
-          <p>The mix is prepared at 150 to 5,000 litres an hour, automatic or semi-automatic, pasteurised on a skid-mounted <a href="pasteurisers.html">HTST pasteurizer</a> of 150 to 20,000 litres an hour, and homogenised at 100 to 5,000 litres an hour.</p>
-          <p>It ages in tanks with a laser-welded dimple jacket for ice water or refrigerant, then a continuous freezer, adjustable for maximum overrun, feeds the cup and cone fillers and stick lines, with a fruit feeder. A <a href="RefrigerationEquipments.html">hardening room and cold store</a>, built to order, holds the product down to −25 °C.</p>
-          <p>A <a href="cipsystem.html">CIP unit</a> of 5,000 to 30,000 litres an hour a circuit, with automatic dosing, cleans the line, on PLC and HMI or SCADA.</p>
-        </>}
         facts={[
           ["Mix preparation", "150 to 5,000 LPH"],
           ["Operation", "Batch or fully automatic"],
           ["Cold store", "Down to −25 °C"],
           ["Control", "PLC and SCADA"],
         ]}
-        sections={[
-          {
-            title: "Lines to suit the product",
-            aside: "From a mini unit on a skid to a fully automatic line, with steam and ice water services.",
-            text: <>
-              <p>We build batch lines from 150 L, fully automatic lines and mini units on a skid, with batch or automatic stick lines and cup and cone filling machines.</p>
-              <p>We also make a softy ice cream machine: SS 304, one or three flavours, R22 or R404A refrigerant, and quiet in operation.</p>
-            </>,
-          },
+        photo={photos.htst}
+        equipment={[
+          { name: "Mix preparation", text: "150 to 5,000 LPH, automatic or semi-automatic.", img: [`${dir}MixPreparationSection.jpg`, 246, 242, "Ice cream mix preparation section"] },
+          { name: "HTST pasteuriser", text: "Skid-mounted, 150 to 20,000 LPH.", href: "pasteurisers.html", img: photos.htst },
+          { name: "Plate heat exchanger", text: "Inside the HTST pasteuriser.", href: "plateheat.html", img: [`${dir}PlateHeatExchanger.jpg`, 225, 222, "Plate heat exchanger with stainless-steel-clad frame"] },
+          { name: "Homogeniser", text: "100 to 5,000 LPH.", img: [`${dir}Homoginizer.jpg`, 500, 500, "Homogeniser with pressure gauge and stainless-steel cabinet"] },
+          { name: "Ageing tanks", text: "Laser-welded dimple jacket, for ice water or refrigerant.", href: "dimpleJacket.html", img: [`${dir}AgingTank.jpg`, 230, 269, "Jacketed ageing tank with agitator"] },
+          { name: "Continuous freezer", text: "Adjustable for maximum overrun." },
+          { name: "Filling", text: "Cup and cone fillers and stick lines, batch or automatic, with a fruit feeder." },
+          { name: "Hardening room and cold store", text: "Built to order, down to −25 °C.", href: "RefrigerationEquipments.html" },
+          { name: "CIP unit", text: "5,000 to 30,000 LPH a circuit, with automatic dosing.", href: "cipsystem.html", img: photos.cip },
         ]}
-        built={[
-          { img: [`${dir}MixPreparationSection.jpg`, 246, 242, "Ice cream mix preparation section"], name: "Mix preparation" },
-          { img: photos.htst, name: "HTST pasteurizer" },
-          { img: [`${dir}Homoginizer.jpg`, 500, 500, "Homogeniser with pressure gauge and stainless-steel cabinet"], name: "Homogeniser" },
-          { img: [`${dir}AgingTank.jpg`, 230, 269, "Jacketed ageing tank with agitator"], name: "Ageing tank" },
-          { img: [`${dir}PlateHeatExchanger.jpg`, 225, 222, "Plate heat exchanger with stainless-steel-clad frame"], name: "Plate heat exchanger", note: <>{"Inside the HTST pasteurizer. "}<a href="plateheat.html">Plate heat exchangers</a></> },
-          { img: photos.cip, name: "CIP unit" },
+        specs={[
+          ["Mix preparation", "150 to 5,000 LPH"],
+          ["HTST pasteuriser", "150 to 20,000 LPH"],
+          ["Homogeniser", "100 to 5,000 LPH"],
+          ["Lines", "Batch from 150 L, fully automatic, or a mini unit on a skid"],
+          ["Cold store", "Down to −25 °C"],
+          ["Control", "PLC and HMI, or SCADA"],
+          ["Softy machine", "SS 304, one or three flavours, R22 or R404A"],
+        ]}
+        also={[
+          ["Liquid milk", "milkprocessing.html"],
+          ["Flavoured milk", "FlavouredMilkProcessing.html"],
         ]}
         faq={[
           ["What capacity can the plant make?", "Mix preparation from 150 to 5,000 litres an hour, with pasteurizers from 150 to 20,000 LPH and homogenisers from 100 to 5,000 LPH."],

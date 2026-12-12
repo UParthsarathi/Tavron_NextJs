@@ -15,10 +15,6 @@ export default function Page() {
         crumb="Ghee"
         title="Ghee plants"
         intro="From butter or cream to clear ghee: ghee boilers from 100 L to 5,000 L, settling and storage tanks to 10,000 L, and clarifiers of 500 and 1,000 LPH, in SS 304 / SS 316."
-        plant={<>
-          <p>Butter or cream is boiled in ghee boilers of 100 L to 5,000 L, hemispherical or conical with a laser-welded dimple plate, each with an agitator on an AC drive and a steam control valve.</p>
-          <p>The ghee is pumped to conical <a href="tanks.html">settling and storage tanks</a> of 100 L to 10,000 L, and a ghee clarifier of 500 or 1,000 litres an hour, with a solid-retaining or auto-discharge bowl, takes out the residue. A <a href="cipsystem.html">CIP unit</a> cleans the line.</p>
-        </>}
         facts={[
           ["Ghee boilers", "100 L to 5,000 L"],
           ["Tanks", "To 10,000 L"],
@@ -26,12 +22,25 @@ export default function Page() {
           ["Construction", "SS 304 / SS 316"],
           ["Control", "Boilers, settling tanks and clarifier run from SCADA"],
         ]}
-        built={[
-          { img: ["assets/img/projects/ghee-processing/ghee_boiler.jpg", 448, 556, "Ghee boiler with agitator drive"], name: "Ghee boiler" },
-          { img: ["assets/img/projects/ghee-processing/ghee-setting-tank.jpg", 300, 857, "Tall conical ghee settling tank"], name: "Ghee settling tank" },
-          { img: ["assets/img/projects/ghee-processing/ghee-clarifier.jpg", 500, 500, "Ghee clarifier"], name: "Ghee clarifier" },
-          { img: photos.pumps, name: "SS centrifugal pumps" },
-          { img: photos.cip, name: "CIP unit" },
+        photo={["assets/img/projects/ghee-processing/ghee_boiler.jpg", 448, 556, "Ghee boiler with agitator drive"]}
+        equipment={[
+          { name: "Ghee boilers", text: "100 L to 5,000 L, hemispherical or conical, laser-welded dimple plate, agitator on an AC drive, steam control valve.", img: ["assets/img/projects/ghee-processing/ghee_boiler.jpg", 448, 556, "Ghee boiler with agitator drive"] },
+          { name: "Pumps", text: "SS centrifugal pumps take the ghee to the tanks.", href: "pumps.html", img: photos.pumps },
+          { name: "Settling and storage tanks", text: "Conical, 100 L to 10,000 L.", href: "tanks.html", img: ["assets/img/projects/ghee-processing/ghee-setting-tank.jpg", 300, 857, "Tall conical ghee settling tank"] },
+          { name: "Ghee clarifier", text: "500 or 1,000 LPH, with a solid-retaining or auto-discharge bowl.", img: ["assets/img/projects/ghee-processing/ghee-clarifier.jpg", 500, 500, "Ghee clarifier"] },
+          { name: "CIP unit", text: "Cleans the line in place.", href: "cipsystem.html", img: photos.cip },
+        ]}
+        specs={[
+          ["Starts from", "Butter or cream"],
+          ["Ghee boilers", "100 L to 5,000 L"],
+          ["Tanks", "100 L to 10,000 L"],
+          ["Clarifiers", "500 and 1,000 LPH"],
+          ["Control", "Boilers, settling tanks and clarifier run from SCADA"],
+          ["Construction", "SS 304 / SS 316"],
+        ]}
+        also={[
+          ["Butter and ghee", "ButterProcessing.html"],
+          ["Liquid milk", "milkprocessing.html"],
         ]}
         faq={[
           ["What sizes of ghee plant do you build?", "Ghee boilers from 100 L to 5,000 L a batch, settling and storage tanks from 100 L to 10,000 L, and clarifiers of 500 or 1,000 litres an hour."],

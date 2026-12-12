@@ -17,26 +17,36 @@ export default function Page() {
         crumb="Cheese"
         title="Cheese plants"
         intro="Processed cheese and mozzarella lines: pasteurisation, cheese vats, cheese cookers working under vacuum, presses and cold storage, with whey collection and processing."
-        plant={<>
-          <p>Milk is pasteurised on an <a href="pasteurisers.html">HTST pasteurizer</a> of 50 to 30,000 litres an hour, manual or automatic, and set in a cheese vat with a cutting system and reduction gearbox. Pneumatic presses, single or multi-cylinder with an adjustable stroke, press the curd.</p>
-          <p>A cheese cooker that works under vacuum, with a PLC as an option, serves the processed cheese and mozzarella lines, and a <a href="RefrigerationEquipments.html">cold store</a> keeps the product.</p>
-          <p>Whey from the vats is collected in insulated <a href="tanks.html">tanks</a> of 2,000 to 10,000 L. It can go on to <a href="whey.html">membrane filtration</a>, a <a href="evaporators.html">falling film evaporator</a> and a <a href="spray.html">spray dryer</a> of 5 to 1,500 kg/hr water evaporation, for DM whey powder, whey protein concentrate or lactose. A <a href="cipsystem.html">CIP unit</a> on PLC with SCADA cleans the line.</p>
-        </>}
         facts={[
           ["Lines", "Processed cheese, mozzarella"],
           ["Cheese cooker", "Works under vacuum"],
           ["Whey", "Powder, WPC, lactose"],
           ["Construction", "SS 304 / SS 316"],
         ]}
-        built={[
-          { img: [`${dir}Cheese-VAT.jpg`, 500, 553, "Open cheese vat with cutting frame"], name: "Cheese vat" },
-          { img: [`${dir}chees-press.jpg`, 500, 327, "Pneumatic cheese press"], name: "Press" },
-          { img: [`${dir}Cheese-Cooker.jpg`, 483, 517, "Cheese cooker with gearbox and motor"], name: "Cheese cooker" },
-          { img: [`${dir}Cold-Store-Room.jpg`, 657, 491, "Cold store room"], name: "Cold store" },
-          { img: [`${dir}WheyCollectionTank.jpg`, 420, 594, "Insulated whey collection tank"], name: "Whey collection tank" },
-          { img: [`${dir}WheyProcessingLine.jpg`, 500, 345, "Whey processing line"], name: "Whey processing line" },
-          { img: photos.htst, name: "HTST pasteurizer" },
-          { img: photos.cip, name: "CIP unit" },
+        photo={[`${dir}Cheese-VAT.jpg`, 500, 553, "Open cheese vat with cutting frame"]}
+        equipment={[
+          { name: "HTST pasteuriser", text: "50 to 30,000 LPH, manual or automatic.", href: "pasteurisers.html", img: photos.htst },
+          { name: "Cheese vat", text: "With a cutting system and reduction gearbox.", img: [`${dir}Cheese-VAT.jpg`, 500, 553, "Open cheese vat with cutting frame"] },
+          { name: "Press", text: "Pneumatic, single or multi-cylinder, with an adjustable stroke.", img: [`${dir}chees-press.jpg`, 500, 327, "Pneumatic cheese press"] },
+          { name: "Cheese cooker", text: "Works under vacuum, PLC as an option. For processed cheese and mozzarella.", img: [`${dir}Cheese-Cooker.jpg`, 483, 517, "Cheese cooker with gearbox and motor"] },
+          { name: "Cold store", text: "Keeps the product.", href: "RefrigerationEquipments.html", img: [`${dir}Cold-Store-Room.jpg`, 657, 491, "Cold store room"] },
+          { name: "Whey collection tank", text: "Insulated, 2,000 to 10,000 L.", href: "tanks.html", img: [`${dir}WheyCollectionTank.jpg`, 420, 594, "Insulated whey collection tank"] },
+          { name: "Whey processing", text: "Membrane filtration, falling film evaporator and spray dryer, for DM whey powder, WPC or lactose.", href: "whey.html", img: [`${dir}WheyProcessingLine.jpg`, 500, 345, "Whey processing line"] },
+          { name: "CIP unit", text: "On PLC with SCADA.", href: "cipsystem.html", img: photos.cip },
+        ]}
+        specs={[
+          ["Lines", "Processed cheese, mozzarella"],
+          ["HTST pasteuriser", "50 to 30,000 LPH"],
+          ["Cheese cooker", "Works under vacuum, PLC optional"],
+          ["Whey tanks", "2,000 to 10,000 L, insulated"],
+          ["Whey drying", "Spray dryer, 5 to 1,500 kg/hr water evaporation"],
+          ["Whey products", "DM whey powder, WPC, lactose"],
+          ["Construction", "SS 304 / SS 316"],
+        ]}
+        also={[
+          ["Paneer", "PaneerProcessing.html"],
+          ["Whey", "whey.html"],
+          ["Liquid milk", "milkprocessing.html"],
         ]}
         faq={[
           ["Which cheeses can the plant make?", "We build processed cheese and mozzarella lines."],

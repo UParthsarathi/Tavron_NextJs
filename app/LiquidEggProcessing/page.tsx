@@ -14,22 +14,26 @@ export default function Page() {
         crumb="Liquid egg"
         title="Liquid egg plants"
         intro="From egg liquid to chilled liquid egg or powder: insulated tanks, tubular pasteurisation from 250 LPH, ice water for 1,000 to 20,000 LPD, spray drying and CIP."
-        plant={<>
-          <p>Egg liquid is held in insulated <a href="tanks.html">process tanks</a> of 2,000 to 10,000 L and pasteurised on a <a href="tubularheat.html">tubular pasteuriser</a> from 250 litres an hour, on a skid with automatic steam control.</p>
-          <p>A Freon <a href="RefrigerationEquipments.html">ice bank</a> for 1,000 to 20,000 litres a day supplies the ice water. For egg powder, a <a href="spray.html">spray dryer</a> of 5 to 1,500 kg/hr water evaporation dries the liquid. A <a href="cipsystem.html">CIP unit</a> on PLC with SCADA cleans the line.</p>
-        </>}
         facts={[
           ["Pasteurisation", "Tubular, from 250 LPH"],
           ["Ice water", "1,000 to 20,000 LPD"],
           ["Drying", "5 to 1,500 kg/hr"],
           ["Construction", "SS 304 / SS 316"],
         ]}
-        built={[
-          { img: ["assets/img/projects/LiquidEggProcessing/TubularPasteuriser.jpg", 600, 337, "Tubular pasteurizer for liquid egg"], name: "Tubular pasteuriser" },
-          { img: ["assets/img/projects/LiquidEggProcessing/IBT.jpg", 500, 361, "Freon ice bank tank with condensing units"], name: "Freon ice bank" },
-          { img: photos.tank, name: "Insulated process tank" },
-          { img: photos.spray, name: "Spray dryer" },
-          { img: photos.cip, name: "CIP unit" },
+        photo={["assets/img/projects/LiquidEggProcessing/TubularPasteuriser.jpg", 600, 337, "Tubular pasteurizer for liquid egg"]}
+        equipment={[
+          { name: "Process tanks", text: "Insulated, 2,000 to 10,000 L.", href: "tanks.html", img: photos.tank },
+          { name: "Tubular pasteuriser", text: "From 250 LPH, on a skid with automatic steam control.", href: "tubularheat.html", img: ["assets/img/projects/LiquidEggProcessing/TubularPasteuriser.jpg", 600, 337, "Tubular pasteurizer for liquid egg"] },
+          { name: "Ice bank", text: "Freon, for 1,000 to 20,000 litres a day.", href: "RefrigerationEquipments.html", img: ["assets/img/projects/LiquidEggProcessing/IBT.jpg", 500, 361, "Freon ice bank tank with condensing units"] },
+          { name: "Spray dryer", text: "For egg powder, 5 to 1,500 kg/hr water evaporation.", href: "spray.html", img: photos.spray },
+          { name: "CIP unit", text: "On PLC with SCADA.", href: "cipsystem.html", img: photos.cip },
+        ]}
+        specs={[
+          ["Pasteurisation", "Tubular, from 250 LPH"],
+          ["Process tanks", "2,000 to 10,000 L, insulated"],
+          ["Ice water", "Freon ice bank, 1,000 to 20,000 LPD"],
+          ["Egg powder", "Spray dryer, 5 to 1,500 kg/hr water evaporation"],
+          ["Construction", "SS 304 / SS 316"],
         ]}
         faq={[
           ["What capacity do you build?", "Tubular pasteurisers from 250 litres an hour, with ice water for 1,000 to 20,000 litres of egg liquid a day."],

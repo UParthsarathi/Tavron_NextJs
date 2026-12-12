@@ -17,11 +17,6 @@ export default function Page() {
         crumb="Milk powder"
         title="Milk powder plants"
         intro="From milk to powder: storage, multiple effect evaporation, spray drying from 5 to 1,500 kg/hr water evaporation, powder separation and fluid bed finishing, with instrument control throughout, built and commissioned as one plant."
-        photo={photos.spray}
-        plant={<>
-          <p>Milk is held in insulated <a href="tanks.html">storage tanks</a> and concentrated in a <a href="evaporators.html">multiple effect evaporator</a>: falling film, rising film or forced circulation, or a combination, with TVR or MVR as options.</p>
-          <p>The concentrate is dried in a <a href="spray.html">spray dryer</a> of 5 to 1,500 kg/hr water evaporation, with a rotary atomiser, nozzle or two-fluid atomisation. Cyclones, a wet scrubber and bag filters take out the powder, and a vibro fluid bed finishes it. A <a href="cipsystem.html">CIP unit</a> cleans the plant.</p>
-        </>}
         facts={[
           ["Evaporation", "Multiple effect, TVR or MVR"],
           ["Drying", "5 to 1,500 kg/hr"],
@@ -29,26 +24,31 @@ export default function Page() {
           ["Construction", "SS 304 / SS 316"],
           ["Control", "SCADA, with field-mounted control valves holding temperature and pressure"],
         ]}
-        sections={[
-          {
-            title: "Evaporation, built for food",
-            aside: "The evaporator does most of the water removal, so it's designed for the product and for steam economy.",
-            text: <>
-              <p>The calandria tubes are to A 319 or ASTM A 249, and the shell is SS 304, SS 316 or carbon steel. Calandrias are single-pass or multi-pass, multi-pass for the food industry to avoid contamination, and designed for uniform wetting.</p>
-              <p>Straight-tube pre-heaters are heated by calandria vapour, the vapour separator is designed to avoid carry-over, and a thermal vapour recompressor with single or multiple nozzles keeps steam consumption down.</p>
-              <p>For R&amp;D and education, we also build a lab model spray dryer of 2 to 25 kg/hr water evaporation, with a PLC option. <a href="spray.html">Spray dryers</a></p>
-            </>,
-          },
+        photo={photos.spray}
+        equipment={[
+          { name: "Milk storage tanks", text: "Insulated.", href: "tanks.html" },
+          { name: "Multiple effect evaporator", text: "Falling film, rising film or forced circulation, or a combination.", href: "evaporators.html", img: [`${dir}triple-effect-evaporator.jpg`, 207, 282, "Triple effect evaporator with its columns and piping"] },
+          { name: "Calandria", text: "Single or multi-pass; multi-pass for food, to avoid contamination.", img: [`${dir}multi-pass-calindria.jpg`, 253, 152, "Multi-pass calandria tube sheet"] },
+          { name: "Thermal vapour recompressor", text: "Single or multiple nozzles, to keep steam use down. MVR as an option.", img: [`${dir}thermal-vapour-re-compressor.jpg`, 250, 166, "Thermal vapour recompressor"] },
+          { name: "Spray dryer", text: "5 to 1,500 kg/hr water evaporation; rotary atomiser, nozzle or two-fluid.", href: "spray.html", img: [`${dir}spray-dryer.jpg`, 214, 282, "Spray dryer drying chamber"] },
+          { name: "Powder separation", text: "Cyclones, wet scrubber and bag filters.", img: [`${dir}efficient-cyclone-system.jpg`, 251, 184, "Stainless-steel cyclone and ducting"] },
+          { name: "Vibro fluid bed", text: "Finishes the powder.", img: [`${dir}vibro-fluid-bed.jpg`, 258, 184, "Vibro fluid bed below a spray dryer"] },
+          { name: "CIP unit", text: "Cleans the plant in place.", href: "cipsystem.html", img: photos.cip },
         ]}
-        built={[
-          { img: [`${dir}triple-effect-evaporator.jpg`, 207, 282, "Triple effect evaporator with its columns and piping"], name: "Triple effect evaporator" },
-          { img: [`${dir}multi-pass-calindria.jpg`, 253, 152, "Multi-pass calandria tube sheet"], name: "Calandria", note: "Inside the evaporator" },
-          { img: [`${dir}thermal-vapour-re-compressor.jpg`, 250, 166, "Thermal vapour recompressor"], name: "Thermal vapour recompressor", note: "Part of the evaporator" },
-          { img: [`${dir}spray-dryer.jpg`, 214, 282, "Spray dryer drying chamber"], name: "Spray dryer" },
-          { img: [`${dir}efficient-cyclone-system.jpg`, 251, 184, "Stainless-steel cyclone and ducting"], name: "Cyclone system", note: "Part of the spray dryer" },
-          { img: [`${dir}vibro-fluid-bed.jpg`, 258, 184, "Vibro fluid bed below a spray dryer"], name: "Vibro fluid bed" },
-          { img: [`${dir}structural-mounted-evaporator.jpg`, 253, 170, "Structure-mounted evaporator"], name: "Structure-mounted evaporator", note: "For industrial duty" },
-          { img: [`${dir}Lab-Model-Spray-Dryer.jpg`, 400, 451, "Lab model spray dryer"], name: "Lab model spray dryer", note: "For R&D" },
+        specs={[
+          ["Evaporation", "Multiple effect; falling film, rising film or forced circulation; TVR or MVR"],
+          ["Drying", "5 to 1,500 kg/hr water evaporation"],
+          ["Atomisation", "Rotary atomiser, nozzle or two-fluid"],
+          ["Powder separation", "Cyclones, wet scrubber, bag filters"],
+          ["Calandria tubes", "A 319 or ASTM A 249"],
+          ["Evaporator shell", "SS 304, SS 316 or carbon steel"],
+          ["Control", "SCADA, with field-mounted control valves holding temperature and pressure"],
+          ["Lab model spray dryer", "2 to 25 kg/hr water evaporation, PLC optional, for R&D and education"],
+        ]}
+        also={[
+          ["Liquid milk", "milkprocessing.html"],
+          ["Whey", "whey.html"],
+          ["Casein", "Casine.html"],
         ]}
         faq={[
           ["What spray dryer capacities do you build?", "From 5 to 1,500 kg/hr water evaporation, with a rotary atomiser, nozzles or two-fluid atomisation."],

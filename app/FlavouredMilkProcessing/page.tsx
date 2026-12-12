@@ -17,34 +17,37 @@ export default function Page() {
         crumb="Flavoured milk"
         title="Flavoured milk plants"
         intro="From 500 litres a day to the capacity you need: batch or HTST processing, with retort sterilisation for glass or PET bottles or aseptic packing for long shelf life."
-        plant={<>
-          <p>The milk is prepared in an insulated <a href="tanks.html">mixing tank</a> of 2,000 to 10,000 L with a geared agitator, then heated on an <a href="pasteurisers.html">HTST pasteurizer</a> of 50 to 30,000 litres an hour, manual or automatic. Small plants use a <a href="KhovaProcessing.html">multi-purpose vat</a> instead, LPG or diesel fired, from 60 L.</p>
-          <p>It is filled into glass or PET bottles and sterilised in a <a href="bsterilizer.html">bottle sterilizer</a>, 600 to 3,000 bottles a batch. A PLC and HMI panel runs the line, with flow-meter control of the water recirculation and PID steam control valves, and a <a href="cipsystem.html">CIP unit</a> cleans it.</p>
-        </>}
         facts={[
           ["Capacity", "From 500 L a day"],
           ["Process", "Batch or HTST"],
           ["Packing", "Retort bottles, or aseptic"],
           ["Automation", "PLC optional"],
         ]}
-        sections={[
-          {
-            title: "Retort or aseptic",
-            aside: "Two ways to make flavoured milk last on the shelf.",
-            text: <>
-              <p>For retort, filled glass or PET bottles are sterilised in a steam and water spray sterilizer, 600 to 3,000 bottles a batch, under PLC control. <a href="bsterilizer.html">Bottle sterilizers</a></p>
-              <p>For long shelf-life packs, the milk is processed aseptically. <a href="downloads/ASEPTIC-PROCESSING.pdf" target="_blank" rel="noopener">Aseptic processing brochure</a></p>
-            </>,
-          },
+        photo={[`${dir}flamilkpro5b.jpg`, 700, 525, "HTST pasteurizer skid in a flavoured milk plant"]}
+        equipment={[
+          { name: "Mixing tank", text: "Insulated, 2,000 to 10,000 L, with a geared agitator.", href: "tanks.html" },
+          { name: "Multi-purpose vat", text: "For small plants: LPG or diesel fired, from 60 L.", href: "KhovaProcessing.html", img: [`${dir}Multi%20Purpose%20Vat.jpg`, 367, 680, "Fired multi-purpose vat"] },
+          { name: "HTST pasteuriser", text: "50 to 30,000 LPH, manual or automatic.", href: "pasteurisers.html", img: [`${dir}flamilkpro5b.jpg`, 700, 525, "HTST pasteurizer skid in a flavoured milk plant"] },
+          { name: "Plate heat exchanger", text: "Inside the HTST pasteuriser.", href: "plateheat.html", img: [`${dir}flamilkpro3b.jpg`, 700, 773, "Plate heat exchanger in a flavoured milk plant"] },
+          { name: "Bottle sterilizer", text: "Steam and water spray retort for glass or PET bottles, 600 to 3,000 bottles a batch, under PLC.", href: "bsterilizer.html", img: [`${dir}sterlizer.png`, 301, 327, "Bottle sterilizer"] },
+          { name: "Controls", text: "PLC and HMI panel, flow-meter control of the water recirculation, PID steam control valves.", href: "automation.html", img: [`${dir}Delta%20HMI%20Screen.jpg`, 368, 406, "PLC and HMI control panel screen"] },
+          { name: "Pumps", text: "SS centrifugal pumps.", href: "pumps.html", img: photos.pumps },
+          { name: "CIP unit", text: "Cleans the line in place.", href: "cipsystem.html", img: [`${dir}flamilkpro2b.jpg`, 700, 394, "CIP system in a flavoured milk plant"] },
         ]}
-        built={[
-          { img: [`${dir}Multi%20Purpose%20Vat.jpg`, 367, 680, "Fired multi-purpose vat"], name: "Multi-purpose vat", note: "For small plants" },
-          { img: [`${dir}flamilkpro3b.jpg`, 700, 773, "Plate heat exchanger in a flavoured milk plant"], name: "Plate heat exchanger", note: "Inside the HTST pasteurizer" },
-          { img: [`${dir}sterlizer.png`, 301, 327, "Bottle sterilizer"], name: "Bottle sterilizer" },
-          { img: [`${dir}Delta%20HMI%20Screen.jpg`, 368, 406, "PLC and HMI control panel screen"], name: "Controls" },
-          { img: [`${dir}flamilkpro2b.jpg`, 700, 394, "CIP system in a flavoured milk plant"], name: "CIP unit" },
-          { img: [`${dir}flamilkpro5b.jpg`, 700, 525, "HTST pasteurizer skid in a flavoured milk plant"], name: "HTST pasteurizer" },
-          { img: photos.pumps, name: "SS centrifugal pumps" },
+        specs={[
+          ["Capacity", "From 500 L a day"],
+          ["Process", "Batch or HTST"],
+          ["HTST pasteuriser", "50 to 30,000 LPH, manual or automatic"],
+          ["Mixing tanks", "2,000 to 10,000 L, insulated"],
+          ["Small plants", "Fired multi-purpose vat, from 60 L"],
+          ["Retort packing", "Glass or PET bottles, 600 to 3,000 bottles a batch"],
+          ["Long shelf life", <>{"Aseptic processing. "}<a href="downloads/ASEPTIC-PROCESSING.pdf" target="_blank" rel="noopener">Brochure</a></>],
+          ["Control", "PLC and HMI, optional"],
+        ]}
+        also={[
+          ["Liquid milk", "milkprocessing.html"],
+          ["Curd and yogurt", "CurdYogurtProcessing.html"],
+          ["Ice cream", "IcecreamProcessing.html"],
         ]}
         faq={[
           ["What's the smallest flavoured milk plant you build?", "From 500 litres a day, up to the capacity you need."],

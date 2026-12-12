@@ -16,24 +16,33 @@ export default function Page() {
         crumb="Casein"
         title="Casein plants"
         intro="Wet casein lines for 5,000 to 50,000 LPH of skim milk: inline heating and chemical dosing for coagulation, decanters and ring dryers, with whey filtration, evaporation and spray drying."
-        plant={<>
-          <p>Skim milk, 5,000 to 50,000 litres an hour, is heated inline and dosed for coagulation. Decanters separate the casein from the whey, and a ring dryer, from 150 kg/hr water evaporation, dries it, with a balanced disintegrator for smooth running.</p>
-          <p>The whey goes on to <a href="whey.html">membrane filtration</a> (micro, nano, ultra and reverse osmosis), a single or multiple effect <a href="evaporators.html">falling film evaporator</a> and a <a href="spray.html">spray dryer</a> of 5 to 1,500 kg/hr water evaporation.</p>
-          <p>A <a href="cipsystem.html">CIP unit</a> cleans the whole line, built in SS 304 or SS 316.</p>
-        </>}
         facts={[
           ["Capacity", "5,000 to 50,000 LPH"],
           ["Coagulation", "Inline heating and dosing"],
           ["Drying", "Ring dryer, from 150 kg/hr"],
           ["Construction", "SS 304 / SS 316"],
         ]}
-        built={[
-          { img: [`${dir}wet-casein-line.jpg`, 600, 338, "Wet casein line with holding tubes and tanks"], name: "Wet casein line" },
-          { img: [`${dir}Decanters.jpg`, 690, 475, "Decanters in a casein plant"], name: "Decanters" },
-          { img: [`${dir}RingDryer.jpg`, 655, 489, "Ring dryer"], name: "Ring dryer" },
-          { img: [`${dir}Whey-Filtration-System.jpg`, 750, 517, "Whey filtration system"], name: "Whey filtration" },
-          { img: ["assets/img/projects/whey/falling-film-evaporator.jpg", 704, 355, "Falling film evaporator"], name: "Falling film evaporator" },
-          { img: photos.spray, name: "Spray dryer" },
+        photo={[`${dir}wet-casein-line.jpg`, 600, 338, "Wet casein line with holding tubes and tanks"]}
+        equipment={[
+          { name: "Wet casein line", text: "Inline heating and chemical dosing for coagulation, 5,000 to 50,000 LPH of skim milk.", img: [`${dir}wet-casein-line.jpg`, 600, 338, "Wet casein line with holding tubes and tanks"] },
+          { name: "Decanters", text: "Separate the casein from the whey.", img: [`${dir}Decanters.jpg`, 690, 475, "Decanters in a casein plant"] },
+          { name: "Ring dryer", text: "From 150 kg/hr water evaporation, with a balanced disintegrator.", img: [`${dir}RingDryer.jpg`, 655, 489, "Ring dryer"] },
+          { name: "Whey filtration", text: "Micro, nano, ultra and reverse osmosis.", href: "whey.html", img: [`${dir}Whey-Filtration-System.jpg`, 750, 517, "Whey filtration system"] },
+          { name: "Falling film evaporator", text: "Single or multiple effect.", href: "evaporators.html", img: ["assets/img/projects/whey/falling-film-evaporator.jpg", 704, 355, "Falling film evaporator"] },
+          { name: "Spray dryer", text: "5 to 1,500 kg/hr water evaporation.", href: "spray.html", img: photos.spray },
+          { name: "CIP unit", text: "Cleans the whole line.", href: "cipsystem.html", img: photos.cip },
+        ]}
+        specs={[
+          ["Skim milk", "5,000 to 50,000 LPH"],
+          ["Coagulation", "Inline heating and chemical dosing"],
+          ["Casein drying", "Ring dryer, from 150 kg/hr water evaporation"],
+          ["Whey", "Membrane filtration, falling film evaporation, spray drying at 5 to 1,500 kg/hr"],
+          ["Construction", "SS 304 / SS 316"],
+        ]}
+        also={[
+          ["Whey", "whey.html"],
+          ["Cheese", "CheeseProcessing.html"],
+          ["Milk powder", "milkpowder.html"],
         ]}
         faq={[
           ["What capacity do you build?", "Wet casein lines from 5,000 to 50,000 litres an hour of skim milk."],

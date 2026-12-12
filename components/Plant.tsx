@@ -2,31 +2,32 @@ import type { ReactNode } from "react";
 import type { Link } from "./Doc";
 import s from "./Plant.module.css";
 
-// A turnkey plant page, kept basic: title, intro and a photo; the key facts in one row; then photo
-// and text side by side, the photo's side alternating: what's in the plant and the page's own
-// sections, written as paragraphs. Then dairies we work with, questions buyers ask and the next step.
+// A turnkey plant page, laid out like a plain catalogue: title, intro and a photo; the key facts in
+// one row; the equipment as a numbered list in process order; a spec table; related plants; then
+// dairies we work with, FAQ and the next step. Plain headings, facts over adjectives.
 
 /** [src, width, height, alt] */
 export type Img = [string, number, number, string];
-type Photo = { img: Img; name: string; note?: ReactNode };
 
 type Props = {
   crumb: string;
   title: string;
   intro: string;
-  /** the opening photo; otherwise the first photo of `built` big enough to sit beside text */
-  photo?: Img;
-  /** "What's in the plant": a few paragraphs, the equipment in process order */
-  plant: ReactNode;
+  /** the opening photo */
+  photo: Img;
+  /** equipment in process order, a photo where we have a real one */
+  equipment: { name: string; text: ReactNode; href?: string; img?: Img }[];
+  /** "Sizes and specifications": [what, range] */
+  specs?: [string, ReactNode][];
+  /** "Projects", from the client list in downloads/TavronProfile.pdf: [client, what we built] */
+  projects?: [string, string][];
+  /** "Related plants": [label, href] */
+  also?: [string, string][];
   facts: [string, string][];
-  /** after the plant, each with paragraphs beside the next photo of `built` */
-  sections?: { title: string; aside: ReactNode; text: ReactNode }[];
   /** questions and answers, also published as FAQPage data */
   faq?: [string, string][];
   /** "Dairies we work with", shown unless false */
   dairies?: boolean;
-  /** photos of the equipment, used beside the text in order; any left over aren't shown */
-  built: Photo[];
   /** `ask` finishes "Tell us …, and we'll come back with a scheme and a budget." */
   close: { title: string; ask: string; files: Link[] };
   /** ends the WhatsApp message "Hi Tavron, I'd like …." */
@@ -52,19 +53,13 @@ const dairies: [string, string][] = [
   ["kcmilk.jpg", "KC Milk"], ["cowma.jpg", "Cowma Milk"], ["tamil.jpg", "Tamil Paal"], ["vallhabha.jpg", "Vallhabha"],
 ];
 
-/** a heading and its text, beside a photo (on the right when `flip`), or at full width without one */
-function Row({ id, title, lead, photo, flip, children }: { id: string; title: string; lead: ReactNode; photo?: Photo; flip?: boolean; children?: ReactNode }) {
+/** a section: heading, an optional line under it, then its content */
+function Row({ id, title, lead, children }: { id: string; title: string; lead?: ReactNode; children?: ReactNode }) {
   return (
-    <section aria-labelledby={id} className={photo ? `${s.row} ${flip ? s.flip : ""}` : s.block}>
-      {photo && (
-        <figure className={`${s.fig} ${s.side} tv-num`}>
-          <img className={s.photo} src={photo.img[0]} width={photo.img[1]} height={photo.img[2]} loading="lazy" alt={photo.img[3]} data-lightbox={photo.img[0]} />
-          <figcaption><strong>{photo.name}</strong>{photo.note}</figcaption>
-        </figure>
-      )}
+    <section aria-labelledby={id} className={s.block}>
       <div>
         <h2 className={s.h2} id={id}>{title}</h2>
-        <p className={s.lead}>{lead}</p>
+        {lead && <p className={s.lead}>{lead}</p>}
         {children}
       </div>
     </section>
@@ -75,11 +70,7 @@ export function Plant(p: Props) {
   const waHref = "https://wa.me/919176610713?text=" + encodeURIComponent(`Hi Tavron, I'd like ${p.wa}.`).replace(/'/g, "%27");
   const brochure = p.close.files.find(([, href]) => pdf(href));
 
-  // Photos under 400px wide would blur beside the text, so they wait for the grid.
-  const side = p.built.filter((b) => b.img[1] >= 400);
-  const hero = p.photo ?? side.shift()?.img;
-  const listPhoto = side.shift();
-  const secPhotos = (p.sections ?? []).map(() => side.shift());
+  const hero = p.photo;
 
   return (
     <main id="main" className={s.page}>
@@ -102,26 +93,53 @@ export function Plant(p: Props) {
               )}
             </div>
           </div>
-          {hero && (
-            <figure className={`${s.fig} tv-num`}>
-              <img className={s.photo} src={hero[0]} width={hero[1]} height={hero[2]} alt={hero[3]} data-lightbox={hero[0]} />
-            </figure>
-          )}
+          <figure className={`${s.fig} tv-num`}>
+            <img className={s.photo} src={hero[0]} width={hero[1]} height={hero[2]} alt={hero[3]} data-lightbox={hero[0]} />
+          </figure>
         </div>
 
         <dl className={s.facts}>
           {p.facts.map(([dt, dd]) => <div key={dt}><dt>{dt}</dt><dd>{dd}</dd></div>)}
         </dl>
 
-        <Row id="pl-plant" title="What's in the plant" lead="A typical plant. Detailed P&ID and layout drawings come with your proposal." photo={listPhoto}>
-          <div className={s.prose}>{p.plant}</div>
+        <Row id="pl-equipment" title="Equipment" lead="In process order. P&ID and layout drawings come with your proposal.">
+          <ol className={s.equip}>
+            {p.equipment.map((e) => (
+              <li key={e.name}>
+                {e.img ? <img src={e.img[0]} width={e.img[1]} height={e.img[2]} loading="lazy" alt={e.img[3]} data-lightbox={e.img[0]} /> : <span />}
+                <div>
+                  <h3>{e.href ? <a href={e.href}>{e.name}</a> : e.name}</h3>
+                  <p>{e.text}</p>
+                </div>
+              </li>
+            ))}
+          </ol>
         </Row>
-
-        {p.sections?.map((sec, i) => (
-          <Row key={sec.title} id={`pl-s${i}`} title={sec.title} lead={sec.aside} photo={secPhotos[i]} flip={i % 2 === 0}>
-            <div className={s.prose}>{sec.text}</div>
+        {p.specs && (
+          <Row id="pl-specs" title="Sizes and specifications">
+            <table className={s.specs}>
+              <tbody>
+                {p.specs.map(([k, v]) => <tr key={k}><th scope="row">{k}</th><td>{v}</td></tr>)}
+              </tbody>
+            </table>
           </Row>
-        ))}
+        )}
+        {p.projects && (
+          <Row id="pl-projects" title="Projects" lead={<>From our client list. <a href="clients.html">All clients</a></>}>
+            <table className={s.specs}>
+              <tbody>
+                {p.projects.map(([who, what]) => <tr key={who}><th scope="row">{who}</th><td>{what}</td></tr>)}
+              </tbody>
+            </table>
+          </Row>
+        )}
+        {p.also && (
+          <Row id="pl-also" title="Related plants">
+            <ul className={s.also}>
+              {p.also.map(([label, href]) => <li key={href}><a href={href}>{label}</a></li>)}
+            </ul>
+          </Row>
+        )}
 
 
         {p.dairies !== false && (
@@ -133,7 +151,7 @@ export function Plant(p: Props) {
         )}
 
         {p.faq && (
-          <Row id="pl-faq" title="Questions buyers ask" lead={<>Something else? Call <a href="tel:+919176610713">+91&nbsp;91766&nbsp;10713</a>.</>}>
+          <Row id="pl-faq" title="FAQ" lead={<>Something else? Call <a href="tel:+919176610713">+91&nbsp;91766&nbsp;10713</a>.</>}>
             <div className={s.faq}>
               {p.faq.map(([q, a], i) => (
                 <details key={q} open={i === 0}>

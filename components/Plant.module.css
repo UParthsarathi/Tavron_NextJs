@@ -1,6 +1,5 @@
-/* Turnkey plant pages, kept basic: a white page, plain type and real photos. Photo and text sit
-   side by side, the photo's side alternating down the page. No cards, shadows, tinted grounds or
-   drawings. Every rule starts with .page: two classes outrank the global ".tv h2", ".tv p" and ".tv a". */
+/* Turnkey plant pages, kept basic: a white page, plain type and real photos, laid out like a
+   catalogue: lists and tables. No cards, shadows, tinted grounds or drawings. Every rule starts with .page: two classes outrank the global ".tv h2", ".tv p" and ".tv a". */
 
 .page {
   --soft: #5B6B7A;
@@ -19,8 +18,8 @@
 .page .crumb li + li::before { content: "/"; margin-right: 8px; color: #C5CED6; }
 .page .crumb a { color: var(--soft); }
 .page .crumb a:hover { color: var(--ink); }
-.page .title { font: 700 clamp(2.2rem, 1.4rem + 2.6vw, 3.4rem)/1.08 var(--f-display); letter-spacing: -.025em; color: var(--ink); margin: 0 0 20px; }
-.page .intro { font-size: 1.15rem; line-height: 1.65; color: var(--slate); margin: 0 0 32px; max-width: 54ch; }
+.page .title { font: 700 clamp(2.15rem, 4.2vw, 2.95rem)/1.1 var(--f-display); letter-spacing: -.025em; color: var(--ink); margin: 0 0 20px; }
+.page .intro { font-size: clamp(1.03rem, 1.2vw, 1.13rem); line-height: 1.65; color: var(--slate); margin: 0 0 32px; max-width: 54ch; }
 .page .act { display: flex; flex-wrap: wrap; gap: 12px; }
 
 /* key facts: one ruled row */
@@ -30,24 +29,34 @@
 .page .facts dt { font-size: 13px; font-weight: 500; color: var(--soft); margin: 0 0 4px; }
 .page .facts dd { margin: 0; font: 600 1.05rem/1.4 var(--f-display); color: var(--ink); }
 
-/* ---- photo and text side by side ---- */
-.page .row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 40px 64px; align-items: start; padding-top: 104px; }
-.page .flip > .side { order: 2; }
-.page .block { padding-top: 104px; }
+.page .block { padding-top: 80px; }
 .page .fig { margin: 0; }
-/* beside long text the photo stays in view */
-.page .side { position: sticky; top: 100px; }
 /* each photo at its own shape, never past its own size or most of the screen's height */
 .page .photo { display: block; width: auto; max-width: 100%; height: auto; max-height: 72vh; border-radius: 12px; }
-.page .fig figcaption { margin-top: 12px; font-size: .92rem; line-height: 1.5; color: var(--soft); }
-.page .fig figcaption strong { display: block; font-weight: 600; color: var(--ink); }
 
-.page .h2 { font: 700 clamp(1.6rem, 1.2rem + 1.2vw, 2.2rem)/1.15 var(--f-display); letter-spacing: -.02em; color: var(--ink); margin: 0 0 14px; }
-.page .lead { font-size: 1.05rem; line-height: 1.7; color: var(--slate); margin: 0 0 28px; max-width: 64ch; }
+.page .h2 { font: 700 clamp(1.6rem, 2.8vw, 2.25rem)/1.15 var(--f-display); letter-spacing: -.02em; color: var(--ink); margin: 0 0 14px; }
+.page .lead { font-size: 1rem; line-height: 1.7; color: var(--slate); margin: 0 0 28px; max-width: 64ch; }
 
-/* running text beside a photo */
-.page .prose p { font-size: 1.05rem; line-height: 1.75; color: var(--ink-2); margin: 0 0 1.1em; max-width: 64ch; }
-.page .prose p:last-child { margin-bottom: 0; }
+
+/* ---- catalogue layout: equipment list, spec table, links ---- */
+.page .equip { list-style: none; margin: 0; padding: 0; counter-reset: eq; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 64px; border-top: 1px solid var(--hair); }
+.page .equip li { counter-increment: eq; display: grid; grid-template-columns: 88px minmax(0, 1fr); gap: 20px; align-items: start; padding: 20px 0; border-bottom: 1px solid var(--hair); }
+.page .equip img, .page .equip li > span { display: block; width: 88px; height: 88px; object-fit: cover; border-radius: 8px; }
+.page .equip li > span { background: var(--ground); }
+.page .equip h3 { font: 600 1rem/1.4 var(--f-display); color: var(--ink); margin: 0 0 4px; }
+.page .equip h3::before { content: counter(eq) ". "; color: var(--soft); }
+.page .equip h3 a { color: var(--ink); }
+.page .equip h3 a:hover { color: var(--accent-700); }
+.page .equip p { margin: 0; font-size: .95rem; line-height: 1.6; color: var(--slate); }
+
+.page .specs { width: 100%; max-width: 880px; border-collapse: collapse; border-top: 1px solid var(--hair); }
+.page .specs th, .page .specs td { padding: 14px 0; border-bottom: 1px solid var(--hair); text-align: left; vertical-align: top; font-size: 1rem; line-height: 1.6; }
+.page .specs th { width: 32%; padding-right: 24px; font-weight: 600; color: var(--ink); }
+.page .specs td { color: var(--ink-2); }
+
+.page .also { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 10px; }
+.page .also a { display: inline-block; padding: 7px 16px; border: 1px solid var(--hair); border-radius: 999px; font-weight: 500; color: var(--ink); }
+.page .also a:hover { border-color: var(--accent); color: var(--accent-700); }
 
 .page .logos { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 36px 40px; align-items: center; }
 .page .logos img { display: block; max-height: 64px; width: auto; margin-inline: auto; }
@@ -63,7 +72,7 @@
 .page .faq p { margin: 0 0 22px; max-width: 72ch; line-height: 1.7; color: var(--slate); }
 
 /* ---- the next step: a pale band before the footer ---- */
-.page .close { margin-top: 112px; padding: 80px 0; background: var(--ground); }
+.page .close { margin-top: 96px; padding: 80px 0; background: var(--ground); }
 .page .closeIn { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px 64px; }
 .page .files { display: flex; flex-wrap: wrap; gap: 10px 28px; margin-top: 28px; }
 .page .files a { font-size: .95rem; font-weight: 600; }
@@ -71,13 +80,15 @@
 
 @media (max-width: 900px) {
   .page { padding-top: 100px; }
-  .page .hero, .page .row, .page .closeIn { grid-template-columns: 1fr; gap: 28px; }
-  .page .row, .page .block { padding-top: 64px; }
-  .page .flip > .side { order: 0; }
-  .page .side { position: static; }
+  .page .hero, .page .closeIn { grid-template-columns: 1fr; gap: 28px; }
+  .page .block { padding-top: 64px; }
   .page .facts { grid-auto-flow: row; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 20px; margin-top: 48px; border-bottom: 0; }
   .page .facts div, .page .facts div + div { padding: 16px 0; border-left: 0; border-bottom: 1px solid var(--hair); }
   .page .logos { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+  .page .equip { grid-template-columns: 1fr; }
+  .page .equip li { grid-template-columns: 64px minmax(0, 1fr); gap: 16px; }
+  .page .equip img, .page .equip li > span { width: 64px; height: 64px; }
+  .page .specs th { width: 40%; }
   .page .close { margin-top: 72px; padding: 56px 0; }
 }
 @media (max-width: 560px) {

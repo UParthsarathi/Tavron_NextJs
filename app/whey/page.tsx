@@ -15,22 +15,32 @@ export default function Page() {
         crumb="Whey"
         title="Whey processing plants"
         intro="From whey to powder: insulated collection tanks, membrane filtration, falling film evaporation and spray drying, for DM whey powder, whey protein concentrate and lactose."
-        plant={<>
-          <p>Whey is collected in insulated <a href="tanks.html">tanks</a> of 2,000 to 10,000 L and goes through membrane filtration: micro, nano, ultra and reverse osmosis.</p>
-          <p>A single or multiple effect <a href="evaporators.html">falling film evaporator</a> concentrates it, and a <a href="spray.html">spray dryer</a> of 5 to 1,500 kg/hr water evaporation dries it, for DM whey powder, whey protein concentrate or lactose. A <a href="cipsystem.html">CIP unit</a> cleans the line.</p>
-        </>}
         facts={[
           ["Filtration", "Micro, nano, ultra, RO"],
           ["Products", "DM whey powder, WPC, lactose"],
           ["Evaporation", "Falling film"],
           ["Drying", "5 to 1,500 kg/hr"],
         ]}
-        built={[
-          { img: ["assets/img/projects/whey/whey-filtration-system.jpeg", 750, 517, "Skid-mounted whey filtration system with membrane housings"], name: "Membrane filtration" },
-          { img: photos.tank, name: "Whey collection tank" },
-          { img: ["assets/img/projects/whey/falling-film-evaporator.jpg", 704, 355, "Falling film evaporator"], name: "Falling film evaporator" },
-          { img: photos.spray, name: "Spray dryer" },
-          { img: photos.pumps, name: "SS centrifugal pumps" },
+        photo={["assets/img/projects/whey/whey-filtration-system.jpeg", 750, 517, "Skid-mounted whey filtration system with membrane housings"]}
+        equipment={[
+          { name: "Whey collection tanks", text: "2,000, 3,000, 5,000 or 10,000 L, SS 304 / SS 316, PUF insulated, with a spray ball for CIP.", href: "tanks.html", img: photos.tank },
+          { name: "Membrane filtration", text: "Micro, nano, ultra and reverse osmosis, chosen for the product.", img: ["assets/img/projects/whey/whey-filtration-system.jpeg", 750, 517, "Skid-mounted whey filtration system with membrane housings"] },
+          { name: "Falling film evaporator", text: "Single or multiple effect.", href: "evaporators.html", img: ["assets/img/projects/whey/falling-film-evaporator.jpg", 704, 355, "Falling film evaporator"] },
+          { name: "Spray dryer", text: "5 to 1,500 kg/hr water evaporation.", href: "spray.html", img: photos.spray },
+          { name: "Pumps", text: "SS centrifugal pumps.", href: "pumps.html", img: photos.pumps },
+          { name: "CIP unit", text: "Cleans the line in place.", href: "cipsystem.html", img: photos.cip },
+        ]}
+        specs={[
+          ["Filtration", "Micro, nano, ultra, RO"],
+          ["Products", "DM whey powder, WPC, lactose"],
+          ["Whey tanks", "2,000 to 10,000 L, PUF insulated"],
+          ["Evaporation", "Falling film, single or multiple effect"],
+          ["Drying", "5 to 1,500 kg/hr water evaporation"],
+        ]}
+        also={[
+          ["Cheese", "CheeseProcessing.html"],
+          ["Paneer", "PaneerProcessing.html"],
+          ["Casein", "Casine.html"],
         ]}
         faq={[
           ["What can a whey plant make?", "DM whey powder, whey protein concentrate (WPC) or lactose."],

@@ -17,23 +17,31 @@ export default function Page() {
         crumb="Paneer"
         title="Paneer plants"
         intro="From milk heating to cold store: a milk heating skid, coagulation tanks, pneumatic presses with hoops, cooling tanks and a cold store, in SS 304 / SS 316."
-        plant={<>
-          <p>Milk is heated from 4 to 90 °C on a skid, through a hygienic <a href="plateheat.html">plate heat exchanger</a> with an automatic steam control valve, flow diversion valve and level controls, on PLC or PID.</p>
-          <p>It coagulates in tanks with a laser-welded dimple jacket and an agitator, and the coagulated mass is drained into SS 304 or SS 316 hoops with holes to let the whey out. Pneumatic presses, single or multi-cylinder with an adjustable stroke, press the paneer, which is cooled in insulated tanks and kept in a <a href="RefrigerationEquipments.html">cold store</a>.</p>
-        </>}
         facts={[
           ["Milk heating", "4 to 90 °C"],
           ["Pressing", "Pneumatic"],
           ["Operation", "PLC or PID"],
           ["Construction", "SS 304 / SS 316"],
         ]}
-        built={[
-          { img: [`${dir}MILK-HEATING-SYSTEM.jpg`, 449, 317, "Skid-mounted milk heating system with plate heat exchanger and balance tank"], name: "Milk heating system" },
-          { img: [`${dir}PANEER-COAGULATION-TANK.jpg`, 329, 202, "Paneer coagulation tanks"], name: "Coagulation tanks" },
-          { img: [`${dir}PANEER-PRESS.jpg`, 500, 536, "Pneumatic paneer press"], name: "Paneer press" },
-          { img: [`${dir}Paneer-Hoops.jpg`, 500, 375, "Stainless-steel paneer hoops"], name: "Paneer hoops", note: "With the press" },
-          { img: [`${dir}PANEER-COOLING-TANK.jpg`, 499, 338, "Paneer cooling tank"], name: "Cooling tank" },
-          { img: [`${dir}PANEER-COLD-STORE.jpg`, 304, 287, "Paneer cold store"], name: "Cold store" },
+        photo={[`${dir}MILK-HEATING-SYSTEM.jpg`, 449, 317, "Skid-mounted milk heating system with plate heat exchanger and balance tank"]}
+        equipment={[
+          { name: "Milk heating system", text: "Skid with a hygienic plate heat exchanger, 4 to 90 °C, automatic steam control valve, flow diversion valve and level controls, on PLC or PID.", href: "plateheat.html", img: [`${dir}MILK-HEATING-SYSTEM.jpg`, 449, 317, "Skid-mounted milk heating system with plate heat exchanger and balance tank"] },
+          { name: "Coagulation tanks", text: "Laser-welded dimple jacket and an agitator.", href: "dimpleJacket.html", img: [`${dir}PANEER-COAGULATION-TANK.jpg`, 329, 202, "Paneer coagulation tanks"] },
+          { name: "Paneer hoops", text: "SS 304 or SS 316, with holes to let the whey out.", img: [`${dir}Paneer-Hoops.jpg`, 500, 375, "Stainless-steel paneer hoops"] },
+          { name: "Paneer press", text: "Pneumatic, single or multi-cylinder, with an adjustable stroke.", img: [`${dir}PANEER-PRESS.jpg`, 500, 536, "Pneumatic paneer press"] },
+          { name: "Cooling tanks", text: "Insulated.", img: [`${dir}PANEER-COOLING-TANK.jpg`, 499, 338, "Paneer cooling tank"] },
+          { name: "Cold store", text: "Keeps the paneer.", href: "RefrigerationEquipments.html", img: [`${dir}PANEER-COLD-STORE.jpg`, 304, 287, "Paneer cold store"] },
+        ]}
+        specs={[
+          ["Milk heating", "4 to 90 °C"],
+          ["Pressing", "Pneumatic, single or multi-cylinder"],
+          ["Control", "PLC or PID"],
+          ["Construction", "SS 304 / SS 316"],
+        ]}
+        also={[
+          ["Liquid milk", "milkprocessing.html"],
+          ["Cheese", "CheeseProcessing.html"],
+          ["Whey", "whey.html"],
         ]}
         faq={[
           ["How is the milk heated?", "On a skid, from 4 to 90 °C, through a hygienic plate heat exchanger with food-grade gaskets. An automatic steam control valve, flow diversion valve and level controls run it, on PLC or PID."],

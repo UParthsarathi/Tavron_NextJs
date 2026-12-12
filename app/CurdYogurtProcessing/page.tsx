@@ -15,31 +15,32 @@ export default function Page() {
         crumb="Curd & yogurt"
         title="Curd and yogurt plants"
         intro="From milk to filling: HTST pasteurisation from 50 to 30,000 LPH, insulated process tanks of 2,000 to 10,000 L, a plate cooler, sanitary pumps and CIP, built into one plant."
-        plant={<>
-          <p>Milk is pasteurised on an <a href="pasteurisers.html">HTST pasteurizer</a> of 50 to 30,000 litres an hour: a plate heat exchanger with SS 304 or SS 316 plates and glue-free NBR or EPDM gaskets. The culture is added in insulated <a href="tanks.html">process tanks</a> of 2,000 to 10,000 L, with a geared agitator, temperature transmitter and hygienic valves.</p>
-          <p>Open-impeller <a href="pumps.html">pumps</a>, made for viscous products, take stirred curd and yogurt through a <a href="plateheat.html">plate cooler</a> that cools them with ice water before filling. A <a href="cipsystem.html">CIP unit</a> on PLC with SCADA cleans the line.</p>
-        </>}
         facts={[
           ["Pasteurisation", "HTST, 50 to 30,000 LPH"],
           ["Process tanks", "2,000 to 10,000 L"],
           ["Construction", "SS 304 / SS 316"],
           ["Cleaning", "CIP, PLC with SCADA"],
         ]}
-        sections={[
-          {
-            title: "Set or stirred",
-            aside: "Both start from the same pasteurised milk, with the culture added in the process tanks.",
-            text: <>
-              <p>Set curd is filled into cups once the culture is added, and sets in the cup. Stirred curd and yogurt set in the process tanks, are stirred, then cooled through the plate cooler and filled.</p>
-            </>,
-          },
+        photo={photos.htst}
+        equipment={[
+          { name: "HTST pasteuriser", text: "50 to 30,000 LPH. Plate heat exchanger with SS 304 or SS 316 plates and glue-free NBR or EPDM gaskets.", href: "pasteurisers.html", img: photos.htst },
+          { name: "Process tanks", text: "Insulated, 2,000 to 10,000 L, with a geared agitator, temperature transmitter and hygienic valves. The culture is added here.", href: "tanks.html", img: photos.tank },
+          { name: "Pumps", text: "Open-impeller, made for viscous products like stirred curd.", href: "pumps.html", img: photos.pumps },
+          { name: "Plate cooler", text: "Cools stirred curd and yogurt with ice water before filling.", href: "plateheat.html", img: photos.phe },
+          { name: "CIP unit", text: "On PLC with SCADA.", href: "cipsystem.html", img: photos.cip },
         ]}
-        built={[
-          { img: photos.htst, name: "HTST pasteurizer" },
-          { img: photos.tank, name: "Insulated process tank" },
-          { img: photos.phe, name: "Plate heat exchanger", note: <>{"The heart of the HTST pasteurizer. "}<a href="plateheat.html">Plate heat exchangers</a></> },
-          { img: photos.pumps, name: "SS centrifugal pumps" },
-          { img: photos.cip, name: "CIP unit" },
+        specs={[
+          ["Pasteurisation", "HTST, 50 to 30,000 LPH"],
+          ["Process tanks", "2,000 to 10,000 L, insulated"],
+          ["Set curd", "Filled into cups once the culture is added; sets in the cup"],
+          ["Stirred curd and yogurt", "Set in the process tanks, stirred, cooled through the plate cooler, then filled"],
+          ["Construction", "SS 304 / SS 316; NBR or EPDM gaskets"],
+          ["Cleaning", "CIP, PLC with SCADA"],
+        ]}
+        also={[
+          ["Liquid milk", "milkprocessing.html"],
+          ["Flavoured milk", "FlavouredMilkProcessing.html"],
+          ["Paneer", "PaneerProcessing.html"],
         ]}
         faq={[
           ["What capacities do you build?", "Pasteurisation from 50 to 30,000 litres an hour, with process tanks of 2,000 to 10,000 L."],
