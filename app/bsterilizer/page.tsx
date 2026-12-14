@@ -30,7 +30,7 @@ export default function Page() {
           },
           {
             title: "Any container, kept intact",
-            img: [`${dir}Features.jpg`, 424, 198, "Line drawings of containers: bottles, cans, cups, trays and pouches"],
+            img: [`${dir}Features.jpg`, 424, 198, "Line drawings of containers: bottles, cans, cups, trays and pouches", "whole"],
             text: [
               "The retort takes cans, bottles, bowls, pouches and trays, in metal, glass, foil, plastic film or paperboard. Retort pressure is held by air injection and venting through heating and cooling, to protect the container.",
               "Moving the load helps heat reach the centre of thicker products, so retorts come static, oscillating or rotary. Static suits thin liquids and containers that must not move.",

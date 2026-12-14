@@ -4,8 +4,7 @@ import { Site } from "@/components/Site";
 import { formatDate, getNews, getNewsItem } from "@/lib/news";
 import { SITE } from "@/lib/site";
 
-// The items published so far are built with the site. One published later at /admin is built the
-// first time someone opens it; an address that isn't in the news is a 404.
+// Each published item is built with the site, as news/<slug>.html.
 export async function generateStaticParams() {
   return (await getNews()).map((n) => ({ slug: n.slug }));
 }
@@ -23,7 +22,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
     description: item.summary,
     datePublished: item.date,
     ...(item.image && { image: [SITE + item.image.src] }),
-    mainEntityOfPage: `${SITE}news/${item.slug}`,
+    mainEntityOfPage: `${SITE}news/${item.slug}.html`,
     author: { "@type": "Organization", name: "Tavron Engineers", url: SITE },
     publisher: { "@type": "Organization", name: "Tavron Engineers", logo: { "@type": "ImageObject", url: `${SITE}assets/img/logo.png` } },
   };
@@ -31,7 +30,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
     <Site
       title={`${item.title} | Tavron Engineers`}
       description={item.summary}
-      path={`news/${item.slug}`}
+      path={`news/${item.slug}.html`}
       image={item.image?.src ?? "assets/img/news/foodpro23.png"}
       ogType="article"
       active="menu_news"

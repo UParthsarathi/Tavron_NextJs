@@ -3,11 +3,13 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
+    "prebuild": "node --experimental-strip-types --no-warnings scripts/news-photos.mjs",
     "build": "next build",
     "start": "next start",
     "test": "node --experimental-strip-types --no-warnings lib/youtube.test.mjs && node --experimental-strip-types --no-warnings lib/dairy.test.mjs && node --experimental-strip-types --no-warnings lib/firestore.test.mjs",
+    "fills": "node scripts/fills.mjs",
     "test:rules": "node scripts/rules.test.mjs",
-    "rules": "npm run test:rules && firebase deploy --only firestore:rules,storage --project tavron-site-admin"
+    "rules": "npm run test:rules && firebase deploy --only firestore:rules,storage --project tavron-web-dev"
   },
   "dependencies": {
     "firebase": "^13.3.0",

@@ -197,6 +197,35 @@
 "assets/img/pumps/pumps1b.jpg",
 "assets/img/projects/MilkProcessing/milkpro2b.jpg"
 ],
+"plateheat": [
+"assets/img/projects/MilkProcessing/milkpro1b.jpg",
+"assets/img/plateheat/phe-battery.jpg",
+"assets/img/plateheat/phe-plates.jpg"
+],
+"tubularheat": [
+"assets/img/tubular/tubular.jpg",
+"assets/img/projects/LiquidEggProcessing/TubularPasteuriser.jpg"
+],
+"shell-tube-heat-exchanger": [
+"assets/img/shell-tube/tube-bundle.jpg",
+"assets/img/shell-tube/multi-pass-tube-sheet.jpg",
+"assets/img/shell-tube/preheater-head.jpg"
+],
+"pasteurisers": [
+"assets/img/projects/MilkProcessing/milkpro7b.jpg",
+"assets/img/pasteurisers/pasteuriser_phe.jpg"
+],
+"milk-reception-system": [
+"assets/img/milk-reception/milk-tanker.jpg",
+"assets/img/milk-reception/milk-pumps.jpg",
+"assets/img/milk-reception/reception-tank.jpg"
+],
+"tanks": [
+"assets/img/tank/VerticalMilkStorageTank.jpg",
+"assets/img/tank/HorizontalMilkStorageTank.jpg",
+"assets/img/tank/MilkSilos.jpg",
+"assets/img/tank/RoadMilkTanker.jpg"
+],
 "bulkCoolers": [
 "assets/img/coolers/bulk-milk-cooler-open-tanks-condensing-units.jpg",
 "assets/img/coolers/bulk-milk-cooler-vertical-open-tank.jpg",
@@ -208,36 +237,93 @@
 "assets/img/coolers/bulk-milk-cooler-closed-tank-control-panel.jpg",
 "assets/img/coolers/horizontal-closed-tank-dimension-drawing.jpg"
 ],
-"pasteurisers": [
-"assets/img/projects/MilkProcessing/milkpro7b.jpg",
-"assets/img/pasteurisers/pasteuriser_phe.jpg"
-],
-"plateheat": [
-"assets/img/projects/MilkProcessing/milkpro1b.jpg"
-],
-"tubularheat": [
-"assets/img/tubular/tubular.jpg",
-"assets/img/projects/LiquidEggProcessing/TubularPasteuriser.jpg"
-],
-"tanks": [
-"assets/img/tank/VerticalMilkStorageTank.jpg",
-"assets/img/tank/HorizontalMilkStorageTank.jpg",
-"assets/img/tank/MilkSilos.jpg",
-"assets/img/tank/RoadMilkTanker.jpg"
-],
 "pumps": [
 "assets/img/pumps/pumps1b.jpg",
 "assets/img/pumps/pumps2b.jpg",
 "assets/img/pumps/pumps4b.jpg"
+],
+"process-tanks": [
+"assets/img/process-tanks/batch-pasteurizer-tank.jpg",
+"assets/img/process-tanks/process-tank-panel.jpg"
+],
+"dimpleJacket": [
+"assets/img/dimpleJacket/dimple-jacket.jpg",
+"assets/img/dimpleJacket/limpet-jacket.jpg",
+"assets/img/dimpleJacket/Conventional-Jacket.jpg",
+"assets/img/dimpleJacket/Falling-film-chiller.jpg"
+],
+"mixing-tanks": [
+"assets/img/mixing-tanks/mixing-tanks.jpg",
+"assets/img/mixing-tanks/mixing-tank.jpg"
+],
+"blenders": [
+"assets/img/blenders/RibbonBlender.jpg"
+],
+"butter-melting-vat": [
+"assets/img/projects/butter-processing/ButterMeltingVAT.jpg"
+],
+"butter-churner": [
+"assets/img/projects/butter-processing/butter-churner.jpg",
+"assets/img/projects/butter-processing/butter-churner-barrel.jpg"
+],
+"ghee-vat-kettle": [
+"assets/img/projects/ghee-processing/ghee_boiler.jpg"
 ],
 "evaporators": [
 "assets/img/evp/forced-circulation-evaporator.jpg",
 "assets/img/evp/Advantages-of-Evaporation.jpg",
 "assets/img/evp/Evaporator-Plant.jpg"
 ],
+"membrane-system": [
+"assets/img/membrane/membrane-skid.jpg",
+"assets/img/membrane/membrane-housings.jpg"
+],
 "spray": [
 "assets/img/projects/MilkProcessing/milkpro5b.jpg",
 "assets/img/spray/lab-model-spray-dryer.jpg"
+],
+"fluid-bed-dryer": [],
+"vibro-fluid-bed-dryer": [
+"assets/img/fluid-bed/vibro-fluid-bed.jpg"
+],
+"powder-handling": [
+"assets/img/powder/cyclone.jpg"
+],
+"valve-clusters": [
+"assets/img/valve-cluster/valve-cluster.jpg",
+"assets/img/valve-cluster/tank-farm.jpg"
+],
+"piping-solutions": [
+"assets/img/piping/tank-pipework.jpg",
+"assets/img/projects/MilkProcessing/milkpro7b.jpg"
+],
+"cipsystem": [
+"assets/img/projects/MilkProcessing/milkpro2b.jpg",
+"assets/img/projects/cip/CIPTechnicalData.jpg",
+"assets/img/projects/cip/CIPAdvantages.png"
+],
+"automation": [
+"assets/img/automation/PanelBuilding.jpg",
+"assets/img/automation/plc.jpg",
+"assets/img/automation/AUTOMATION-PROJECT.jpg",
+"assets/img/automation/HMI.jpg",
+"assets/img/automation/SCADA1.jpg",
+"assets/img/automation/INSTALLATION-AND-COMISIONING.jpg",
+"assets/img/automation/RETROFITTING.jpg"
+],
+"scada-system": [
+"assets/img/scada/cip-scada.jpg",
+"assets/img/automation/SCADA1.jpg",
+"assets/img/scada/spray-dryer-scada.jpg"
+],
+"control-panels": [
+"assets/img/automation/panel.jpg",
+"assets/img/control-panels/plc-panel.jpg",
+"assets/img/control-panels/control-panel-front.jpg"
+],
+"instrumentation": [
+"assets/img/instrumentation/evaporator-pipework.jpg",
+"assets/img/instrumentation/control-network.jpg"
 ],
 "RefrigerationEquipments": [
 "assets/img/projects/Ref_Equi/CompressorSection.jpg",
@@ -252,37 +338,36 @@
 "assets/img/projects/Ref_Equi/LPReciever.jpg",
 "assets/img/projects/Ref_Equi/HermeticLiquidPump.jpg"
 ],
-"cipsystem": [
-"assets/img/projects/MilkProcessing/milkpro2b.jpg",
-"assets/img/projects/cip/CIPTechnicalData.jpg",
-"assets/img/projects/cip/CIPAdvantages.png"
+"freon-falling-film-chiller": [
+"assets/img/refrigeration/falling-film-chiller-front.jpg",
+"assets/img/refrigeration/falling-film-chiller-top.jpg",
+"assets/img/projects/Ref_Equi/FreonChillingUnit.jpg"
+],
+"ammonia-falling-film-chiller": [
+"assets/img/refrigeration/falling-film-chiller-plates.jpg",
+"assets/img/refrigeration/falling-film-chiller-top.jpg",
+"assets/img/projects/Ref_Equi/NH3Compressor.jpg"
+],
+"glycol-system": [
+"assets/img/projects/Ref_Equi/PlateHeatExchangersEvaporator.jpg",
+"assets/img/dimpleJacket/dimple-jacket.jpg"
+],
+"cold-room": [
+"assets/img/refrigeration/cold-store-room.jpg"
+],
+"refrigeration-automation": [
+"assets/img/control-panels/control-panel-front.jpg",
+"assets/img/projects/Ref_Equi/CompressorSection.jpg",
+"assets/img/projects/Ref_Equi/IBTAccumulator.jpg"
 ],
 "bsterilizer": [
 "assets/img/Sterlizer/BOTTLE-STERILIZER.jpg",
 "assets/img/Sterlizer/Highlights.jpg",
 "assets/img/Sterlizer/Features.jpg"
 ],
-"blenders": [
-"assets/img/blenders/RibbonBlender.jpg"
-],
-"dimpleJacket": [
-"assets/img/dimpleJacket/dimple-jacket.jpg",
-"assets/img/dimpleJacket/limpet-jacket.jpg",
-"assets/img/dimpleJacket/Conventional-Jacket.jpg",
-"assets/img/dimpleJacket/Falling-film-chiller.jpg"
-],
 "KhovaProcessing": [
 "assets/img/projects/khova/khova3b.jpg",
 "assets/img/projects/FlavouredMilkPro/Multi Purpose Vat.jpg"
-],
-"automation": [
-"assets/img/automation/PanelBuilding.jpg",
-"assets/img/automation/plc.jpg",
-"assets/img/automation/AUTOMATION-PROJECT.jpg",
-"assets/img/automation/HMI.jpg",
-"assets/img/automation/SCADA1.jpg",
-"assets/img/automation/INSTALLATION-AND-COMISIONING.jpg",
-"assets/img/automation/RETROFITTING.jpg"
 ],
 "news": [
 "assets/img/news/foodpro23-stand.jpg",

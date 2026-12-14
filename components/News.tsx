@@ -39,7 +39,7 @@ export function NewsCard({ item, eager = false }: { item: NewsItem; eager?: bool
           <time dateTime={item.date}>{shortDate(item.date, true)}</time>
           <span className={s.tag}>{item.type}</span>
         </p>
-        <h3 className={s.cardTitle}><a href={`news/${item.slug}`}>{item.title}</a></h3>
+        <h3 className={s.cardTitle}><a href={`news/${item.slug}.html`}>{item.title}</a></h3>
         <p className={s.cardSummary}>{item.summary}</p>
       </div>
     </article>
@@ -50,7 +50,7 @@ export function NewsCard({ item, eager = false }: { item: NewsItem; eager?: bool
 export function NewsLine({ item }: { item: NewsItem }) {
   return (
     <li className={s.line} data-type={item.type.toLowerCase()}>
-      <a href={`news/${item.slug}`}>
+      <a href={`news/${item.slug}.html`}>
         <time className={s.lineDate} dateTime={item.date}>{shortDate(item.date)}</time>
         <span className={s.tag}>{item.type}</span>
         <span className={s.lineTitle}>{item.title}</span>
@@ -70,7 +70,7 @@ export function NewsRow({ item }: { item: NewsItem }) {
       )}
       <div className={s.rowText}>
         <NewsMeta item={item} />
-        <h3 className={s.rowTitle}><a href={`news/${item.slug}`}>{item.title}</a></h3>
+        <h3 className={s.rowTitle}><a href={`news/${item.slug}.html`}>{item.title}</a></h3>
         <p className={s.rowSummary}>{item.summary}</p>
       </div>
     </article>

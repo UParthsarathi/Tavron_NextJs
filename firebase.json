@@ -1,9 +1,28 @@
 {
+  "hosting": {
+    "public": "out",
+    "ignore": ["firebase.json", "**/.*"],
+    "redirects": [{ "source": "/admin", "destination": "/admin.html", "type": 301 }],
+    "headers": [
+      {
+        "source": "**",
+        "headers": [
+          { "key": "X-Content-Type-Options", "value": "nosniff" },
+          { "key": "X-Frame-Options", "value": "SAMEORIGIN" },
+          { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
+          { "key": "Permissions-Policy", "value": "camera=(), microphone=(), geolocation=()" }
+        ]
+      },
+      { "source": "/_next/static/**", "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }] },
+      { "source": "/news-photos/**", "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }] },
+      { "source": "/old-site/**", "headers": [{ "key": "X-Robots-Tag", "value": "noindex" }] }
+    ]
+  },
   "firestore": { "rules": "firestore.rules", "location": "asia-south1" },
   "storage": { "rules": "storage.rules" },
   "auth": {
     "providers": {
-      "googleSignIn": { "oAuthBrandDisplayName": "Tavron website admin", "supportEmail": "sales@tavron.net" }
+      "googleSignIn": { "oAuthBrandDisplayName": "Tavron website admin", "supportEmail": "tavron34@gmail.com" }
     }
   }
 }

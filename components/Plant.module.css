@@ -31,8 +31,8 @@
 
 .page .block { padding-top: 80px; }
 .page .fig { margin: 0; }
-/* each photo at its own shape, never past its own size or most of the screen's height */
-.page .photo { display: block; width: auto; max-width: 100%; height: auto; max-height: 72vh; border-radius: 12px; }
+/* the same 4:3 size as the product pages' photos (Product.module.css): cropped to it, keeping the top */
+.page .photo { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; object-position: 50% 15%; border-radius: 10px; }
 
 .page .h2 { font: 700 clamp(1.6rem, 2.8vw, 2.25rem)/1.15 var(--f-display); letter-spacing: -.02em; color: var(--ink); margin: 0 0 14px; }
 .page .lead { font-size: 1rem; line-height: 1.7; color: var(--slate); margin: 0 0 28px; max-width: 64ch; }

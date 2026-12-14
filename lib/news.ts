@@ -1,9 +1,8 @@
-import data from "@/content/news.json";
 import { read } from "./firestore";
 
 // News is written at /admin and kept in Firestore (lib/firestore.ts). The pages only ever use
-// getNews / getNewsItem. content/news.json is the news as it was before the admin existed: it is
-// shown only when Firestore can't be reached, so an outage at Google never empties the news pages.
+// getNews / getNewsItem. If Firestore can't be read, the build stops, so the site online stays as
+// it was rather than losing its news.
 
 export type NewsItem = {
   /** the page's address: /news/<slug> */
@@ -25,11 +24,7 @@ export type NewsItem = {
 
 /** the published items, newest first; drafts never leave the admin */
 export async function getNews(): Promise<NewsItem[]> {
-  const news = await read<NewsItem>("news", "published").catch((e): NewsItem[] => {
-    console.error("News is being shown from content/news.json:", e);
-    return data;
-  });
-  return [...news].sort((a, b) => b.date.localeCompare(a.date));
+  return (await read<NewsItem>("news", "published")).sort((a, b) => b.date.localeCompare(a.date));
 }
 
 export async function getNewsItem(slug: string): Promise<NewsItem | undefined> {

@@ -21,7 +21,7 @@ export default function Page() {
         stories={[
           {
             title: "How HTST works",
-            img: ["assets/img/pasteurisers/pasteuriser_phe.jpg", 911, 461, "Flow diagram of an HTST pasteurizer with plate heat exchanger sections, balance tank and holding tube"],
+            img: ["assets/img/pasteurisers/pasteuriser_phe.jpg", 911, 461, "Flow diagram of an HTST pasteurizer with plate heat exchanger sections, balance tank and holding tube", "whole"],
             text: [
               "Product flows from the balance tank through a plate heat exchanger, with the product on one side of the stainless-steel plates and the heating medium on the other. It is raised to at least 74 °C, held there in the holding tube for at least 20 seconds, then cooled rapidly.",
               "The process is continuous, so packing can start as soon as pasteurisation does. The hot pasteurised product warms the cold incoming product on its way out. This full regeneration cuts the heating and cooling the plant has to supply.",

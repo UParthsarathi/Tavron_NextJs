@@ -9,6 +9,7 @@ const who = (email, verified = true) => ({ uid: email, token: { email, email_ver
 const OWNER = who("sales@tavron.net");
 const STAFF = who("editor@tavron.net");
 const STRANGER = who("someone@gmail.com");
+const LEAD = { name: "A visitor", contact: "98400 12345", document: "downloads/a.pdf", title: "A brochure", page: "downloads.html", at: 1765620000000 };
 
 // [expected, what it shows, who, method, path, { onStaffList, existing document, document being written }]
 const cases = [
@@ -40,6 +41,23 @@ const cases = [
   ["ALLOW", "the owner adds staff", OWNER, "create", "staff/editor@tavron.net", { new: {} }],
   ["ALLOW", "the owner removes staff", OWNER, "delete", "staff/editor@tavron.net", { old: {} }],
   ["DENY", "the owner's address, unverified", who("sales@tavron.net", false), "create", "staff/x@y.z", { new: {} }],
+
+  ["ALLOW", "a visitor leaves their details for a download", null, "create", "leads/a", { new: LEAD }],
+  ["ALLOW", "a visitor leaves an email instead of a mobile number", null, "create", "leads/a", { new: { ...LEAD, contact: "ravi@example.com" } }],
+  ["DENY", "a visitor leaves no name", null, "create", "leads/a", { new: { ...LEAD, name: "" } }],
+  ["DENY", "a visitor's name is over 100 characters", null, "create", "leads/a", { new: { ...LEAD, name: "x".repeat(101) } }],
+  ["DENY", "a visitor's contact is neither a mobile number nor an email", null, "create", "leads/a", { new: { ...LEAD, contact: "call me" } }],
+  ["DENY", "a record points at a script instead of a PDF", null, "create", "leads/a", { new: { ...LEAD, document: "javascript:alert(1)" } }],
+  ["DENY", "a record points at a PDF on another site", null, "create", "leads/a", { new: { ...LEAD, document: "//evil.example/a.pdf" } }],
+  ["DENY", "a record with a made-up date", null, "create", "leads/a", { new: { ...LEAD, at: 0 } }],
+  ["DENY", "a visitor adds a field of their own", null, "create", "leads/a", { new: { ...LEAD, extra: "x" } }],
+  ["DENY", "a visitor reads the enquiries", null, "get", "leads/a", { old: LEAD }],
+  ["DENY", "a visitor changes an enquiry", null, "update", "leads/a", { old: LEAD, new: { ...LEAD, name: "B" } }],
+  ["DENY", "a visitor deletes an enquiry", null, "delete", "leads/a", { old: LEAD }],
+  ["DENY", "a signed-in stranger reads the enquiries", STRANGER, "get", "leads/a", { old: LEAD }],
+  ["ALLOW", "staff read the enquiries", STAFF, "get", "leads/a", { listed: true, old: LEAD }],
+  ["ALLOW", "staff remove an enquiry", STAFF, "delete", "leads/a", { listed: true, old: LEAD }],
+  ["DENY", "staff change an enquiry", STAFF, "update", "leads/a", { listed: true, old: LEAD, new: { ...LEAD, name: "B" } }],
 ];
 
 const { testResults } = await google("firebaserules", "POST", `/projects/${PROJECT}:test`, {

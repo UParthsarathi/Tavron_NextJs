@@ -2,7 +2,7 @@
 // Firebase project. The public pages read them here, over Firestore's web API, so they carry no
 // Firebase code. What a visitor may read (published news, videos) is decided by firestore.rules.
 
-export const PROJECT = "tavron-site-admin";
+export const PROJECT = "tavron-web-dev";
 export const BUCKET = `${PROJECT}.firebasestorage.app`;
 export const DOCS = `https://firestore.googleapis.com/v1/projects/${PROJECT}/databases/(default)/documents`;
 
@@ -22,16 +22,13 @@ export const fields = (f: Record<string, Wrapped> = {}): Record<string, unknown>
 
 /**
  * Every document of a collection, in the order of their ids. With `flag`, only those where that
- * field is true. The answer is kept until the admin saves something (app/api/revalidate), and is
- * read again every hour in any case.
+ * field is true. Read afresh at every build, and on every page load in `npm run dev`.
  */
 export async function read<T>(collection: string, flag?: string): Promise<T[]> {
   const where = flag && { fieldFilter: { field: { fieldPath: flag }, op: "EQUAL", value: { booleanValue: true } } };
   const reply = await fetch(`${DOCS}:runQuery`, {
     method: "POST",
     body: JSON.stringify({ structuredQuery: { from: [{ collectionId: collection }], ...(where && { where }) } }),
-    cache: "force-cache",
-    next: { tags: [collection], revalidate: 3600 },
   });
   if (!reply.ok) throw new Error(`Firestore answered ${reply.status} for ${collection}`);
   const rows: { document?: { fields?: Record<string, Wrapped> } }[] = await reply.json();

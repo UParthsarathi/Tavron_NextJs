@@ -10,11 +10,11 @@ import { getStorage } from "firebase/storage";
 import { BUCKET, PROJECT } from "./firestore";
 
 const app = initializeApp({
-  apiKey: "AIzaSyBMhK9kswXP3H5MEPBdATpOOUP9y3-llto",
+  apiKey: "AIzaSyBZfOgmzqW7oAd1iBPsGC5cUMgimkOpkKA",
   authDomain: `${PROJECT}.firebaseapp.com`,
   projectId: PROJECT,
   storageBucket: BUCKET,
-  appId: "1:575459591335:web:b76829991882a540ee4782",
+  appId: "1:639051261744:web:adbcf059e0ffb3d5a28af5",
 });
 
 export const auth = getAuth(app);

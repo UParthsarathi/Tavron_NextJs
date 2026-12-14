@@ -9,7 +9,7 @@ const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replac
 
 export async function GET() {
   const items = (await getNews()).map((n) => {
-    const url = `${SITE}news/${n.slug}`;
+    const url = `${SITE}news/${n.slug}.html`;
     const image = n.image ? `<enclosure url="${SITE}${n.image.src}" type="${n.image.src.endsWith(".png") ? "image/png" : "image/jpeg"}" length="0"/>` : "";
     return `<item><title>${esc(n.title)}</title><link>${url}</link><guid>${url}</guid><pubDate>${new Date(n.date).toUTCString()}</pubDate><category>${esc(n.type)}</category><description>${esc(n.summary)}</description>${image}</item>`;
   });

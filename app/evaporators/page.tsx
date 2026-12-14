@@ -43,7 +43,7 @@ export default function Page() {
           },
           {
             title: "Run automatically, cleaned in place",
-            img: [`${dir}Evaporator-Plant.jpg`, 700, 394, "SCADA screen of an evaporator plant"],
+            img: [`${dir}Evaporator-Plant.jpg`, 700, 394, "SCADA screen of an evaporator plant", "whole"],
             text: [
               "The evaporator runs continuously from PLC and SCADA, in a compact design that needs only a low building. It is cleaned in place at the end of each run, before deposits harden on the tubes; scale builds up fastest where the product is most concentrated.",
               "Watch the steam use and the outgoing concentration. If more steam is needed to reach the same concentration, the heating surfaces need cleaning.",

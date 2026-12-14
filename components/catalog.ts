@@ -47,7 +47,7 @@ export const products: { label: string; image: string; alt: string; items: Item[
     items: [
       { label: "Plate Heat Exchanger", href: "plateheat.html", id: "menu_plateheat" },
       { label: "Tubular Heat Exchanger", href: "tubularheat.html", id: "menu_tubularheat" },
-      "Shell & Tube Heat Exchanger",
+      { label: "Shell & Tube Heat Exchanger", href: "shell-tube-heat-exchanger.html", id: "menu_shellTube" },
     ],
   },
   {
@@ -56,7 +56,7 @@ export const products: { label: string; image: string; alt: string; items: Item[
     alt: "Tavron bulk milk cooler",
     items: [
       { label: "HTST Pasteurizer", href: "pasteurisers.html", id: "menu_pasteurisers" },
-      "Milk Reception System",
+      { label: "Milk Reception System", href: "milk-reception-system.html", id: "menu_milkReception" },
       { label: "Milk Silos & Storage Tanks", href: "tanks.html", id: "menu_tanks" },
       { label: "Bulk Milk Cooler", href: "bulkCoolers.html", id: "menu_bulkCoolers" },
       { label: "SS Centrifugal Pumps", href: "pumps.html", id: "menu_pumps" },
@@ -67,13 +67,13 @@ export const products: { label: string; image: string; alt: string; items: Item[
     image: "assets/img/dimpleJacket/dimple-jacket.jpg",
     alt: "Dimple jacket tank",
     items: [
-      "Process Tanks",
+      { label: "Process Tanks", href: "process-tanks.html", id: "menu_processTanks" },
       { label: "Dimple Jacket Tanks", href: "dimpleJacket.html", id: "menu_dimpleJacket" },
-      "Mixing Tanks",
+      { label: "Mixing Tanks", href: "mixing-tanks.html", id: "menu_mixingTanks" },
       { label: "Blenders", href: "blenders.html", id: "menu_blenders" },
-      "Butter Melting Vat",
-      "Butter Churner",
-      "Ghee Vat Kettle",
+      { label: "Butter Melting Vat", href: "butter-melting-vat.html", id: "menu_butterMeltingVat" },
+      { label: "Butter Churner", href: "butter-churner.html", id: "menu_butterChurner" },
+      { label: "Ghee Vat Kettle", href: "ghee-vat-kettle.html", id: "menu_gheeVatKettle" },
     ],
   },
   {
@@ -84,20 +84,20 @@ export const products: { label: string; image: string; alt: string; items: Item[
       { label: "Falling Film Evaporator", href: "evaporators.html", id: "menu_evaporators" },
       { label: "Multi-Effect Evaporator", href: "evaporators.html" },
       { label: "Forced Circulation Evaporator", href: "evaporators.html" },
-      "Membrane System",
+      { label: "Membrane System", href: "membrane-system.html", id: "menu_membrane" },
     ],
   },
   {
     label: "Drying",
     image: "assets/img/spray/spray-dryer.jpg",
     alt: "Spray dryer",
-    items: [{ label: "Spray Dryer", href: "spray.html", id: "menu_spray" }, "Fluid Bed Dryer", "Vibro Fluid Bed Dryer", "Powder Handling"],
+    items: [{ label: "Spray Dryer", href: "spray.html", id: "menu_spray" }, { label: "Fluid Bed Dryer", href: "fluid-bed-dryer.html", id: "menu_fluidBed" }, { label: "Vibro Fluid Bed Dryer", href: "vibro-fluid-bed-dryer.html", id: "menu_vibroFluidBed" }, { label: "Powder Handling", href: "powder-handling.html", id: "menu_powderHandling" }],
   },
   {
     label: "Hygienic Flow Equipments",
     image: "assets/img/pumps/pumps1b.jpg",
     alt: "Tavron SS centrifugal pumps",
-    items: [{ label: "SS Centrifugal Pumps", href: "pumps.html" }, "Valve Clusters", "Piping Solutions"],
+    items: [{ label: "SS Centrifugal Pumps", href: "pumps.html" }, { label: "Valve Clusters", href: "valve-clusters.html", id: "menu_valveClusters" }, { label: "Piping Solutions", href: "piping-solutions.html", id: "menu_piping" }],
   },
   {
     label: "Cleaning & Automation",
@@ -106,9 +106,9 @@ export const products: { label: string; image: string; alt: string; items: Item[
     items: [
       { label: "CIP Systems", href: "cipsystem.html", id: "menu_cipsystem" },
       { label: "Automation Solution", href: "automation.html", id: "menu_automation" },
-      "SCADA",
-      "Control Panels",
-      "Instrumentation",
+      { label: "SCADA", href: "scada-system.html", id: "menu_scada" },
+      { label: "Control Panels", href: "control-panels.html", id: "menu_controlPanels" },
+      { label: "Instrumentation", href: "instrumentation.html", id: "menu_instrumentation" },
     ],
   },
   {
@@ -118,11 +118,11 @@ export const products: { label: string; image: string; alt: string; items: Item[
     items: [
       { label: "Freon Ice Water System", href: "RefrigerationEquipments.html", id: "menu_refrigeration" },
       { label: "Ammonia Ice Water System", href: "RefrigerationEquipments.html" },
-      "Freon Falling Film Chiller",
-      "Ammonia Falling Film Chiller",
-      "Glycol System",
-      "Cold Room & Freezing Rooms",
-      "Automation of Refrigeration & SCADA",
+      { label: "Freon Falling Film Chiller", href: "freon-falling-film-chiller.html", id: "menu_freonChiller" },
+      { label: "Ammonia Falling Film Chiller", href: "ammonia-falling-film-chiller.html", id: "menu_ammoniaChiller" },
+      { label: "Glycol System", href: "glycol-system.html", id: "menu_glycol" },
+      { label: "Cold Room & Freezing Rooms", href: "cold-room.html", id: "menu_coldRoom" },
+      { label: "Automation of Refrigeration & SCADA", href: "refrigeration-automation.html", id: "menu_refrigerationAutomation" },
     ],
   },
 ];

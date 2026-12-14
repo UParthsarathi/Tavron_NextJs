@@ -1,11 +1,10 @@
-import data from "@/content/videos.json";
 import { read } from "./firestore";
 import { youtubeId } from "./youtube";
 
 export { isoDuration } from "./youtube";
 
 // Videos are added at /admin (the YouTube link, a title and the upload date) and kept in Firestore.
-// Like lib/news.ts, content/videos.json is only shown when Firestore can't be reached.
+// Like lib/news.ts, a failed read stops the build.
 
 export type Video = {
   /** any YouTube link to the video (watch, youtu.be, shorts…) */
@@ -23,11 +22,7 @@ export type Video = {
 };
 
 export async function getVideos(): Promise<(Video & { id: string })[]> {
-  const videos = await read<Video>("videos").catch((e): Video[] => {
-    console.error("Videos are being shown from content/videos.json:", e);
-    return data;
-  });
-  return videos
+  return (await read<Video>("videos"))
     .flatMap((v) => {
       const id = youtubeId(v.youtube);
       if (!id) console.warn(`Videos: "${v.title}" is skipped, "${v.youtube}" isn't a YouTube video link`);

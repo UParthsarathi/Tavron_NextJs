@@ -3,7 +3,8 @@
 import { useState } from "react";
 import s from "./Product.module.css";
 
-export type Img = [src: string, width: number, height: number, alt: string];
+/** fit "whole" is for diagrams and screens: shown entire in the 4:3 space instead of cropped to it */
+export type Img = [src: string, width: number, height: number, alt: string, fit?: "whole"];
 export type Item = { tab: string; name: string; text: string; img: Img; data?: [string, string][]; link?: [string, string] };
 
 /** A plain row of tabs (sizes or models); the chosen one shows its photo, a sentence, its facts and a link. */
@@ -36,7 +37,7 @@ export function ModelPicker({ items, label }: { items: Item[]; label: string }) 
       )}
       <div className={s.result} aria-live="polite">
         <figure className={s.shot}>
-          <img key={m.img[0]} src={m.img[0]} width={m.img[1]} height={m.img[2]} alt={m.img[3]} />
+          <img key={m.img[0]} src={m.img[0]} width={m.img[1]} height={m.img[2]} alt={m.img[3]} className={m.img[4] && s.whole} />
         </figure>
         <div>
           <h3 className={s.h3}>{m.name}</h3>

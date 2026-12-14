@@ -17,7 +17,8 @@ type Props = {
   /** the h1, when it differs from the breadcrumb name */
   title?: string;
   intro: string;
-  photo: Img;
+  /** or "{{Photo of …}}" while Tavron hasn't sent one: a yellow box in its place */
+  photo: Img | string;
   /** 3–4 [label, value] facts in one ruled row */
   facts: [string, string][];
   range?: { title: string; lead?: string; label?: string; items?: Item[]; table?: { head: string[]; rows: string[][] }; note?: string };
@@ -35,8 +36,17 @@ type Props = {
 
 const abs = (src: string) => `https://tavron.net/${src}`;
 
+// "{{Motor power, kW}}" anywhere in a page's text is a value only Tavron can give: it shows as a
+// yellow box with that label until it's replaced. `npm run fills` lists every one left, and a
+// production build stops while any remain, so none can go live. A label starts with a capital and
+// has no quotes or braces, which keeps JSX style objects ({{ left: … }}) from matching.
+function fill(text: string): ReactNode {
+  const parts = text.split(/\{\{([A-Z][^{}"]*)\}\}/); // the labels land at the odd indexes
+  return parts.length === 1 ? text : parts.map((x, i) => (i % 2 ? <mark key={i} className="tv-fill">{x}</mark> : x));
+}
+
 function Paras({ st }: { st: Story }) {
-  return <>{st.text.map((t) => <p key={t.slice(0, 48)}>{t}</p>)}</>;
+  return <>{st.text.map((t) => <p key={t.slice(0, 48)}>{fill(t)}</p>)}</>;
 }
 
 /** A titled section in the page's rhythm, for content a page needs beyond the standard parts. */
@@ -50,6 +60,8 @@ export function Extra({ title, children }: { title: string; children: ReactNode 
 }
 
 export function Product(p: Props) {
+  if (process.env.NODE_ENV === "production" && /\{\{[A-Z][^{}"]*\}\}/.test(JSON.stringify({ ...p, children: undefined })))
+    throw new Error(`${p.name}: fill in its {{…}} fields before building (npm run fills lists them)`);
   const jsonLd = {
     "@context": "https://schema.org",
     "@graph": [
@@ -58,7 +70,7 @@ export function Product(p: Props) {
         name: p.title ?? p.name,
         category: p.category,
         description: p.intro,
-        image: [p.photo, ...(p.range?.items ?? []).map((i) => i.img)].map((i) => abs(i[0])),
+        image: [p.photo, ...(p.range?.items ?? []).map((i) => i.img)].filter((i) => typeof i !== "string").map((i) => abs(i[0])),
         brand: { "@type": "Brand", name: "Tavron Engineers" },
         manufacturer: { "@type": "Organization", name: "Tavron Engineers", url: "https://tavron.net/", address: { "@type": "PostalAddress", addressLocality: "Chennai", addressCountry: "IN" } },
       },
@@ -83,37 +95,37 @@ export function Product(p: Props) {
               <li aria-current="page">{p.name}</li>
             </ol>
             <h1 className={s.title}>{p.title ?? p.name}</h1>
-            <p className={s.intro}>{p.intro}</p>
+            <p className={s.intro}>{fill(p.intro)}</p>
             <div className={s.act}>
               <a href="contact.html" className="tv-btn tv-btn--primary">Request a quotation</a>
               {brochure && <a href={brochure[1]} className={s.plain} target="_blank" rel="noopener">{`Brochure, PDF ${brochure[2] ?? ""}`.trim()}</a>}
             </div>
           </div>
           <figure className={s.heroFig}>
-            <img src={p.photo[0]} width={p.photo[1]} height={p.photo[2]} alt={p.photo[3]} />
+            {typeof p.photo === "string" ? <div className="tv-photo-needed">{fill(p.photo)}</div> : <img src={p.photo[0]} width={p.photo[1]} height={p.photo[2]} alt={p.photo[3]} className={p.photo[4] && s.whole} />}
           </figure>
         </header>
 
         <dl className={s.facts}>
-          {p.facts.map(([k, v]) => <div key={k}><dt>{k}</dt><dd>{v}</dd></div>)}
+          {p.facts.map(([k, v]) => <div key={k}><dt>{k}</dt><dd>{fill(v)}</dd></div>)}
         </dl>
 
         {p.range && (
           <section className={s.range} aria-labelledby="range">
             <h2 className={s.h2} id="range">{p.range.title}</h2>
-            {p.range.lead && <p className={s.lead}>{p.range.lead}</p>}
+            {p.range.lead && <p className={s.lead}>{fill(p.range.lead)}</p>}
             {p.range.items && <ModelPicker items={p.range.items} label={p.range.label ?? p.range.title} />}
             {p.range.table && (
               <table className={`${s.table} ${s.wideTable}`}>
                 <thead><tr>{p.range.table.head.map((h) => <th key={h} scope="col">{h}</th>)}</tr></thead>
                 <tbody>
                   {p.range.table.rows.map(([first, ...rest]) => (
-                    <tr key={first}><th scope="row">{first}</th>{rest.map((c, j) => <td key={j}>{c}</td>)}</tr>
+                    <tr key={first}><th scope="row">{fill(first)}</th>{rest.map((c, j) => <td key={j}>{fill(c)}</td>)}</tr>
                   ))}
                 </tbody>
               </table>
             )}
-            {p.range.note && <p className={s.note}>{p.range.note}</p>}
+            {p.range.note && <p className={s.note}>{fill(p.range.note)}</p>}
           </section>
         )}
 
@@ -123,7 +135,7 @@ export function Product(p: Props) {
           st.img ? (
             <section key={st.title} className={flips[i] ? `${s.story} ${s.flip}` : s.story}>
               <figure className={s.storyFig}>
-                <img src={st.img[0]} width={st.img[1]} height={st.img[2]} loading="lazy" alt={st.img[3]} data-lightbox={st.img[0]} />
+                <img src={st.img[0]} width={st.img[1]} height={st.img[2]} loading="lazy" alt={st.img[3]} className={st.img[4] && s.whole} data-lightbox={st.img[0]} />
               </figure>
               <div className={s.storyText}>
                 <h2 className={s.h2}>{st.title}</h2>
@@ -141,7 +153,7 @@ export function Product(p: Props) {
         <section className={s.data} aria-labelledby="data">
           <h2 className={s.h2} id="data">Technical data</h2>
           <table className={s.table}>
-            <tbody>{p.specs.map(([k, v]) => <tr key={k}><th scope="row">{k}</th><td>{v}</td></tr>)}</tbody>
+            <tbody>{p.specs.map(([k, v]) => <tr key={k}><th scope="row">{k}</th><td>{fill(v)}</td></tr>)}</tbody>
           </table>
         </section>
 
@@ -154,7 +166,7 @@ export function Product(p: Props) {
                   {p.faq.map(([q, a]) => (
                     <details key={q}>
                       <summary>{q}</summary>
-                      <p>{a}</p>
+                      <p>{fill(a)}</p>
                     </details>
                   ))}
                 </div>

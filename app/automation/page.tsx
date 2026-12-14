@@ -24,11 +24,11 @@ export default function Page() {
           title: "What we do",
           label: "Service",
           items: [
-            { tab: "PLC programming", name: "PLC programming", text: "New programs, upgrades, and troubleshooting of existing ones.", img: [`${dir}plc.jpg`, 808, 509, "PLC wiring diagram"], data: [["Platforms", "Siemens, Allen-Bradley, Delta and others"]] },
-            { tab: "HMI", name: "HMI programming", text: "Screens designed to your requirement, with clear feedback to the operator to avoid unnecessary downtime.", img: [`${dir}HMI.jpg`, 800, 474, "HMI layout screen of a process plant"] },
-            { tab: "SCADA", name: "SCADA systems", text: "SCADA-based plant operation, for processes with a lot of data, equipment spread over long distances, or critical control.", img: [`${dir}SCADA1.jpg`, 800, 450, "SCADA screen of a falling film evaporator"], data: [["Platforms", "Siemens WinCC, FactoryTalk View, Wonderware InTouch"], ["Includes", "Alarms and events, data logging and reports, user access control, remote monitoring"]] },
+            { tab: "PLC programming", name: "PLC programming", text: "New programs, upgrades, and troubleshooting of existing ones.", img: [`${dir}plc.jpg`, 808, 509, "PLC wiring diagram", "whole"], data: [["Platforms", "Siemens, Allen-Bradley, Delta and others"]] },
+            { tab: "HMI", name: "HMI programming", text: "Screens designed to your requirement, with clear feedback to the operator to avoid unnecessary downtime.", img: [`${dir}HMI.jpg`, 800, 474, "HMI layout screen of a process plant", "whole"] },
+            { tab: "SCADA", name: "SCADA systems", text: "SCADA-based plant operation, for processes with a lot of data, equipment spread over long distances, or critical control.", img: [`${dir}SCADA1.jpg`, 800, 450, "SCADA screen of a falling film evaporator", "whole"], data: [["Platforms", "Siemens WinCC, FactoryTalk View, Wonderware InTouch"], ["Includes", "Alarms and events, data logging and reports, user access control, remote monitoring"]] },
             { tab: "Commissioning", name: "Installation and commissioning", text: "Controls installation and upgrades, field testing and commissioning, and support through start-up.", img: [`${dir}INSTALLATION-AND-COMISIONING.jpg`, 960, 824, "Control panel installed beside process equipment"] },
-            { tab: "Retrofits", name: "Retrofits", text: "Legacy PLC and PID systems converted to current-generation PLC control, for faster cycles, higher output, and less waste and rework.", img: [`${dir}RETROFITTING.jpg`, 800, 450, "SCADA screen of a CIP system"] },
+            { tab: "Retrofits", name: "Retrofits", text: "Legacy PLC and PID systems converted to current-generation PLC control, for faster cycles, higher output, and less waste and rework.", img: [`${dir}RETROFITTING.jpg`, 800, 450, "SCADA screen of a CIP system", "whole"] },
           ],
         }}
         stories={[

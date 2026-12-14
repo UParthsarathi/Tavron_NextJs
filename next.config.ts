@@ -1,30 +1,22 @@
 import type { NextConfig } from "next";
 import { BUCKET } from "./lib/firestore";
 
-const nextConfig: NextConfig = {
-  async rewrites() {
-    return [
-      // The old URLs stay: /bulkCoolers.html is served by app/bulkCoolers/page.tsx.
-      { source: "/index.html", destination: "/" },
-      { source: "/:page.html", destination: "/:page" },
-      // Photos added in the admin are kept in Firebase Storage and shown from the site's own
-      // address, so a news item's image is "news-photos/<name>" like any other file of the site.
-      { source: "/news-photos/:name", destination: `https://firebasestorage.googleapis.com/v0/b/${BUCKET}/o/:name?alt=media` },
-    ];
-  },
-  async headers() {
-    return [
-      {
-        source: "/:path*",
-        headers: [
-          { key: "X-Content-Type-Options", value: "nosniff" },
-          { key: "X-Frame-Options", value: "SAMEORIGIN" }, // no other site may show these pages in a frame
-          { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
-          { key: "Permissions-Policy", value: "camera=(), microphone=(), geolocation=()" },
-        ],
-      },
-    ];
-  },
-};
+// `npm run build` writes the whole site as plain files to out/, which Firebase Hosting serves; its
+// headers and the /admin address are set in firebase.json. `npm run dev` is an ordinary Next.js
+// server instead, with rewrites that give it the same addresses: the old .html ones, and the news
+// photos, which the build copies in from Firebase Storage (scripts/news-photos.mjs).
+const nextConfig: NextConfig =
+  process.env.NODE_ENV === "development"
+    ? {
+        async rewrites() {
+          return [
+            { source: "/index.html", destination: "/" },
+            { source: "/:page.html", destination: "/:page" },
+            { source: "/news/:slug.html", destination: "/news/:slug" },
+            { source: "/news-photos/:name", destination: `https://firebasestorage.googleapis.com/v0/b/${BUCKET}/o/:name?alt=media` },
+          ];
+        },
+      }
+    : { output: "export" };
 
 export default nextConfig;
