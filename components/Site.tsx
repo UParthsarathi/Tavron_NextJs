@@ -1,4 +1,4 @@
-import { SITE } from "@/lib/site";
+import { REVIEW, SITE } from "@/lib/site";
 import { DownloadGate } from "./DownloadGate";
 import { Footer } from "./Footer";
 import { Header, MobileNav, MobileNavToggle } from "./Header";
@@ -34,6 +34,7 @@ export function Site({ title, description, image, path, keywords, ogType = "webs
       <meta name="description" content={description} />
       {keywords && <meta name="keywords" content={keywords} />}
       <meta name="theme-color" content="#0a1a2a" />
+      {REVIEW && <meta name="robots" content="noindex" />}
       {url && <link rel="canonical" href={url} />}
       <meta property="og:type" content={ogType} />
       {url && <meta property="og:url" content={url} />}

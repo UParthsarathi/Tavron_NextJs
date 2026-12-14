@@ -64,3 +64,10 @@ the news, videos and staff list, Google sign-in, and Storage for photos.
   then `npm run rules` once. Until then the rest of the admin works and photos can't be added.
 - Before the admin is used on a new address (a Vercel address, tavron.net), add that address in the Firebase
   console under Authentication → Settings → Authorized domains, or Google sign-in is refused there.
+
+### Vercel
+
+A push to `main` builds and publishes the review copy on Vercel. `vercel.json` gives it the headers and `/admin`
+address that `firebase.json` gives Firebase. The Vercel project sets `TAVRON_REVIEW=1`, which lets the build go
+through with `{{…}}` fields left in (shown as yellow marks) and marks every page noindex (`lib/site.ts`). Remove
+that setting before Vercel serves the real site. News published in the admin appears after the next deploy.

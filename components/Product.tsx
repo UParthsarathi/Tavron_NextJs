@@ -1,4 +1,5 @@
 import type { ReactNode } from "react";
+import { REVIEW } from "@/lib/site";
 import type { Link } from "./Doc";
 import { ModelPicker, type Img, type Item } from "./ModelPicker";
 import s from "./Product.module.css";
@@ -60,7 +61,7 @@ export function Extra({ title, children }: { title: string; children: ReactNode 
 }
 
 export function Product(p: Props) {
-  if (process.env.NODE_ENV === "production" && /\{\{[A-Z][^{}"]*\}\}/.test(JSON.stringify({ ...p, children: undefined })))
+  if (process.env.NODE_ENV === "production" && !REVIEW && /\{\{[A-Z][^{}"]*\}\}/.test(JSON.stringify({ ...p, children: undefined })))
     throw new Error(`${p.name}: fill in its {{…}} fields before building (npm run fills lists them)`);
   const jsonLd = {
     "@context": "https://schema.org",
