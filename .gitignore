@@ -5,3 +5,5 @@ next-env.d.ts
 firebase-debug.log
 out/
 public/news-photos/
+.vercel
+.env*
