@@ -11,7 +11,7 @@ import s from "./Industry.module.css";
 // The same for every industry, after the industry's own reasons.
 const company = [
   "ISO 9001:2015 certified, building process equipment in Chennai since 2004",
-  "A 20,000 sq.ft factory, with in-house design, mechanical, electrical and instrumentation engineers",
+  "A 35,000 sq.ft factory, with in-house design, mechanical, electrical and instrumentation engineers",
   "Design, manufacture, installation and commissioning under one contract",
   "Support after handover: maintenance, replacement of worn equipment and control upgrades",
 ];

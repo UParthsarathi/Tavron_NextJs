@@ -788,6 +788,23 @@
 }
 .tv .tv-wa:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
 
+/* ---- phones and tablets: the social links move from the header into the mobile menu ---- */
+.mobile-nav-social { display: none; }
+@media (max-width: 991px) {
+  .tv .header-social-links { display: none; }
+  .tv .mobile-nav .mobile-nav-social { display: flex; gap: 4px; margin: 8px 10px 0; padding-top: 10px; border-top: 1px solid rgba(255,255,255,.12); }
+  .tv .mobile-nav .mobile-nav-social a { padding: 8px 10px; font-size: 22px; }
+}
+
+/* ---- phones: a breadcrumb is just a link back to the page above ("← Products"), and a long
+   button label wraps instead of pushing the page wider than the screen ---- */
+@media (max-width: 600px) {
+  .tv .tv-btn { white-space: normal; text-align: center; }
+  .tv ol[class*="crumb"] > li { display: none; }
+  .tv ol[class*="crumb"] > li:nth-last-child(2) { display: block; }
+  .tv ol[class*="crumb"] > li:nth-last-child(2)::before { content: "\2190"; margin-right: 6px; color: inherit; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .tv .tv-wa { transition: none; }
   .tv .tv-wa:hover { transform: none; }
@@ -842,7 +859,7 @@
 .tv #footer .footer-line span {
   display: inline-block; width: 58px; margin: 0 16px 0 0; text-indent: 0;
   vertical-align: top;
-  font-size: 11px; font-weight: 650; letter-spacing: .1em; text-transform: uppercase;
+  font-size: 12px; font-weight: 650; letter-spacing: .1em; text-transform: uppercase;
   color: rgba(200,220,234,.45);
 }
 /* keep a number intact: "+91" was ending one line and the rest starting the next */

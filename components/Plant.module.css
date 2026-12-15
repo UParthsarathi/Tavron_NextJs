@@ -92,4 +92,6 @@
 }
 @media (max-width: 560px) {
   .page .act :global(.tv-btn) { flex: 1 1 100%; }
+  /* the photo first, so a phone's first screen isn't text only */
+  .page .fig { order: -1; }
 }

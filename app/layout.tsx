@@ -1,6 +1,11 @@
 import type { Viewport } from "next";
 import { Behaviour } from "@/components/Behaviour";
 import { PhotoNumbers } from "@/components/PhotoNumbers";
+import { createHash } from "node:crypto";
+import { readFileSync } from "node:fs";
+
+// Firebase lets browsers keep a stylesheet for an hour; the version changes with the file, so a deploy shows at once.
+const cssVersion = createHash("md5").update(readFileSync("public/assets/css/tavron-modern.css")).digest("hex").slice(0, 8);
 
 // The old pages say "1.0", and the markup has to match character for character.
 export const viewport: Viewport = { width: "device-width", initialScale: "1.0" as unknown as number };
@@ -34,7 +39,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <link key={f} href={`assets/vendor/${f}`} rel="stylesheet" />
         ))}
         <link href="assets/css/style.css" rel="stylesheet" />
-        <link href="assets/css/tavron-modern.css" rel="stylesheet" />
+        <link href={`assets/css/tavron-modern.css?v=${cssVersion}`} rel="stylesheet" />
       </head>
       {/* The data-aos-* attributes are what main.js's AOS.init() left on every old page. Nothing on
           the site uses AOS, but they are part of the markup, so they stay until a separate decision. */}

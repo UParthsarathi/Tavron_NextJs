@@ -45,13 +45,23 @@ function Items({ items, active }: { items: Item[]; active?: string }) {
   );
 }
 
-function Nav({ className, active }: { className: string; active?: string }) {
+function Nav({ className, active, children }: { className: string; active?: string; children?: React.ReactNode }) {
   return (
     <nav className={className}>
       <Items items={menu} active={active} />
+      {children}
     </nav>
   );
 }
+
+// in the header on desktop; on phones and tablets they move into the mobile menu (tavron-modern.css)
+const social = (
+  <>
+    <a href="https://m.facebook.com/Tavron-Engineers-207077796056346/" target="new" className="facebook"><i className="icofont-facebook"></i></a>
+    <a href="https://instagram.com/tavronengineers?utm_medium=copy_link" target="new" className="instagram"><i className="icofont-instagram"></i></a>
+    <a href="https://www.linkedin.com/company/tavron-engineers" target="new" className="linkedin"><i className="icofont-linkedin"></i></a>
+  </>
+);
 
 export function Header({ active }: { active?: string }) {
   return (
@@ -59,11 +69,7 @@ export function Header({ active }: { active?: string }) {
       <div className="container-xl d-flex align-items-center">
         <a href="index.html" className="logo mr-auto"><img src="assets/img/logo.png" alt="" className="img-fluid" /></a>
         <Nav className="nav-menu d-none d-lg-block" active={active} />
-        <div className="header-social-links">
-          <a href="https://m.facebook.com/Tavron-Engineers-207077796056346/" target="new" className="facebook"><i className="icofont-facebook"></i></a>
-          <a href="https://instagram.com/tavronengineers?utm_medium=copy_link" target="new" className="instagram"><i className="icofont-instagram"></i></a>
-          <a href="https://www.linkedin.com/company/tavron-engineers" target="new" className="linkedin"><i className="icofont-linkedin"></i></a>
-        </div>
+        <div className="header-social-links">{social}</div>
       </div>
     </header>
   );
@@ -82,7 +88,9 @@ export function MobileNavToggle() {
 export function MobileNav({ active }: { active?: string }) {
   return (
     <>
-      <Nav className="mobile-nav d-lg-none" active={active} />
+      <Nav className="mobile-nav d-lg-none" active={active}>
+        <div className="mobile-nav-social">{social}</div>
+      </Nav>
       <div className="mobile-nav-overly"></div>
     </>
   );

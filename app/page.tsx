@@ -71,7 +71,7 @@ export default async function Page() {
                 <span>Established</span>
               </div>
               <div>
-                <strong>20,000</strong>
+                <strong>35,000</strong>
                 <span>Sq.ft factory</span>
               </div>
               <div>
@@ -79,7 +79,7 @@ export default async function Page() {
                 <span>Client brands</span>
               </div>
               <div>
-                <strong>8</strong>
+                <strong>35+</strong>
                 <span>Product lines</span>
               </div>
             </div>

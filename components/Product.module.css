@@ -114,5 +114,9 @@
 }
 @media (max-width: 600px) {
   .page .tab { padding: 12px; font-size: 14px; }
-  .page .wideTable th, .page .wideTable td { padding-right: 12px; font-size: 14px; }
+  .page .wideTable th, .page .wideTable td { padding-right: 10px; font-size: 14px; hyphens: auto; }
+  .page .wideTable tr > :last-child { padding-right: 0; }
+  /* the photo first, so a phone's first screen isn't text only */
+  .page .hero { gap: 24px; }
+  .page .heroFig { order: -1; }
 }

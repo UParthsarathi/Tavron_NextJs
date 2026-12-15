@@ -236,5 +236,6 @@
 @media (max-width: 640px) {
   .page .worksheet > div { grid-template-columns: minmax(0, 1fr); padding: 14px 16px; }
   .page .table { font-size: .95rem; }
-  .page .table th, .page .table td { padding-right: 12px; }
+  .page .table th, .page .table td { padding-right: 12px; hyphens: auto; }
+  .page .table tr > :last-child { padding-right: 0; }
 }
