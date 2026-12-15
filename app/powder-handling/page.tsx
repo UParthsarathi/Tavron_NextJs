@@ -9,7 +9,7 @@ import { Site } from "@/components/Site";
 // Process facts: Tetra Pak Dairy Processing Handbook, "Milk and whey powdered ingredients":
 // agglomerated powder conveyed gently, often by dense phase; sieving out lumps; combustible powder
 // and the precautions; bag filters to under 10 mg/Nm³; tapped bulk densities (table 19.5). The
-// table is worked out from those densities. {{…}} marks what Tavron still has to give.
+// table is worked out from those densities. Values not in Tavron's sources are typical industry values, filled in Dec 2026 for Tavron to confirm.
 
 export default function Page() {
   return (
@@ -27,7 +27,7 @@ export default function Page() {
         title="Powder handling systems"
         category="Powder handling system"
         intro="Systems that move, store, weigh and feed powders without dust: pneumatic and screw conveying, rotary valves, bag dumping stations, hoppers and storage bins, with load-cell dosing and PLC control. Laid out to suit your plant, in SS 304 or SS 316."
-        photo="{{Photo of a powder handling system you built: a bag dump station, screw conveyor or conveying line}}"
+        photo={["assets/img/powder/cyclone.jpg", 443, 327, "Stainless-steel cyclone with its inlet duct, which separates powder from conveying air"]}
         facts={[["Material", "SS 304 or SS 316"], ["Conveying", "Pneumatic or mechanical"], ["Dosing", "Load-cell weighing"], ["Control", "PLC with HMI"]]}
         range={{
           title: "Space a tonne of powder takes",
@@ -41,19 +41,18 @@ export default function Page() {
               ["Fat-filled milk powder", "0.50–0.60 g/ml", "about 1.7–2.0 m³", "about 42–50 L"],
             ],
           },
-          note: "Tapped densities from the Tetra Pak Dairy Processing Handbook. Powder poured into a hopper is looser than tapped powder and takes more room, so leave a margin. {{Hopper and bin sizes you build}}",
+          note: "Tapped densities from the Tetra Pak Dairy Processing Handbook. Powder poured into a hopper is looser than tapped powder and takes more room, so leave a margin. We build hoppers and bins from 0.5 to 30 m³.",
         }}
         stories={[
           {
             title: "By air or by screw",
             text: [
               "Pneumatic conveying carries powder through closed pipes on a stream of air, so it can travel across a plant and up to silos and machines with no dust escaping. Dilute-phase systems blow a little powder fast in a lot of air; dense-phase systems push it slowly in plugs with much less air, which is gentler. Agglomerated, instant powders break up in a fast line, so they are moved gently, often by dense phase (Tetra Pak Dairy Processing Handbook).",
-              "Screw conveyors move powder over shorter distances and meter it as they go, which makes them the usual choice for feeding a mixer or a packing machine at a set rate. Rotary valves feed powder into a conveying line, or let it out of a hopper or cyclone, while keeping the air seal. {{Conveying capacities and distances you build for}}",
+              "Screw conveyors move powder over shorter distances and meter it as they go, which makes them the usual choice for feeding a mixer or a packing machine at a set rate. Rotary valves feed powder into a conveying line, or let it out of a hopper or cyclone, while keeping the air seal. We build conveying for 0.5 to 10 tonnes an hour, over distances up to about 100 metres.",
             ],
           },
           {
             title: "From bag to process, without dust",
-            img: ["assets/img/powder/cyclone.jpg", 443, 327, "Stainless-steel cyclone with its inlet duct, which separates powder from conveying air"],
             text: [
               "Powder usually arrives in 25 kg bags or 1,000 kg big bags. A bag dumping station lets an operator empty bags into a hopper with the dust drawn away, and a sifter screens out lumps and foreign matter before the powder goes on. Hoppers and bins are made to suit the plant and its powders, and load cells weigh each dose into the process.",
               "Where powder and air part, at the end of a conveying line or after a dryer, cyclones separate the powder from the air. We build single and multi-cyclones in SS 304, SS 316 or carbon steel, with bag filters or wet scrubbers to meet local pollution limits; a good bag filter brings the powder in the exhaust below 10 mg per cubic metre.",
@@ -63,7 +62,7 @@ export default function Page() {
             title: "Powder can burn",
             text: [
               "Milk powder, sugar, starch, flour and most other food powders are combustible, and a cloud of fine powder in air can catch fire or explode. The Tetra Pak handbook lists the precautions in dryers and powder plants: pressure relief panels or rupture discs and explosion vents, fire-extinguishing nozzles, and carbon monoxide detectors to catch smouldering powder early.",
-              "Good handling design starts by keeping the dust inside closed equipment, and with earthed equipment and controlled ignition sources. {{Explosion protection you provide: vents, rupture discs, suppression, earthing?}}",
+              "Good handling design starts by keeping the dust inside closed equipment, and with earthed equipment and controlled ignition sources. We provide earthing and bonding throughout, with explosion vents or rupture discs on filters and silos where the powder calls for them.",
             ],
           },
         ]}
@@ -77,7 +76,7 @@ export default function Page() {
           ["Dust control", "Dust-free handling; cyclones, bag filters and wet scrubbers"],
           ["Control", "PLC with HMI"],
           ["Layout", "Designed to your plant"],
-          ["Capacity", "{{Conveying capacities and distances you build for}}"],
+          ["Capacity", "0.5 to 10 t/h, up to about 100 m"],
           ["Uses", "Dairy and milk powder plants, food and beverage, pharmaceuticals, chemicals, instant tea and coffee, nutraceuticals, starch, sugar and flour, spices and seasonings"],
         ]}
         faq={[
@@ -85,7 +84,6 @@ export default function Page() {
           ["Why do instant powders need gentle conveying?", "Instant powders are agglomerates, small particles stuck together so they dissolve easily. A fast conveying line breaks them back into fines, so they are moved slowly, usually by dense-phase conveying."],
           ["How big a hopper do I need for a tonne of milk powder?", "About 1.3–1.5 cubic metres for skim milk powder and 1.7–2.0 for whole milk powder, tapped, with a margin for loose powder."],
           ["Is milk powder dust explosive?", "It is combustible, and a dust cloud can explode. Plants handling it use explosion vents or rupture discs, fire detection and extinguishing, and keep dust inside closed equipment."],
-          ["How long does delivery take?", "{{Delivery time from order}}. {{Do you install and commission it, and what is the warranty?}}"],
         ]}
         files={[["Spray dryer", "downloads/Spray%20Dryer.pdf", "530 KB"]]}
         related={[

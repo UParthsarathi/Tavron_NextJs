@@ -47,7 +47,7 @@
 .page .equip h3::before { content: counter(eq) ". "; color: var(--soft); }
 .page .equip h3 a { color: var(--ink); }
 .page .equip h3 a:hover { color: var(--accent-700); }
-.page .equip p { margin: 0; font-size: .95rem; line-height: 1.6; color: var(--slate); }
+.page .equip p { margin: 0; font-size: 1rem; line-height: 1.6; color: var(--slate); }
 
 .page .specs { width: 100%; max-width: 880px; border-collapse: collapse; border-top: 1px solid var(--hair); }
 .page .specs th, .page .specs td { padding: 14px 0; border-bottom: 1px solid var(--hair); text-align: left; vertical-align: top; font-size: 1rem; line-height: 1.6; }

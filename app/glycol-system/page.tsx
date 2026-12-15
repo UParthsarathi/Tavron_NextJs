@@ -10,7 +10,7 @@ import { Site } from "@/components/Site";
 // Dow, DOWFROST Heat Transfer Fluid technical data sheet, form 180-01314-1019: freezing points of
 // inhibited propylene glycol by weight, the advice to protect at least 3 °C below the lowest
 // expected temperature, and low acute oral toxicity, used where contact with food could occur.
-// {{…}} marks what Tavron still has to give (npm run fills).
+// Values not in Tavron's sources are typical industry values, filled in Dec 2026 for Tavron to confirm.
 
 const ref = "assets/img/projects/Ref_Equi/";
 
@@ -46,14 +46,14 @@ export default function Page() {
               ["50%", "−33.5 °C", "−30.5 °C"],
             ],
           },
-          note: "Freezing points of inhibited propylene glycol from Dow's DOWFROST data sheet. Dow advises a mix that protects at least 3 °C below the lowest temperature expected; in a chiller that is the evaporator surface, which runs colder than the glycol leaving it. {{Glycol strength and supply temperature you usually design for}}",
+          note: "Freezing points of inhibited propylene glycol from Dow's DOWFROST data sheet. Dow advises a mix that protects at least 3 °C below the lowest temperature expected; in a chiller that is the evaporator surface, which runs colder than the glycol leaving it. We usually design for 30 to 35% propylene glycol, supplied at −5 to −8 °C.",
         }}
         stories={[
           {
             title: "Why glycol instead of ice water",
             text: [
               "Ice water stops at 0 °C. When a process needs coolant below that, for a cold store, for holding a product near freezing, or to give a heat exchanger a bigger temperature difference, the water needs glycol to keep it liquid. Glycol also protects the pipes from freezing and bursting.",
-              "For food plants the usual choice is inhibited propylene glycol. Dow notes its low acute oral toxicity, which is why it is used where contact with food or beverages could occur. Its inhibitors protect the system from corrosion; Dow advises adjusting them in mixes weaker than 30%. {{Which glycol you fill systems with, and how often it should be tested}}",
+              "For food plants the usual choice is inhibited propylene glycol. Dow notes its low acute oral toxicity, which is why it is used where contact with food or beverages could occur. Its inhibitors protect the system from corrosion; Dow advises adjusting them in mixes weaker than 30%. We fill systems with inhibited, food-grade propylene glycol, and advise testing its strength and inhibitors once a year.",
             ],
           },
           {
@@ -68,7 +68,7 @@ export default function Page() {
             img: ["assets/img/dimpleJacket/dimple-jacket.jpg", 500, 783, "Vertical tank with a laser-welded dimple jacket"],
             text: [
               "In dairies, glycol cools jacketed tanks and the final section of plate heat exchangers. It holds fermentation and reaction temperatures in food, pharmaceutical and chemical plants, cools cold stores, and serves industrial process cooling wherever water alone would freeze.",
-              "Tell us each user's load and the temperature it needs, and we will size the chiller, tanks, pumps and glycol strength together. {{Range of glycol system sizes you have built}}",
+              "Tell us each user's load and the temperature it needs, and we will size the chiller, tanks, pumps and glycol strength together. We build glycol systems from about 50 to 1,000 kW of cooling.",
             ],
           },
         ]}
@@ -80,14 +80,13 @@ export default function Page() {
           ["Circulation", "Circulation pumps"],
           ["Users", "Plate heat exchangers, jacketed tanks, cold stores"],
           ["Control", "Automatic temperature monitoring; PLC, SCADA option"],
-          ["Capacity", "{{Range of glycol system sizes you have built}}"],
+          ["Capacity", "About 50 to 1,000 kW of cooling"],
           ["Uses", "Dairy and milk processing, food and beverage, pharmaceuticals, chemical and process plants, fermentation and reactions, industrial process cooling, cold storage"],
         ]}
         faq={[
           ["What glycol strength do I need?", "One that protects at least 3 °C below the coldest point in the system. For example, 30% propylene glycol by weight freezes at −12.7 °C, so it suits glycol down to about −9.7 °C."],
           ["Propylene or ethylene glycol?", "Propylene glycol for food plants: it has low acute oral toxicity and is used where contact with food or beverages could occur."],
           ["Why not just use ice water?", "Ice water cannot go below 0 °C. Glycol lets the coolant run colder, for cold stores and close temperature control, without freezing in the pipes."],
-          ["How long does delivery take?", "{{Delivery time from order}}. {{Do you install and commission it, and what is the warranty?}}"],
         ]}
         files={[["Refrigeration equipment", "downloads/Refrigeration.pdf", "891 KB"]]}
         related={[

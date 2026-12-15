@@ -29,10 +29,10 @@
 .page .crumb a:hover { color: var(--accent-700); }
 .page .title {
   font-family: var(--f-display); font-weight: 700; color: var(--ink);
-  font-size: clamp(2.2rem, 1.4rem + 2.6vw, 3.4rem); line-height: 1.08; letter-spacing: -.025em;
+  font-size: clamp(2.15rem, 4.2vw, 2.95rem); line-height: 1.08; letter-spacing: -.025em;
   margin: 0 0 20px; max-width: 16ch; text-wrap: balance;
 }
-.page .intro { font-size: 1.125rem; line-height: 1.65; color: var(--slate); max-width: 58ch; margin: 0 0 32px; }
+.page .intro { font-size: clamp(1.03rem, 1.2vw, 1.13rem); line-height: 1.65; color: var(--slate); max-width: 58ch; margin: 0 0 32px; }
 .page .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 28px; }
 
 /* the photo in a round window, with a quiet ring in the site's pale blue */
@@ -111,7 +111,7 @@
 }
 .page .name a:hover { color: var(--ink); text-decoration-color: var(--fluid); }
 .page .points { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
-.page .points li { position: relative; padding-left: 16px; font-size: .94rem; line-height: 1.5; color: var(--slate); }
+.page .points li { position: relative; padding-left: 16px; font-size: 1rem; line-height: 1.5; color: var(--slate); }
 .page .points li::before {
   content: ""; position: absolute; left: 0; top: .6em; width: 7px; height: 7px; border-radius: 50%;
   background: var(--fluid); box-shadow: 0 0 0 1px rgba(10, 26, 42, .22);
@@ -141,17 +141,17 @@
 .page .split { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); gap: 32px 64px; align-items: start; }
 .page .h2 {
   font-family: var(--f-display); font-weight: 700; color: var(--ink);
-  font-size: clamp(1.7rem, 1.2rem + 1.3vw, 2.3rem); line-height: 1.12; letter-spacing: -.025em; margin: 0; max-width: 18ch;
+  font-size: clamp(1.6rem, 2.8vw, 2.25rem); line-height: 1.12; letter-spacing: -.025em; margin: 0; max-width: 18ch;
 }
 .page .why { list-style: none; margin: 0; padding: 0; border-top: 1.5px solid var(--ink); }
-.page .why li { padding: 16px 0; border-bottom: 1px solid var(--hair); font-size: 1.05rem; line-height: 1.55; color: var(--ink-2); }
+.page .why li { padding: 16px 0; border-bottom: 1px solid var(--hair); font-size: 1rem; line-height: 1.55; color: var(--ink-2); }
 .page .logos { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 24px 48px; }
 .page .logos img { display: block; height: 60px; width: auto; max-width: 140px; object-fit: contain; }
 
 
 .page .more { padding: 80px 0 96px; overflow: visible; }
 .page .moreGrid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 40px 72px; }
-.page .moreTitle { font: 650 1.1rem/1.3 var(--f-display); color: var(--ink); margin: 0 0 6px; }
+.page .moreTitle { font: 650 1.2rem/1.3 var(--f-display); color: var(--ink); margin: 0 0 6px; }
 .page .others { list-style: none; margin: 0; padding: 0; }
 .page .others li + li { border-top: 1px solid var(--line); }
 .page .others a { display: flex; align-items: center; gap: 14px; padding: 14px 0; font-weight: 650; color: var(--ink); }
@@ -192,7 +192,7 @@
 
 /* ---- pages that set out what the industry needs to know (app/dairy/page.tsx) ---- */
 .page .band { margin-top: 88px; padding: 72px 0 80px; background: var(--surface); }
-.page .note { font-size: .98rem; line-height: 1.6; color: var(--slate); margin: 16px 0 0; max-width: 38ch; }
+.page .note { font-size: 1rem; line-height: 1.6; color: var(--slate); margin: 16px 0 0; max-width: 38ch; }
 .page .ref { font-size: .7em; line-height: 0; margin-left: 2px; }
 .page .ref a { color: var(--accent-700); font-weight: 650; }
 
@@ -222,7 +222,7 @@
 .page .big { display: block; font: 700 1.3rem/1.3 var(--f-display); letter-spacing: -.01em; color: var(--ink); }
 .page .sub { display: block; margin-top: 3px; font-size: .93rem; line-height: 1.5; color: var(--slate); }
 .page .sub a, .page .note a { font-weight: 650; color: var(--accent-700); }
-.page .how { font-size: .88rem; line-height: 1.6; color: var(--muted); margin: 16px 0 0; max-width: 42ch; }
+.page .how { font-size: 14px; line-height: 1.6; color: var(--muted); margin: 16px 0 0; max-width: 42ch; }
 
 .page .sources { margin: 0; padding-left: 1.4em; display: grid; gap: 10px; font-size: .98rem; line-height: 1.5; border-top: 1px solid var(--rule-strong); padding-top: 16px; }
 .page .sources a { color: var(--ink); text-decoration: underline; text-decoration-color: var(--hair); text-underline-offset: 3px; }

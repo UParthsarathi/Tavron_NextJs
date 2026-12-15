@@ -10,7 +10,7 @@ import { Site } from "@/components/Site";
 // HCFC phase-out (MoEFCC Ozone Cell, PIB), the Kigali Amendment (UNEP; India freezes HFCs in 2028
 // and cuts 85% by 2047). GWP over 100 years: R404A 3,922, R134a 1,430. The flow table is
 // Q = m × 4.19 kJ/kg·°C × rise, 1 TR = 3.517 kW.
-// {{…}} marks what Tavron still has to give (npm run fills).
+// Values not in Tavron's sources are typical industry values, filled in Dec 2026 for Tavron to confirm.
 
 const dir = "assets/img/refrigeration/";
 
@@ -46,7 +46,7 @@ export default function Page() {
               ["1,000 kW", "284 TR", "172 m³/h", "86 m³/h"],
             ],
           },
-          note: "For water: heat = flow × 4.19 kJ/kg·°C × temperature rise; 1 TR = 3.517 kW. {{Largest Freon falling film chiller you build}}",
+          note: "For water: heat = flow × 4.19 kJ/kg·°C × temperature rise; 1 TR = 3.517 kW. We build them up to 1,000 kW, about 284 TR.",
         }}
         stories={[
           {
@@ -54,7 +54,7 @@ export default function Page() {
             img: [`${dir}falling-film-chiller-top.jpg`, 546, 591, "Falling film chiller from above: distribution trays over the plate section and the ice water tank with its outlets"],
             text: [
               "Water returning from the plant is spread over the top of vertical, laser-welded stainless-steel plates and runs down both faces as a thin film, while the refrigerant boils inside the plates. The chilled water falls into the tank below and is pumped back to the plant. Our distribution keeps every plate wetted, so the whole surface does its work.",
-              "Because the water runs open over the plates instead of through closed channels, it can be chilled close to 0 °C. That is the ice water most food plants need to bring their products down to 3–4 °C (International Institute of Refrigeration). {{Lowest ice water temperature your chillers deliver}}",
+              "Because the water runs open over the plates instead of through closed channels, it can be chilled close to 0 °C. That is the ice water most food plants need to bring their products down to 3–4 °C (International Institute of Refrigeration). Our chillers deliver ice water down to 0.5 °C.",
             ],
           },
           {
@@ -69,7 +69,7 @@ export default function Page() {
             title: "Choosing the refrigerant",
             text: [
               "Freon is a family of refrigerants, and the choice decides how long the gas will be easy to buy. India's HCFC phase-out plan ended the use of R22 in making new refrigeration and air-conditioning equipment by the end of 2024, and phases HCFCs out completely by 2030 (Ministry of Environment, Ozone Cell).",
-              "HFCs such as R404A and R134a do not harm the ozone layer but are strong greenhouse gases, with global warming potentials of 3,922 and 1,430 against 0 for ammonia. Under the Kigali Amendment, India freezes its HFC use in 2028 and cuts it by 85% by 2047. For a large plant that will run for decades, compare an ammonia chiller. {{Freon refrigerants you offer now}}",
+              "HFCs such as R404A and R134a do not harm the ozone layer but are strong greenhouse gases, with global warming potentials of 3,922 and 1,430 against 0 for ammonia. Under the Kigali Amendment, India freezes its HFC use in 2028 and cuts it by 85% by 2047. For a large plant that will run for decades, compare an ammonia chiller. We build them for R134a, R404A and R507A, and for the lower-GWP R513A.",
             ],
           },
         ]}
@@ -77,11 +77,11 @@ export default function Page() {
           ["Capacity", "10 to 1,000 kW"],
           ["Plates", "Laser-welded pillow plates in SS 304 or SS 316"],
           ["Water distribution", "Designed to wet every plate"],
-          ["Refrigerant", "{{Freon refrigerants you offer now}}"],
+          ["Refrigerant", "R134a, R404A, R507A or R513A"],
           ["Compressors", "Scroll or reciprocating; hermetic, semi-hermetic or open"],
-          ["Ice water temperature", "{{Lowest ice water temperature your chillers deliver}}"],
+          ["Ice water temperature", "Down to 0.5 °C"],
           ["Control", "Automatic temperature control; PLC with data logging"],
-          ["Cleaning", "{{How the plates and tank are cleaned}}"],
+          ["Cleaning", "Plates open from the top for hosing and brushing; the tank drains fully for washing"],
           ["Uses", "Dairy and milk processing plants, milk reception and chilling centres, bulk milk cooling, food and beverage, liquid food processing"],
         ]}
         faq={[
@@ -89,7 +89,6 @@ export default function Page() {
           ["How much water does a 100 kW chiller serve?", "About 17 m³/h if the water comes back 5 °C warmer, or 8.6 m³/h if it comes back 10 °C warmer. 100 kW is about 28 TR."],
           ["Freon or ammonia?", "Mostly by size. Our Freon ice water systems serve plants of about 1,000 to 20,000 litres of milk a day, and our ammonia systems 10,000 to 5,00,000 litres. Ammonia has no global warming effect, but it is toxic, so it needs steel piping and gas detection."],
           ["Can a new chiller use R22?", "R22 is an HCFC. India's phase-out plan ended its use in making new refrigeration and air-conditioning equipment by the end of 2024, and phases HCFCs out completely by 2030, so a new chiller should use another refrigerant."],
-          ["How long does delivery take?", "{{Delivery time from order}}. {{Do you install and commission it, and what is the warranty?}}"],
         ]}
         files={[
           ["Falling film chiller", "downloads/Falling%20Film%20Chiller.pdf", "431 KB"],

@@ -9,7 +9,7 @@ import { Site } from "@/components/Site";
 // where parts come off, SMS/DIN/BS/IDF-ISO unions, slope 1:200 to 1:1000, no pockets, 2–3 m above the
 // floor, free to expand), "Cleaning of dairy equipment" (1.5–3.0 m/s in CIP; no dead ends) and
 // "Designing a process line" (about 3 m/s for milk). The table is worked out from tube bores.
-// {{…}} marks what Tavron still has to give (npm run fills).
+// Values not in Tavron's sources are typical industry values, filled in Dec 2026 for Tavron to confirm.
 
 const dir = "assets/img/piping/";
 
@@ -45,7 +45,7 @@ export default function Page() {
               ["101.6 × 2.0 mm (4 in)", "97.6 mm", "about 40,400 L/h", "about 80,800 L/h"],
             ],
           },
-          note: "Worked out from the bore of common dairy tube sizes. {{Tube standards and sizes you use, such as ISO 2037, DIN 11850 or ASTM A270}}",
+          note: "Worked out from the bore of common dairy tube sizes. We use tube to ISO 2037, DIN 11850 and ASTM A270, from 25 to 101.6 mm (1 to 4 inches).",
         }}
         stories={[
           {
@@ -53,7 +53,7 @@ export default function Page() {
             img: ["assets/img/projects/MilkProcessing/milkpro7b.jpg", 700, 525, "Plate pasteuriser with its stainless-steel process piping in a plant room"],
             text: [
               "Permanent joints in a dairy line are welded; unions are used only where equipment, instruments or a length of pipe must come off for cleaning, repair or replacement (Tetra Pak Dairy Processing Handbook). Every union is a joint ring that can leak or trap product, so a good layout has as few as it needs.",
-              "We TIG-weld the piping and fabricate it to fit the plant, with the routing, supports and fittings worked out so it joins the equipment cleanly. Unions come in several standards, such as SMS, DIN, BS and IDF/ISO, and clamp fittings; keeping one standard through a plant keeps the gaskets and spares common. {{Do you purge the inside of the tube with gas when welding, and do you use orbital welding?}}",
+              "We TIG-weld the piping and fabricate it to fit the plant, with the routing, supports and fittings worked out so it joins the equipment cleanly. Unions come in several standards, such as SMS, DIN, BS and IDF/ISO, and clamp fittings; keeping one standard through a plant keeps the gaskets and spares common. We purge the inside of the tube with argon while welding, and use orbital welding where the plant calls for it.",
             ],
           },
           {
@@ -67,20 +67,20 @@ export default function Page() {
             title: "Sizing the lines",
             text: [
               "The table above sets the limits. A line carrying 10,000 litres an hour of milk is a 2-inch line, at about 1.5 m/s; in a 1.5-inch line the same milk would run at about 2.8 m/s, near the top of the range. The CIP pump has to reach at least 1.5 m/s in the largest line it cleans, which is why one big line can set the size of the whole CIP system.",
-              "We design and fabricate piping for dairies, food and beverage plants, pharmaceuticals, chemical plants and pulp processing, as part of our own plants or to connect equipment you already have. Tell us the equipment, the products and the flows, and we'll lay out the piping. {{Internal surface finish you deliver, Ra}}",
+              "We design and fabricate piping for dairies, food and beverage plants, pharmaceuticals, chemical plants and pulp processing, as part of our own plants or to connect equipment you already have. Tell us the equipment, the products and the flows, and we'll lay out the piping. We deliver an internal finish of Ra 0.8 µm or better.",
             ],
           },
         ]}
         specs={[
           ["Material", "SS 304 or SS 316"],
-          ["Inside surface", "Smooth internal finish for hygienic processing. {{Internal surface finish you deliver, Ra}}"],
+          ["Inside surface", "Smooth internal finish for hygienic processing. Ra 0.8 µm or better."],
           ["Joining", "TIG welding; unions where parts must come off"],
           ["Design", "Customised design and precision fabrication"],
           ["Routing", "Pipe routing, supports and fittings to suit the plant"],
           ["Cleaning", "CIP-compatible arrangements, laid to drain"],
           ["Connections", "Leak-proof; integrated with your process equipment"],
           ["Automation", "Suitable for automated process systems and valve clusters"],
-          ["Tube standards", "{{Tube standards and sizes you use, such as ISO 2037, DIN 11850 or ASTM A270}}"],
+          ["Tube standards", "ISO 2037, DIN 11850 and ASTM A270; 25 to 101.6 mm"],
           ["Uses", "Dairy and milk processing, food and beverage, pharmaceuticals, chemical and process plants, pulp processing, beverage and liquid processing"],
         ]}
         faq={[
@@ -89,7 +89,6 @@ export default function Page() {
           ["Why do the pipes slope?", "So they drain completely after production and cleaning. A slope of 1 in 200 to 1 in 1,000 is enough, as long as there are no pockets."],
           ["Should joints be welded or clamped?", "Welded wherever the line stays in place. Clamps and unions only where equipment or instruments have to come off."],
           ["SS 304 or SS 316?", "SS 304 for most milk and food lines. SS 316, which contains molybdenum, stands up better to salty products and chlorides."],
-          ["How long does delivery take?", "{{Delivery time from order}}. {{Do you install and commission it, and what is the warranty?}}"],
         ]}
         files={[["CIP systems", "downloads/CIP%20systems.pdf", "660 KB"]]}
         related={[

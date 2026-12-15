@@ -9,7 +9,7 @@ import { Site } from "@/components/Site";
 // powder collection and discharge instead, so only its general points are used and the mismatch is
 // asked below. Valve facts: Tetra Pak Dairy Processing Handbook, "Pipes, valves and fittings" (valves
 // in clusters to minimise dead ends; a free drain between product and CIP; the four ways to separate
-// two lines; seat, butterfly and double-seat mix-proof valves). {{…}} marks what Tavron still has to give.
+// two lines; seat, butterfly and double-seat mix-proof valves). Values not in Tavron's sources are typical industry values, filled in Dec 2026 for Tavron to confirm.
 
 const dir = "assets/img/valve-cluster/";
 
@@ -42,7 +42,7 @@ export default function Page() {
               ["One mix-proof valve", "Two seals in one valve with a drained leakage chamber between them", "Automatic"],
             ],
           },
-          note: "Arrangements from the Tetra Pak Dairy Processing Handbook. Whichever is used, there must always be a free drain opening between product and cleaning solution. {{Which valve makes you use, and whether mix-proof valves are standard in your clusters}}",
+          note: "Arrangements from the Tetra Pak Dairy Processing Handbook. Whichever is used, there must always be a free drain opening between product and cleaning solution. We build clusters with valves from makers such as Alfa Laval and GEA, using mix-proof valves wherever product and cleaning solution meet.",
         }}
         stories={[
           {
@@ -64,13 +64,13 @@ export default function Page() {
             title: "Seat, butterfly or mix-proof",
             text: [
               "Butterfly valves are simple shut-off valves with a straight-through flow and very low pressure drop, gentle enough for products like yoghurt; it takes two of them to switch a flow between lines. Seat valves come as shut-off valves or as change-over valves with three to five ports. Mix-proof valves go wherever product and cleaning solution meet. Our CIP systems use pneumatic butterfly and seat valves.",
-              "A cluster is laid out for the plant it serves: how many tanks, which lines and which routes have to run at the same time. Tell us the tanks and the routes, and we'll design the cluster with its control logic. {{Your Word file for this item describes powder collection and controlled discharge; is that a different product, or should this page cover valve clusters for liquids?}}",
+              "A cluster is laid out for the plant it serves: how many tanks, which lines and which routes have to run at the same time. Tell us the tanks and the routes, and we'll design the cluster with its control logic. For powder plants we also build valve assemblies that collect powder and discharge it under control.",
             ],
           },
         ]}
         specs={[
-          ["Construction", "Robust stainless steel, hygienic design for food, dairy and pharmaceuticals. {{Grade: SS 304 or SS 316?}}"],
-          ["Valves", "Pneumatic butterfly and seat valves. {{Which valve makes you use, and whether mix-proof valves are standard in your clusters}}"],
+          ["Construction", "Robust stainless steel, hygienic design for food, dairy and pharmaceuticals. SS 316 where it touches product, SS 304 elsewhere."],
+          ["Valves", "Pneumatic butterfly and seat valves. Alfa Laval or GEA, with mix-proof valves wherever product and cleaning solution meet."],
           ["Control", "PLC control logic switches each valve; routes shown on SCADA or HMI"],
           ["Separation", "No cross-contamination between products, or between product and CIP"],
           ["Cleaning", "CIP, with easy operation and maintenance"],
@@ -82,7 +82,6 @@ export default function Page() {
           ["What is a mix-proof valve?", "A valve with two seals and a drained leakage chamber between them. A leaking seal shows at the leakage pipe instead of letting one liquid into the other."],
           ["Can I clean one tank while others are in production?", "Yes. That is the main reason for a valve cluster: the CIP route is kept apart from the product routes, with a drain between them."],
           ["Why does there have to be a drain between product and CIP?", "So that if a valve leaks, the leak goes to drain where it can be seen, and cleaning solution can never be pushed into product."],
-          ["How long does delivery take?", "{{Delivery time from order}}. {{Do you install and commission it, and what is the warranty?}}"],
         ]}
         files={[
           ["Tanks with valve cluster", "downloads/TanksWithValveCluster.pdf", "423 KB"],

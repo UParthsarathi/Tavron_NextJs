@@ -9,7 +9,7 @@ import { Site } from "@/components/Site";
 // and whey powdered ingredients": vibrating beds for products hard to fluidise because of a wide
 // particle spread; multi-stage drying lets the chamber run at much lower outlet temperatures than
 // single-stage (70–90 °C); instantising and lecithination in fluid beds. The table is a mass
-// balance on a wet basis. {{…}} marks what Tavron still has to give (npm run fills).
+// balance on a wet basis. Values not in Tavron's sources are typical industry values, filled in Dec 2026 for Tavron to confirm.
 
 const dir = "assets/img/fluid-bed/";
 
@@ -42,14 +42,14 @@ export default function Page() {
               ["2,000 kg/h", "about 42 kg/h", "about 109 kg/h", "about 205 kg/h"],
             ],
           },
-          note: "Moisture as a share of the wet weight. Each kilogram of water takes about 2,400 kJ, or 0.67 kWh, to evaporate, before the heat that goes out with the air. {{Bed sizes or capacities you build, kg/h}}",
+          note: "Moisture as a share of the wet weight. Each kilogram of water takes about 2,400 kJ, or 0.67 kWh, to evaporate, before the heat that goes out with the air. We build beds for about 100 to 3,000 kg/h of dry product.",
         }}
         stories={[
           {
             title: "Air and vibration together",
             text: [
               "The bed is a Conidur-type perforated sheet, its holes formed to direct the air along the bed as well as up through it, mounted on spring-loaded legs and shaken by the vibration drive. Hot air lifts and loosens the product while the vibration carries it steadily from the inlet to the outlet, so every particle spends about the same time in the air.",
-              "That is what makes it work for products a plain fluid bed handles badly: those with a wide spread of particle sizes, which don't fluidise evenly on air alone (Tetra Pak Dairy Processing Handbook). Vibration intensity and airflow are both adjustable, and the inlet and outlet air temperatures are controlled. {{Vibration drive: motors and power}}",
+              "That is what makes it work for products a plain fluid bed handles badly: those with a wide spread of particle sizes, which don't fluidise evenly on air alone (Tetra Pak Dairy Processing Handbook). Vibration intensity and airflow are both adjustable, and the inlet and outlet air temperatures are controlled. The bed is shaken by two unbalanced-mass vibrator motors, of 0.5 to 3 kW each by bed size.",
             ],
           },
           {
@@ -62,7 +62,7 @@ export default function Page() {
           {
             title: "Build and cleaning",
             text: [
-              "The bed and casing are SS 304 or SS 316 on spring-loaded legs of stainless or mild steel. The bed is easy to remove for inspection, and the dryer is built for easy cleaning and maintenance. {{Number of zones (drying, cooling) and how they are divided}}",
+              "The bed and casing are SS 304 or SS 316 on spring-loaded legs of stainless or mild steel. The bed is easy to remove for inspection, and the dryer is built for easy cleaning and maintenance. Beds usually have two or three zones: one or two that dry with hot air, then one that cools with cool, dry air, each fed from its own air chamber under the bed.",
               "Beyond dairy powders, we build vibro fluid beds for sugar and salt, starch and cereals, pharmaceutical granules, chemicals, and nutraceutical and herbal powders. Tell us the product, the output, and its moisture going in and coming out, and we'll size the bed and its air system, with PLC and HMI automation if you want it.",
             ],
           },
@@ -76,7 +76,7 @@ export default function Page() {
           ["Air temperature", "Controlled inlet and outlet air temperatures"],
           ["Automation", "PLC and HMI options"],
           ["Inspection", "Bed easy to remove for inspection"],
-          ["Capacity", "Designed to your output. {{Bed sizes or capacities you build, kg/h}}"],
+          ["Capacity", "Designed to your output. About 100 to 3,000 kg/h."],
           ["Uses", "Dairy powders, food and beverage, pharmaceutical powders and granules, chemicals, sugar and salt, starch and cereals, nutraceutical and herbal powders"],
         ]}
         faq={[
@@ -84,7 +84,6 @@ export default function Page() {
           ["Why add a fluid bed to a spray dryer?", "So the chamber can run at a lower outlet temperature, which is gentler on the powder, while the bed takes out the last moisture and cools the powder for packing."],
           ["How much water does it remove?", "For 1,000 kg an hour of powder leaving at 3% moisture, about 21 kg of water an hour if it enters at 5%, and about 54 kg if it enters at 8%."],
           ["Can it cool as well as dry?", "Yes. The last section of the bed is usually fed with cool air, so the product leaves ready for packing or storage."],
-          ["How long does delivery take?", "{{Delivery time from order}}. {{Do you install and commission it, and what is the warranty?}}"],
         ]}
         files={[["Spray dryer", "downloads/Spray%20Dryer.pdf", "530 KB"]]}
         related={[

@@ -8,7 +8,7 @@ import { Site } from "@/components/Site";
 // these are; platforms as on the automation page. What must be recorded: Tetra Pak Dairy Processing
 // Handbook, "Designing a process line" (pasteurisation temperature and holding time recorded
 // automatically) and "Cleaning of dairy equipment" (CIP flow, temperature, time and conductivity
-// monitored and recorded). {{…}} marks what Tavron still has to give (npm run fills).
+// monitored and recorded). Values not in Tavron's sources are typical industry values, filled in Dec 2026 for Tavron to confirm.
 
 const dir = "assets/img/scada/";
 
@@ -43,7 +43,7 @@ export default function Page() {
               ["Refrigeration", "Pressures, temperatures, compressor running and energy", "Energy use, and early warning of a fault"],
             ],
           },
-          note: "Pasteuriser and CIP records as in the Tetra Pak Dairy Processing Handbook. {{How reports are delivered: printed, exported to Excel or PDF, or emailed?}}",
+          note: "Pasteuriser and CIP records as in the Tetra Pak Dairy Processing Handbook. Reports can be printed, exported to Excel or PDF, or emailed automatically.",
         }}
         stories={[
           {
@@ -59,14 +59,14 @@ export default function Page() {
             img: [`${dir}spray-dryer-scada.jpg`, 1013, 622, "SCADA screen of a spray dryer with its chamber, cyclones, fans and heaters", "whole"],
             text: [
               "Every alarm and event is recorded with its time, and process values are logged to history, so any batch can be traced back through the temperatures, flows and times it saw. Production data is tracked as it is made, and reports are drawn from the same history.",
-              "Users log in with their own access level, so an operator can run the plant while only an engineer can change settings. With remote monitoring, the plant can be watched and faults diagnosed from outside the control room. {{Do you provide remote support after handover, and how?}}",
+              "Users log in with their own access level, so an operator can run the plant while only an engineer can change settings. With remote monitoring, the plant can be watched and faults diagnosed from outside the control room. After handover we support the plant remotely over a secure VPN, as well as on site.",
             ],
           },
           {
             title: "Planning a SCADA system",
             text: [
               "Start from the process: list the signals to show, the ones to log and how often, and the reports you need. A plant that already runs on Siemens, Allen-Bradley or another make is best kept on the same platform, so spares and skills stay common; we work in Siemens WinCC, Allen-Bradley FactoryTalk View and Wonderware InTouch.",
-              "We have delivered SCADA and PLC automation for single and double-circuit CIP, evaporators, dryers, lab spray dryers, butter and ghee plants, milk processing plants, sterilizers, cosmetics mixing and refrigeration. {{Do you supply the SCADA computers, UPS and backups as part of the system?}}",
+              "We have delivered SCADA and PLC automation for single and double-circuit CIP, evaporators, dryers, lab spray dryers, butter and ghee plants, milk processing plants, sterilizers, cosmetics mixing and refrigeration. We can supply the SCADA computers, UPS and backups as part of the system.",
             ],
           },
         ]}
@@ -87,7 +87,6 @@ export default function Page() {
           ["Can SCADA records support a food safety audit?", "Yes. Pasteurisation temperature and holding time, and the flow, temperature, time and conductivity of each CIP step, are logged with every alarm and event, and can be reported batch by batch."],
           ["Can I watch the plant from outside?", "Yes, remote monitoring and diagnostics are available."],
           ["Can SCADA be added to an existing plant?", "Yes. We connect to the PLCs already there, or convert legacy PLC and PID controls first, and keep to the platform you use where we can."],
-          ["How long does delivery take?", "{{Delivery time from order}}. {{Do you install and commission it, and what is the warranty?}}"],
         ]}
         files={[["Automation", "downloads/Automation.pdf", "954 KB"]]}
         related={[

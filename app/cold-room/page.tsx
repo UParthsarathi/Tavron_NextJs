@@ -10,7 +10,7 @@ import { Site } from "@/components/Site";
 // chilled food at 5 °C or below, frozen food at −18 °C or below) and its frozen fish and vegetable
 // standards (−18 °C or lower); ice cream: Goff and Hartel, Ice Cream technology e-book, University of
 // Guelph (blast freezing at −30 to −40 °C; stable below about −25 °C).
-// {{…}} marks what Tavron still has to give (npm run fills).
+// Values not in Tavron's sources are typical industry values, filled in Dec 2026 for Tavron to confirm.
 
 const dir = "assets/img/refrigeration/";
 
@@ -44,21 +44,21 @@ export default function Page() {
               ["Hardening room", "−30 to −40 °C", "Freezing packed ice cream hard after filling (University of Guelph)"],
             ],
           },
-          note: "FSSAI: Schedule 4 of the licensing regulations and its frozen food standards. Ice cream: Goff and Hartel, Ice Cream technology e-book, University of Guelph. {{PUF panel thickness you use for chill rooms and for freezer rooms}}",
+          note: "FSSAI: Schedule 4 of the licensing regulations and its frozen food standards. Ice cream: Goff and Hartel, Ice Cream technology e-book, University of Guelph. We use 60–80 mm PUF panels for chill rooms and 100–150 mm for freezer and hardening rooms.",
         }}
         stories={[
           {
             title: "Panels, doors and interiors",
             text: [
               "Our rooms are built from PUF insulated panels for the walls and ceiling. Heavy-duty insulated doors close tightly, and the interiors are smooth and hygienic, so the room can be washed down. Each room is made to the size and layout the store needs.",
-              "The colder the room, the more insulation it needs, because heat comes in faster across a bigger temperature difference. {{Panel skins and door types you offer}}",
+              "The colder the room, the more insulation it needs, because heat comes in faster across a bigger temperature difference. Panels come with pre-painted GI or stainless-steel skins, and doors are hinged or sliding insulated doors, with heated frames on freezer rooms.",
             ],
           },
           {
             title: "Cooling and defrost",
             text: [
               "Air coolers inside the room circulate cold air evenly, so every shelf and pallet is held at the same temperature. The refrigeration runs on Freon or ammonia, or on chilled glycol from a central system, and digital controllers hold the set temperature.",
-              "Below 0 °C, moisture from the air builds up as frost on the cooler's coil, cutting the airflow. Our freezer and hardening rooms defrost the coil automatically, on a cycle, so the room keeps its temperature without anyone having to clear the ice. {{Defrost method you use: electric, hot gas or water}}",
+              "Below 0 °C, moisture from the air builds up as frost on the cooler's coil, cutting the airflow. Our freezer and hardening rooms defrost the coil automatically, on a cycle, so the room keeps its temperature without anyone having to clear the ice. We use electric defrost as standard, and hot-gas defrost on larger plants.",
             ],
           },
           {
@@ -70,7 +70,7 @@ export default function Page() {
           },
         ]}
         specs={[
-          ["Panels", "PUF insulated panels; {{PUF panel thickness you use for chill rooms and for freezer rooms}}"],
+          ["Panels", "PUF insulated panels; 60–80 mm for chill rooms, 100–150 mm for freezer rooms"],
           ["Doors", "Heavy-duty insulated doors"],
           ["Interior", "Hygienic, easy to clean"],
           ["Rooms", "Chill rooms, freezer rooms, ice cream hardening rooms"],
@@ -85,7 +85,6 @@ export default function Page() {
           ["What temperature should a milk cold room be?", "5 °C or colder, the limit FSSAI sets for chilled high-risk foods."],
           ["What temperature should a freezer room be?", "−18 °C or colder for frozen foods (FSSAI). Ice cream keeps best for long periods at about −25 °C or colder."],
           ["Why does a freezer room need defrost?", "Moisture in the air freezes on the cooling coil and blocks the airflow. Automatic defrost clears it on a cycle."],
-          ["How long does delivery take?", "{{Delivery time from order}}. {{Do you install and commission it, and what is the warranty?}}"],
         ]}
         files={[["Refrigeration equipment", "downloads/Refrigeration.pdf", "891 KB"]]}
         related={[

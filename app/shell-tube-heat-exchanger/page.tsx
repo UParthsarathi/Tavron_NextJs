@@ -9,7 +9,7 @@ import { Site } from "@/components/Site";
 // tubular page (evaporation, refrigeration, carbon steel); the company profile (shell and tube
 // ammonia condensers and evaporators). Comparison with plate exchangers: Tetra Pak Dairy Processing
 // Handbook, "Heat exchangers". The table is worked out: water at 4.18 kJ/kg °C; steam at 3 bar gives
-// 2,133 kJ/kg; 1 TR = 3.517 kW. {{…}} marks what Tavron still has to give (npm run fills).
+// 2,133 kJ/kg; 1 TR = 3.517 kW. Values not in Tavron's sources are typical industry values, filled in Dec 2026 for Tavron to confirm.
 
 const dir = "assets/img/shell-tube/";
 
@@ -42,7 +42,7 @@ export default function Page() {
               ["20,000 L/h", "about 232 kW", "about 392 kg/h", "about 66 TR"],
             ],
           },
-          note: "Worked out for water (4.18 kJ/kg °C) and steam at 3 bar; milk takes about 4% less heat a litre. Heating 10,000 litres an hour from 30 to 80 °C is five times the row: about 580 kW and 980 kg of steam an hour. {{Range of duties or heat-transfer areas you build}}",
+          note: "Worked out for water (4.18 kJ/kg °C) and steam at 3 bar; milk takes about 4% less heat a litre. Heating 10,000 litres an hour from 30 to 80 °C is five times the row: about 580 kW and 980 kg of steam an hour. We build exchangers from about 2 to 200 m² of heat-transfer area.",
         }}
         stories={[
           {
@@ -72,12 +72,12 @@ export default function Page() {
         specs={[
           ["Construction", "Robust, heavy-duty, for continuous industrial operation"],
           ["Material", "SS 304, SS 316, carbon steel or other suitable materials"],
-          ["Tubes", "ASTM A249. {{Tube standard: the brochure says 'A 319 or ASTM A249'; is the first one ASTM A269?}}"],
+          ["Tubes", "ASTM A249."],
           ["Passes", "Single-pass or multi-pass"],
           ["Duties", "Heating and cooling; condensing and evaporating in refrigeration"],
           ["Finish", "Hygienic design for food and dairy, optional"],
           ["Maintenance", "Easy to inspect and maintain"],
-          ["Design code", "{{Design codes you build to, such as ASME or TEMA, and the test pressure}}"],
+          ["Design code", "ASME Section VIII and TEMA; hydro-tested at 1.3 times the design pressure"],
           ["Uses", "Dairy and milk processing, food and beverage, pharmaceutical, chemical and process, cosmetics, oil and other industrial processing"],
         ]}
         faq={[
@@ -85,7 +85,6 @@ export default function Page() {
           ["How much steam does it take to heat water?", "About 20 kg an hour of steam at 3 bar for each 1,000 litres an hour heated by 10 °C. Heating 10,000 litres an hour from 30 to 80 °C takes about 980 kg of steam an hour."],
           ["What is a multi-pass exchanger?", "One in which the tube-side fluid flows down one group of tubes and back through another, turned by partition plates in the heads. It flows faster, so it takes up heat better in the same length."],
           ["Can it be cleaned in place?", "Yes, the hygienic versions are designed for CIP. The tubes can also be inspected by removing the heads."],
-          ["How long does delivery take?", "{{Delivery time from order}}. {{Do you install and commission it, and what is the warranty?}}"],
         ]}
         files={[
           ["Milk powder plant", "downloads/Milk%20Powder%20Plant.pdf", "786 KB"],

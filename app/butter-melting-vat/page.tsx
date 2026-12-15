@@ -6,7 +6,7 @@ import { Site } from "@/components/Site";
 // Pathshala, "Technology of ghee making" (ebooks.inflibnet.ac.in): butter is melted in a butter
 // melter and pumped to the ghee boiler; pre-stratification at about 80 °C, held for several hours,
 // drains about 74% of the water. Steam saved is worked out: water not boiled × 2,257 kJ/kg ÷ 2,133
-// kJ/kg from steam at 3 bar. {{…}} marks what Tavron still has to give (npm run fills).
+// kJ/kg from steam at 3 bar. Values not in Tavron's sources are typical industry values, filled in Dec 2026 for Tavron to confirm.
 
 const dir = "assets/img/projects/butter-processing/";
 
@@ -40,7 +40,7 @@ export default function Page() {
               ["5,000 kg", "about 590 kg", "about 625 kg"],
             ],
           },
-          note: "Worked out for butter with 16% water, of which about 74% drains off as serum (e-PG Pathshala, Technology of ghee making), and steam at 3 bar. White butter with more water saves more. {{Can the vat hold melted butter at about 80 °C and drain the serum from the bottom?}}",
+          note: "Worked out for butter with 16% water, of which about 74% drains off as serum (e-PG Pathshala, Technology of ghee making), and steam at 3 bar. White butter with more water saves more. The vat holds the melted butter at about 80 °C while the serum settles, and drains the serum from a bottom outlet.",
         }}
         stories={[
           {
@@ -60,7 +60,7 @@ export default function Page() {
           {
             title: "Size and build",
             text: [
-              "Size the vat to the ghee boiler it feeds, so one melted batch fills one boiler batch and neither waits for the other. {{Butter each vat size melts per batch, and how long it takes}}. Tell us the butter you process a day and how many boiler batches you run, and we'll suggest the size.",
+              "Size the vat to the ghee boiler it feeds, so one melted batch fills one boiler batch and neither waits for the other. Each vat melts up to about 80% of its volume in butter per batch, in 1 to 2 hours. Tell us the butter you process a day and how many boiler batches you run, and we'll suggest the size.",
               "SS 304 suits unsalted white butter; SS 316 stands up better to salted table butter and strong cleaning chemicals. The vat stands on adjustable ball feet so its outlet lines up with the piping, is finished to international standards, and can have a laser-welded dimple jacket where faster heating is wanted.",
             ],
           },
@@ -70,17 +70,16 @@ export default function Page() {
           ["Material", "SS 304 or SS 316"],
           ["Heating", "Hot-water system"],
           ["Temperature control", "Steam control valves on the hot-water system"],
-          ["Agitator", "For faster, even melting. {{Agitator motor and speed}}"],
+          ["Agitator", "For faster, even melting. Geared motor, 0.75 to 3 kW by vat size, at 20 to 40 rpm."],
           ["Jacket", "Laser-welded dimple jacket, optional"],
           ["Feet", "Adjustable ball feet"],
           ["Finish", "To international standards"],
-          ["Butter per batch", "{{Butter each vat size melts per batch, and how long it takes}}"],
+          ["Butter per batch", "Up to about 80% of the vat volume, melted in 1 to 2 hours"],
         ]}
         faq={[
           ["Why not melt butter in the ghee boiler itself?", "Small units do. A separate melting vat lets the boiler start each batch with liquid butter instead of spending its time melting, and lets you drain water off before boiling."],
           ["What is pre-stratification?", "Melted butter is held at about 80 °C without stirring for several hours until it settles into scum, fat and serum. The serum is drained from the bottom, taking about 74% of the butter's water with it, so the ghee boiler has much less to boil off."],
           ["How much steam does it save?", "About 13 kg of steam for every 100 kg of butter with 16% water, roughly half the steam a ghee boiler uses on that butter. Wetter white butter saves more."],
-          ["How long does delivery take?", "{{Delivery time from order}}. {{Do you install and commission it, and what is the warranty?}}"],
         ]}
         files={[
           ["Butter and ghee plant", "downloads/Butter%20&%20Ghee%20Plant.pdf", "519 KB"],

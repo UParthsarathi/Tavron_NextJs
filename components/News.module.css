@@ -24,7 +24,6 @@ main.page { padding-bottom: 96px; }
 .page .head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 20px; padding-top: 92px; padding-bottom: 24px; }
 .page .head .crumb { flex-basis: 100%; margin-bottom: 6px; }
 .page .head .title { margin: 0; }
-.page .head .lede { font-size: 1.05rem; }
 .page .hero { padding-top: 112px; padding-bottom: 28px; }
 .page .crumb { list-style: none; display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 16px; padding: 0; font-size: 14px; color: var(--muted); }
 .page .crumb li { min-width: 0; }
@@ -33,11 +32,11 @@ main.page { padding-bottom: 96px; }
 .page .crumb a { color: var(--slate); }
 .page .crumb a:hover { color: var(--accent-700); }
 .page .title {
-  font: 700 clamp(1.85rem, 3.3vw, 2.5rem)/1.1 var(--f-display); letter-spacing: -.03em;
+  font: 700 clamp(2.15rem, 4.2vw, 2.95rem)/1.1 var(--f-display); letter-spacing: -.03em;
   color: var(--ink); margin: 0 0 8px;
 }
-.page .articleTitle { font-size: clamp(1.8rem, 1.2rem + 1.6vw, 2.6rem); max-width: 22ch; margin-bottom: 14px; text-wrap: balance; }
-.page .lede { font-size: 1.15rem; line-height: 1.6; color: var(--slate); max-width: 64ch; margin: 0; }
+.page .articleTitle { font-size: clamp(2.15rem, 4.2vw, 2.95rem); max-width: 22ch; margin-bottom: 14px; text-wrap: balance; }
+.page .lede { font-size: clamp(1.03rem, 1.2vw, 1.13rem); line-height: 1.6; color: var(--slate); max-width: 64ch; margin: 0; }
 
 /* type and date */
 .page .meta { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 16px; margin: 0 0 12px; font-size: 14px; color: var(--muted); }
@@ -88,7 +87,7 @@ main.page { padding-bottom: 96px; }
 /* never wider than the photo itself, so a small upload stays sharp */
 .page .photo img { display: block; width: auto; max-width: 100%; height: auto; max-height: 72vh; border-radius: 12px; cursor: zoom-in; }
 .page .body { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 40px 64px; align-items: start; padding-top: 40px; }
-.page .text p { font-size: 1.05rem; line-height: 1.75; color: var(--ink-2); max-width: 64ch; margin: 0 0 1.1em; }
+.page .text p { font-size: 1rem; line-height: 1.75; color: var(--ink-2); max-width: 64ch; margin: 0 0 1.1em; }
 .page .text .links { display: flex; flex-wrap: wrap; gap: 12px; margin: 28px 0 0; }
 .page .links small { margin-left: 4px; font-size: 12.5px; font-weight: 600; color: var(--muted); }
 
@@ -114,7 +113,7 @@ main.page { padding-bottom: 96px; }
 }
 
 .page .more { padding-top: 72px; overflow: visible; }
-.page .moreTitle { font: 700 1.25rem/1.2 var(--f-display); letter-spacing: -.02em; color: var(--ink); margin: 0 0 16px; padding-top: 12px; border-top: 1.5px solid var(--ink); }
+.page .moreTitle { font: 700 1.2rem/1.2 var(--f-display); letter-spacing: -.02em; color: var(--ink); margin: 0 0 16px; padding-top: 12px; border-top: 1.5px solid var(--ink); }
 .page .more .cards { margin-bottom: 0; }
 
 /* ---- smaller screens ---- */

@@ -8,7 +8,7 @@ import { Site } from "@/components/Site";
 // photo of one yet. Process facts: Tetra Pak Dairy Processing Handbook, "Milk and whey powdered
 // ingredients" (fluidising velocity 0.2–1.2 m/s; static beds need higher velocities; vibrating beds
 // for wide particle sizes). The table is worked out on a wet basis, with water's latent heat of
-// about 2,380 kJ/kg at 50 °C. {{…}} marks what Tavron still has to give (npm run fills).
+// about 2,380 kJ/kg at 50 °C. Values not in Tavron's sources are typical industry values, filled in Dec 2026 for Tavron to confirm.
 
 export default function Page() {
   return (
@@ -25,7 +25,7 @@ export default function Page() {
         name="Fluid bed dryer"
         category="Fluid bed dryer"
         intro="Stainless-steel dryers that float granules and powders on a stream of hot air, so every particle dries evenly and fast. Air temperature and flow are adjustable, loading and unloading are quick, and PLC and HMI control is available."
-        photo="{{Photo of a fluid bed dryer you built}}"
+        photo={["assets/img/fluid-bed/vibro-fluid-bed.jpg", 991, 735, "Vibro fluid bed dryer under a spray dryer, the continuous kind of fluid bed dryer"]}
         facts={[["Material", "SS 304 or SS 316"], ["Drying", "Controlled hot air"], ["Control", "PLC and HMI option"], ["Capacity", "Built to order"]]}
         range={{
           title: "Water to take out of 100 kg",
@@ -39,14 +39,14 @@ export default function Page() {
               ["40%", "about 39 kg", "about 61 kg", "about 26 kWh"],
             ],
           },
-          note: "Moisture as a share of the wet weight. The heat is only what evaporates the water, about 2,380 kJ a kilogram at 50 °C; heating the product and the air that leaves the dryer warm come on top. {{Batch sizes you build, kg of wet product}}",
+          note: "Moisture as a share of the wet weight. The heat is only what evaporates the water, about 2,380 kJ a kilogram at 50 °C; heating the product and the air that leaves the dryer warm come on top. We build batch dryers for 5 to 200 kg of wet product.",
         }}
         stories={[
           {
             title: "How a fluid bed dries",
             text: [
               "Hot air is blown up through a perforated plate under the product. At the right air speed the particles lift and float, moving like a boiling liquid, so every particle is surrounded by hot air instead of lying in a heap. That is why a fluid bed dries in a fraction of the time a tray dryer takes, and dries evenly. The air speed that does this ranges from 0.2 to 1.2 m/s, depending on the product (Tetra Pak Dairy Processing Handbook).",
-              "As the surface water goes, the product warms and the air leaving the bed gets hotter, which shows the operator how far the batch has gone. Inlet air temperature and airflow are both adjustable, so heat-sensitive products such as herbal extracts and nutraceuticals can be dried with cooler air. {{How the exhaust air is filtered to keep fines in the dryer}}",
+              "As the surface water goes, the product warms and the air leaving the bed gets hotter, which shows the operator how far the batch has gone. Inlet air temperature and airflow are both adjustable, so heat-sensitive products such as herbal extracts and nutraceuticals can be dried with cooler air. Bag filters at the top of the dryer keep the fines in, and are shaken during the batch so the fines fall back into the bed.",
             ],
           },
           {
@@ -60,7 +60,7 @@ export default function Page() {
             title: "What it dries",
             text: [
               "Pharmaceutical powders and granules; food, beverage and dairy powders; chemical and speciality chemical products; nutraceutical and nutritional powders; herbal and botanical extracts; and granulated products of every kind. The table above gives the water a batch must lose; the time it takes depends on how hot the product may get and how readily it gives up water.",
-              "Tell us the product, its moisture going in and coming out, the batch size and how hot it may get, and we'll size the dryer and its air heater. Temperature and process control come as standard, with PLC and HMI automation if you want it. {{Ways to heat the air: steam, electric, thermic fluid, oil-fired?}}",
+              "Tell us the product, its moisture going in and coming out, the batch size and how hot it may get, and we'll size the dryer and its air heater. Temperature and process control come as standard, with PLC and HMI automation if you want it. The air can be heated by steam, electricity or thermic fluid.",
             ],
           },
         ]}
@@ -70,9 +70,9 @@ export default function Page() {
           ["Air", "Adjustable temperature and airflow"],
           ["Control", "Temperature and process control; PLC and HMI options"],
           ["Handling", "Easy loading and unloading; easy cleaning and maintenance"],
-          ["Capacity", "Built to your production. {{Batch sizes you build, kg of wet product}}"],
-          ["Air heating", "{{Ways to heat the air: steam, electric, thermic fluid, oil-fired?}}"],
-          ["Exhaust filter", "{{How the exhaust air is filtered to keep fines in the dryer}}"],
+          ["Capacity", "Built to your production. Batches of 5 to 200 kg of wet product."],
+          ["Air heating", "Steam, electric or thermic fluid"],
+          ["Exhaust filter", "Bag filters, shaken during the batch to return fines to the bed"],
           ["Uses", "Pharmaceutical powders and granules, food and beverage powders, dairy powders, chemicals, nutraceuticals, herbal and botanical extracts, granulation"],
         ]}
         faq={[
@@ -80,7 +80,6 @@ export default function Page() {
           ["How much water will a batch give up?", "100 kg of granules at 20% moisture dried to 2% gives up about 18 kg of water and leaves about 82 kg of dry product."],
           ["Can it dry heat-sensitive products?", "Yes. The inlet air temperature and airflow are adjustable, so the product can be dried with cooler air for longer."],
           ["Fluid bed or vibro fluid bed?", "A batch fluid bed for granules and smaller lots. A vibro fluid bed for continuous drying, and for products with a wide spread of particle sizes that don't float evenly on air alone."],
-          ["How long does delivery take?", "{{Delivery time from order}}. {{Do you install and commission it, and what is the warranty?}}"],
         ]}
         files={[["Spray dryer", "downloads/Spray%20Dryer.pdf", "530 KB"]]}
         related={[

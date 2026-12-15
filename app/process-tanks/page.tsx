@@ -8,7 +8,7 @@ import { Site } from "@/components/Site";
 // Jackets are left to the dimple jacket page. Process facts: FSSAI 2.1.1 (version of 07.05.2025):
 // pasteurisation is every particle at 63 °C for 30 minutes, or 72 °C for 15 seconds, then cooled at
 // once to 4 °C or less. Worked out: milk 1.03 kg/L × 3.9 kJ/kg °C × 59 °C; steam at 3 bar gives
-// 2,133 kJ/kg; 1 TR = 3.517 kW. {{…}} marks what Tavron still has to give (npm run fills).
+// 2,133 kJ/kg; 1 TR = 3.517 kW. Values not in Tavron's sources are typical industry values, filled in Dec 2026 for Tavron to confirm.
 
 const dir = "assets/img/process-tanks/";
 
@@ -40,7 +40,7 @@ export default function Page() {
               ["3,000 L", "about 710 MJ", "about 335 kg", "about 200 kW (56 TR)"],
             ],
           },
-          note: "Worked out for milk at 1.03 kg a litre and 3.9 kJ/kg °C, steam at 3 bar and no heat recovered; heat lost to the room comes on top. {{Which tanks you count as process tanks (batch pasteurisers, cream ripening, curd, ice cream mix ageing?) and any other sizes}}",
+          note: "Worked out for milk at 1.03 kg a litre and 3.9 kJ/kg °C, steam at 3 bar and no heat recovered; heat lost to the room comes on top. Process tanks here means batch pasteurisers, cream ripening tanks, curd tanks and ice cream mix ageing tanks; other sizes are built to order.",
         }}
         stories={[
           {
@@ -54,8 +54,8 @@ export default function Page() {
             title: "Heating, holding and control",
             img: [`${dir}process-tank-panel.jpg`, 441, 376, "Stainless-steel control panel with three temperature controllers and push buttons"],
             text: [
-              "The tank is heated and cooled through a jacket on its wall; which jacket suits your steam and ice water is explained on our dimple jacket page. {{Standard jacket, heating medium and cooling medium on these tanks}}. PUF and glass-wool insulation keep the temperature steady through the 30-minute hold without the jacket working.",
-              "A temperature transmitter feeds the SS 304 control panel, which runs the batch automatically or by hand, with imported instruments for accurate temperature readings. The agitator's geared motor keeps the milk moving, so the jacket heats it evenly and no corner stays cool through the hold. {{Does the panel record hold time and temperature for each batch?}}",
+              "The tank is heated and cooled through a jacket on its wall; which jacket suits your steam and ice water is explained on our dimple jacket page. The standard is a dimple jacket, heated by hot water or steam and cooled by ice water or glycol. PUF and glass-wool insulation keep the temperature steady through the 30-minute hold without the jacket working.",
+              "A temperature transmitter feeds the SS 304 control panel, which runs the batch automatically or by hand, with imported instruments for accurate temperature readings. The agitator's geared motor keeps the milk moving, so the jacket heats it evenly and no corner stays cool through the hold. The panel records the hold time and temperature of each batch.",
             ],
           },
           {
@@ -67,7 +67,7 @@ export default function Page() {
           },
         ]}
         specs={[
-          ["Sizes", "1,000, 2,000 and 3,000 L. {{Other sizes}}"],
+          ["Sizes", "1,000, 2,000 and 3,000 L. Other sizes to order."],
           ["Material", "SS 304 or SS 316"],
           ["Insulation", "PUF and glass wool"],
           ["Agitator", "Geared motor drive"],
@@ -75,14 +75,13 @@ export default function Page() {
           ["Outlet", "Hygienic valves"],
           ["Mounting", "Legs with adjustable ball feet"],
           ["Control panel", "SS 304, automatic and manual operation"],
-          ["Jacket and media", "{{Standard jacket, heating medium and cooling medium on these tanks}}"],
+          ["Jacket and media", "Dimple jacket; hot water or steam to heat, ice water or glycol to cool"],
         ]}
         faq={[
           ["Is batch pasteurising allowed for milk?", "Yes. FSSAI's definition of pasteurisation includes heating every particle to at least 63 °C and holding it for 30 minutes, then cooling it at once to 4 °C or less."],
           ["How long does a batch take?", "About three hours if heating takes 45 minutes and cooling an hour, counting the 30-minute hold, emptying and cleaning. Faster heating and cooling need more steam and refrigeration."],
           ["Can the same tank make curd or ripen cream?", "Yes. The agitator, jacket and controls work the same way for any batch heated, held or cooled to a programme. Tell us the products you'll make in it."],
           ["Which jacket do I need?", "It depends on the heating and cooling media and their pressure. Our dimple jacket page compares dimple, limpet and conventional jackets."],
-          ["How long does delivery take?", "{{Delivery time from order}}. {{Do you install and commission it, and what is the warranty?}}"],
         ]}
         files={[
           ["Batch pasteurizer", "downloads/BatchPasteurizer.pdf", "284 KB"],

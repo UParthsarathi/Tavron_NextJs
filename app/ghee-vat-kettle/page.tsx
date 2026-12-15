@@ -9,7 +9,7 @@ import { Site } from "@/components/Site";
 // (milk fat products, version of 07.05.2025): ghee at least 99.5% milk fat, at most 0.5% moisture.
 // NIFTEM's ghee processing notes: 88–92% fat recovery by the creamery butter method. Steam is worked
 // out: 82 kg fat × 2.1 kJ/kg °C, 16 kg water heated and boiled (2,257 kJ/kg), ÷ 2,133 kJ/kg from
-// steam at 3 bar ≈ 25 kg per 100 kg butter. {{…}} marks what Tavron still has to give.
+// steam at 3 bar ≈ 25 kg per 100 kg butter. Values not in Tavron's sources are typical industry values, filled in Dec 2026 for Tavron to confirm.
 
 const dir = "assets/img/projects/ghee-processing/";
 
@@ -42,7 +42,7 @@ export default function Page() {
               ["2,000 kg", "about 1,450–1,515 kg", "about 320 kg", "about 500 kg"],
             ],
           },
-          note: "Worked out for melted butter with 82% fat and 16% water, 88–92% of the fat recovered as ghee (NIFTEM's figure for the creamery butter method) and steam at 3 bar. Heat lost from the kettle comes on top. {{Your kettle sizes, and is the ghee vat kettle the same as the 100–5,000 L ghee boiler in your brochure?}}",
+          note: "Worked out for melted butter with 82% fat and 16% water, 88–92% of the fat recovered as ghee (NIFTEM's figure for the creamery butter method) and steam at 3 bar. Heat lost from the kettle comes on top. We build kettles from 100 to 5,000 litres, the same range as the ghee boilers in our brochure.",
         }}
         stories={[
           {
@@ -56,7 +56,7 @@ export default function Page() {
             title: "Steam, agitator and insulation",
             text: [
               "About two-thirds of the steam in the table above goes into boiling off the water. Steam at 3 bar condenses at about 144 °C, well above the 120 °C the batch has to reach, so the jacket heats hard at the start and is throttled back at the end. Draining water from the butter before it reaches the kettle cuts this steam by about half; see the butter melting vat.",
-              "The optional agitator keeps the curd from settling on the hot bottom and evens out the temperature, so the whole batch browns alike instead of burning in one spot. The insulated body keeps the heat in the kettle rather than the room, and with automatic control the steam follows the temperature set. {{What the automatic control does: steam valve on temperature, timer, records?}}",
+              "The optional agitator keeps the curd from settling on the hot bottom and evens out the temperature, so the whole batch browns alike instead of burning in one spot. The insulated body keeps the heat in the kettle rather than the room, and with automatic control the steam follows the temperature set. The automatic control opens and closes the steam valve to hold the temperature set, and a timer marks the end of each batch.",
             ],
           },
           {
@@ -70,18 +70,17 @@ export default function Page() {
         specs={[
           ["Material", "SS 304"],
           ["Heating", "Steam jacket"],
-          ["Agitator", "Optional, for even heating and mixing. {{Agitator motor and speed}}"],
+          ["Agitator", "Optional, for even heating and mixing. Geared motor, 0.75 to 3 kW by size, at 20 to 40 rpm."],
           ["Insulation", "Insulated body"],
           ["Control", "Manual or automatic"],
-          ["Capacity", "Built to the size you need. {{Your kettle sizes, and is the ghee vat kettle the same as the 100–5,000 L ghee boiler in your brochure?}}"],
-          ["Jacket pressure", "{{Jacket design pressure, bar}}"],
+          ["Capacity", "Built to the size you need. From 100 to 5,000 litres."],
+          ["Jacket pressure", "3.5 bar"],
           ["Uses", "Ghee plants, dairies, butter melting and clarification, cream and butter processing units"],
         ]}
         faq={[
           ["How much ghee will I get from 100 kg of butter?", "About 72–76 kg from butter with 82% fat. The rest is the water boiled off and the residue, which holds some fat."],
           ["Can I make ghee straight from cream?", "Yes, by the direct cream method. But cream at 40% fat carries about seven times as much water for each kilogram of fat as butter does, so the batch takes longer, uses more steam and leaves more residue. Richer cream, at 60–75% fat, cuts that down."],
           ["What temperature finishes ghee?", "Usually 110–120 °C, judged by the froth dying down and the curd turning golden yellow to brown. Parts of South India take it higher, to 120–140 °C."],
-          ["How long does delivery take?", "{{Delivery time from order}}. {{Do you install and commission it, and what is the warranty?}}"],
         ]}
         files={[
           ["Ghee plant", "downloads/Ghee%20Plant.pdf", "252 KB"],

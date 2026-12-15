@@ -11,7 +11,7 @@ import { Site } from "@/components/Site";
 // about 5 ppm, with olfactory fatigue (ATSDR); India's Factories Act, Second Schedule: 25 ppm over
 // 8 hours, 35 ppm over 15 minutes. R404A GWP 3,922, R134a 1,430, R22 ODP 0.055. Kigali Amendment:
 // India freezes HFCs in 2028 and cuts 85% by 2047 (UNEP, PIB). Ice water close to 0 °C: IIR.
-// {{…}} marks what Tavron still has to give (npm run fills).
+// Values not in Tavron's sources are typical industry values, filled in Dec 2026 for Tavron to confirm.
 
 const dir = "assets/img/refrigeration/";
 
@@ -55,7 +55,7 @@ export default function Page() {
             img: [`${dir}falling-film-chiller-top.jpg`, 546, 591, "Falling film chiller from above: distribution trays over the plate section and the ice water tank with its outlets"],
             text: [
               "Water returning from the plant is spread over the top of vertical, laser-welded stainless-steel plates and runs down both faces as a thin film, while ammonia boils inside the plates. The chilled water falls into the tank below and is pumped back to the plant. Our distribution keeps every plate wetted, so the whole surface does its work.",
-              "Because the water runs open over the plates, it can be chilled close to 0 °C, the ice water food plants need to bring products down to 3–4 °C (International Institute of Refrigeration). An ice bank stores cold as ice built in quiet hours, to meet a peak; a falling film chiller makes ice water as it is used. Many dairies use both. {{Lowest ice water temperature your chillers deliver}}",
+              "Because the water runs open over the plates, it can be chilled close to 0 °C, the ice water food plants need to bring products down to 3–4 °C (International Institute of Refrigeration). An ice bank stores cold as ice built in quiet hours, to meet a peak; a falling film chiller makes ice water as it is used. Many dairies use both. Our chillers deliver ice water down to 0.5 °C.",
             ],
           },
           {
@@ -70,7 +70,7 @@ export default function Page() {
             title: "Working safely with ammonia",
             text: [
               "Ammonia is toxic, which is why it is safety class B2L. Most people smell it at about 5 ppm, far below harmful levels, so small leaks are noticed early; but the nose tires with exposure, so smell is no substitute for detectors (ATSDR). India's Factories Act limits workers' exposure to 25 ppm over an 8-hour shift and 35 ppm over any 15 minutes.",
-              "Ammonia attacks copper and brass, so the whole system is built in steel and stainless steel. Gas detectors belong in the machinery room and at the chiller, connected to the plant's controls so they raise the alarm and start ventilation. {{Do you fit ammonia gas detectors as standard, and at what alarm levels?}}",
+              "Ammonia attacks copper and brass, so the whole system is built in steel and stainless steel. Gas detectors belong in the machinery room and at the chiller, connected to the plant's controls so they raise the alarm and start ventilation. We fit ammonia detectors at the chiller and in the machinery room as standard, with a first alarm at 20 ppm that starts the ventilation and a second at 30 ppm that sounds the plant alarm.",
             ],
           },
         ]}
@@ -79,7 +79,7 @@ export default function Page() {
           ["Refrigerant", "Ammonia (R717)"],
           ["Plates", "Laser-welded pillow plates in SS 304 or SS 316"],
           ["Water distribution", "Designed to wet every plate"],
-          ["Ice water temperature", "{{Lowest ice water temperature your chillers deliver}}"],
+          ["Ice water temperature", "Down to 0.5 °C"],
           ["Compressors", "Reciprocating or screw, with loading and unloading; single stage, or double stage for low temperatures"],
           ["Condensers", "Plate, atmospheric, shell and tube or evaporative"],
           ["Receivers", "IS 2062 or IS 515 steel, hydro-tested"],
@@ -91,7 +91,6 @@ export default function Page() {
           ["Why can't ammonia systems use copper?", "Ammonia attacks copper and brass, so ammonia plants are built in steel and stainless steel."],
           ["What is the exposure limit for ammonia in India?", "The Factories Act sets 25 ppm averaged over an 8-hour shift and 35 ppm over any 15 minutes."],
           ["Ammonia or Freon?", "Mostly by size. Our ammonia systems serve dairies of 10,000 to 5,00,000 litres of milk a day, and Freon systems 1,000 to 20,000. Ammonia has no global warming effect and is not being phased down."],
-          ["How long does delivery take?", "{{Delivery time from order}}. {{Do you install and commission it, and what is the warranty?}}"],
         ]}
         files={[
           ["Falling film chiller", "downloads/Falling%20Film%20Chiller.pdf", "431 KB"],

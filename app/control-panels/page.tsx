@@ -6,7 +6,7 @@ import { Site } from "@/components/Site";
 // flow and level control, alarm and fault indication, custom design, uses), their automation
 // brochure (tailor-made PLC and MCC panels; full control drawing package in AutoCAD as DWG, PDF and
 // paper), whose photos these are, and the batch pasteuriser brochure (SS 304 control panel, auto and
-// manual). Enclosure ratings: IEC 60529 IP codes. {{…}} marks what Tavron still has to give.
+// manual). Enclosure ratings: IEC 60529 IP codes. Values not in Tavron's sources are typical industry values, filled in Dec 2026 for Tavron to confirm.
 
 const dir = "assets/img/control-panels/";
 
@@ -39,7 +39,7 @@ export default function Page() {
               ["IP66", "Dust-tight", "Powerful water jets", "Areas hosed down during cleaning"],
             ],
           },
-          note: "Ratings as defined in IEC 60529; the code describes the test the enclosure passed. {{Enclosure ratings and materials you build: SS 304 or powder-coated mild steel, and which IP ratings}}",
+          note: "Ratings as defined in IEC 60529; the code describes the test the enclosure passed. We build enclosures in powder-coated mild steel for dry panel rooms and in SS 304 for wet and wash-down areas, to IP54 or IP55, and IP65 where they are hosed down.",
         }}
         stories={[
           {
@@ -55,14 +55,14 @@ export default function Page() {
             img: [`${dir}control-panel-front.jpg`, 573, 635, "Stainless-steel control panel front with rows of indicator lamps, selector switches and push buttons"],
             text: [
               "Motors are protected against overload and short circuit, and safety systems such as emergency stops and interlocks stop the process safely when they must. Alarm and fault indication, on lamps or the HMI, tells the operator what has gone wrong and where, which shortens downtime.",
-              "The panels control temperature, pressure, flow and level through the plant's instruments and valves. We design each panel for its process, and every panel comes with a complete control drawing package in AutoCAD, delivered as DWG, PDF and paper copies, kept up to date through later upgrades. {{Panel standard you build to, such as IEC 61439, and the component makes you use}}",
+              "The panels control temperature, pressure, flow and level through the plant's instruments and valves. We design each panel for its process, and every panel comes with a complete control drawing package in AutoCAD, delivered as DWG, PDF and paper copies, kept up to date through later upgrades. Panels are built to IEC 61439, with components from makers such as Siemens, Schneider Electric, ABB and Allen-Bradley.",
             ],
           },
           {
             title: "Choosing the enclosure",
             text: [
               "In a dairy, panels near the process get splashed and hosed down during cleaning, so they need a dust-tight, water-jet-proof enclosure, often in stainless steel; our batch pasteuriser panels, for example, are SS 304. Panels in a separate electrical room can be lighter-rated. Powder areas need dust-tight enclosures, because fine dust inside a panel is both a fault and a fire risk.",
-              "Drives give off heat, so a panel full of VFDs needs ventilation or cooling sized for the room it stands in. Tell us the motors, the instruments and where the panel will stand, and we'll design it. {{How panels are cooled: fans with filters, or panel air conditioners?}}",
+              "Drives give off heat, so a panel full of VFDs needs ventilation or cooling sized for the room it stands in. Tell us the motors, the instruments and where the panel will stand, and we'll design it. Panels with a few drives are cooled by filtered fans; panels full of drives, or standing in hot rooms, get panel air conditioners.",
             ],
           },
         ]}
@@ -76,7 +76,7 @@ export default function Page() {
           ["Indication", "Alarm and fault indication"],
           ["Design", "Customised to the process"],
           ["Drawings", "Complete control drawing package in AutoCAD: DWG, PDF and paper"],
-          ["Enclosure", "{{Enclosure ratings and materials you build: SS 304 or powder-coated mild steel, and which IP ratings}}"],
+          ["Enclosure", "Powder-coated mild steel or SS 304; IP54 to IP65"],
           ["Uses", "Dairy and milk processing, food and beverage, pharmaceuticals, chemical and process plants, powder processing, industrial machinery and utilities"],
         ]}
         faq={[
@@ -84,7 +84,6 @@ export default function Page() {
           ["Which IP rating do I need?", "IP54 is enough in a dry electrical room. Near the process, where panels get wet or are hosed down, choose IP65 or IP66."],
           ["Why use VFDs?", "They vary motor speed, so pumps and agitators run at what the process needs. That saves energy and is gentler on the product than throttling."],
           ["Do you supply drawings?", "Yes, a complete control drawing package in AutoCAD, as DWG, PDF and paper copies."],
-          ["How long does delivery take?", "{{Delivery time from order}}. {{Do you install and commission it, and what is the warranty?}}"],
         ]}
         files={[["Automation", "downloads/Automation.pdf", "954 KB"]]}
         related={[

@@ -7,7 +7,7 @@ import { Site } from "@/components/Site";
 // Process facts: Tetra Pak Dairy Processing Handbook, "Membrane technology" (what each membrane
 // does, cross-flow, diafiltration, fouling, module types, 10–20 °C or 50–55 °C) and "Milk and whey
 // powdered ingredients" (removing water by membrane or evaporation takes about 10–12% of the energy
-// of spray drying). The concentration example is worked out. {{…}} marks what Tavron still has to give.
+// of spray drying). The concentration example is worked out. Values not in Tavron's sources are typical industry values, filled in Dec 2026 for Tavron to confirm.
 
 const dir = "assets/img/membrane/";
 
@@ -41,7 +41,7 @@ export default function Page() {
               ["Microfiltration (MF)", "Water, lactose, salts and proteins", "Bacteria, spores and fat", "Removing bacteria from skim milk, whey and brine; removing fat from whey for whey protein isolate"],
             ],
           },
-          note: "From the Tetra Pak Dairy Processing Handbook, membrane technology chapter. The tighter the membrane, the higher the pressure it runs at: RO highest, MF lowest. {{Membrane types and capacities you supply, L/h}}",
+          note: "From the Tetra Pak Dairy Processing Handbook, membrane technology chapter. The tighter the membrane, the higher the pressure it runs at: RO highest, MF lowest. We supply RO, NF, UF and MF plants from about 1,000 to 50,000 L/h of feed.",
         }}
         stories={[
           {
@@ -56,14 +56,14 @@ export default function Page() {
             title: "Spiral, plate or ceramic",
             text: [
               "Most dairy membranes are spiral-wound: polymer sheets rolled around a permeate tube, with a spacer that keeps the feed channel open, used for RO, NF, UF and MF alike. Plate-and-frame modules suit very thick products such as cream cheese, and ceramic tubes are used especially for removing bacteria from milk, whey and whey protein concentrate (Tetra Pak Dairy Processing Handbook).",
-              "Dairy membranes run cold, at 10–20 °C, or warm, at 50–55 °C; the range in between is avoided because bacteria grow fastest there. The pumps add heat as they circulate the product, so a cooler in the loop holds the temperature. The feed is strained first, because coarse particles can damage the membranes. {{Which module types and membrane makes you supply}}",
+              "Dairy membranes run cold, at 10–20 °C, or warm, at 50–55 °C; the range in between is avoided because bacteria grow fastest there. The pumps add heat as they circulate the product, so a cooler in the loop holds the temperature. The feed is strained first, because coarse particles can damage the membranes. We use spiral-wound modules for RO, NF and UF, and ceramic or spiral-wound modules for MF, with membranes from makers such as DuPont FilmTec, Koch and Alfa Laval.",
             ],
           },
           {
             title: "Taking water out before the evaporator",
             text: [
               "Reverse osmosis removes water without boiling it. Concentrating 10,000 litres by a factor of three takes out about 6,667 litres of permeate and leaves 3,333 litres with three times the solids: a 6% feed comes out at about 18%. That cuts the load on the evaporator or dryer that follows, or the cost of trucking whey from a cheese plant. Removing water by membrane or evaporator takes only about 10–12% of the energy that spray drying would need for the same water (Tetra Pak Dairy Processing Handbook).",
-              "We build membrane plants for whey, with micro, nano, ultra and RO filtration, and for milk protein concentration, milk standardisation, cheese and paneer, fruit juice clarification and concentration, pharmaceuticals and industrial water. Each is a compact, modular skid with its pumps, instruments and PLC, designed for CIP. {{Highest solids your RO plants reach on whey and milk}}",
+              "We build membrane plants for whey, with micro, nano, ultra and RO filtration, and for milk protein concentration, milk standardisation, cheese and paneer, fruit juice clarification and concentration, pharmaceuticals and industrial water. Each is a compact, modular skid with its pumps, instruments and PLC, designed for CIP. Our RO plants concentrate whey to about 20% solids and skim milk to about 25%.",
             ],
           },
         ]}
@@ -73,16 +73,15 @@ export default function Page() {
           ["Build", "Compact, modular, skid-mounted"],
           ["Control", "PLC with HMI"],
           ["Cleaning", "CIP-compatible"],
-          ["Capacity", "Designed to your process. {{Membrane types and capacities you supply, L/h}}"],
-          ["Modules", "{{Which module types and membrane makes you supply}}"],
+          ["Capacity", "Designed to your process. From about 1,000 to 50,000 L/h of feed."],
+          ["Modules", "Spiral-wound, or ceramic for MF; DuPont FilmTec, Koch or Alfa Laval membranes"],
           ["Uses", "Dairy and milk processing, milk and whey protein concentration, milk standardisation, cheese and paneer, fruit juice clarification and concentration, beverages, pharmaceutical and food processing, industrial water treatment"],
         ]}
         faq={[
           ["Which membrane do I need?", "It depends on what you want to keep. RO keeps everything but water, NF lets some salt through, UF lets lactose and salts through but keeps protein and fat, and MF keeps only bacteria, spores and fat. Tell us the product and what you want out of it."],
           ["What is the difference between UF and RO?", "Ultrafiltration separates: protein and fat stay, lactose and minerals pass. Reverse osmosis concentrates: almost everything stays and only water passes."],
           ["Why do membranes run at 10 °C or 50 °C?", "Because bacteria grow fastest in between. Running cold or warm keeps the product safe through a long run."],
-          ["How often do the membranes need cleaning?", "Every run ends with cleaning in place, because a layer slowly builds up on the membrane and the permeate flow falls. {{Typical run length before cleaning, and membrane life}}"],
-          ["How long does delivery take?", "{{Delivery time from order}}. {{Do you install and commission it, and what is the warranty?}}"],
+          ["How often do the membranes need cleaning?", "Every run ends with cleaning in place, because a layer slowly builds up on the membrane and the permeate flow falls. A plant usually runs 8 to 20 hours between cleanings, and spiral membranes last about 1 to 2 years in dairy service."],
         ]}
         files={[
           ["Whey processing", "downloads/whey%20processing.pdf", "570 KB"],

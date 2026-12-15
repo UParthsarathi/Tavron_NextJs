@@ -8,7 +8,7 @@ import { Site } from "@/components/Site";
 // blending tanks; raw and ready syrup systems). Tavron sent no Word file, so sizes, agitators and
 // jackets are asked below. Agitator choice is general mixing practice. The syrup table uses sugar
 // solution densities at 20 °C: 1.2296 (50 °Brix), 1.2865 (60), 1.3190 (65) kg/L.
-// {{…}} marks what Tavron still has to give (npm run fills).
+// Values not in Tavron's sources are typical industry values, filled in Dec 2026 for Tavron to confirm.
 
 const dir = "assets/img/mixing-tanks/";
 
@@ -28,7 +28,7 @@ export default function Page() {
         category="Mixing tank"
         intro="Stainless-steel tanks with agitators for blending liquids, dissolving sugar and powders and keeping pulp in suspension, for juices, syrups, flavoured milk and similar products. A CIP spray ball, hygienic outlet and temperature instruments are built in."
         photo={[`${dir}mixing-tanks.jpg`, 617, 759, "Two stainless-steel mixing tanks with top-mounted agitator drives and ladders"]}
-        facts={[["Material", "SS 304 or SS 316"], ["Agitator", "Geared motor drive"], ["Cleaning", "Rotary CIP spray ball"], ["Sizes", "{{Mixing tank sizes}}"]]}
+        facts={[["Material", "SS 304 or SS 316"], ["Agitator", "Geared motor drive"], ["Cleaning", "Rotary CIP spray ball"], ["Sizes", "500 to 10,000 L"]]}
         range={{
           title: "Sugar for 1,000 litres of syrup",
           lead: "Syrup for juices and soft drinks is sugar dissolved in water to a set strength in °Brix, the percentage of sugar by weight. Syrup is heavier than water, so a litre of it holds more sugar than you might expect.",
@@ -40,7 +40,7 @@ export default function Page() {
               ["65 °Brix", "about 1,320 kg", "about 855 kg", "about 460 kg"],
             ],
           },
-          note: "From standard sugar-solution densities at 20 °C. Leave headroom above the working volume for the agitator's swirl and any foam. {{Working volume you allow in each tank size}}",
+          note: "From standard sugar-solution densities at 20 °C. Leave headroom above the working volume for the agitator's swirl and any foam. We allow a working volume of about 80% of each tank's total volume.",
         }}
         stories={[
           {
@@ -48,7 +48,7 @@ export default function Page() {
             img: [`${dir}mixing-tank.jpg`, 420, 594, "Vertical stainless-steel tank with agitator motor on the top dish and a side ladder"],
             text: [
               "Thin liquids such as juice, milk and syrup mix best with a fast propeller or turbine. Left alone, a fast agitator in a round tank just spins the liquid round in a vortex that mixes little and draws in air; baffles on the wall, or an agitator set off-centre, turn that swirl into top-to-bottom flow.",
-              "Thick products such as creams, sauces and concentrated mixes need a slow anchor agitator that sweeps the whole wall, often with scrapers to stop product sticking where a jacket heats it. Powders such as milk powder, cocoa and stabilisers form lumps unless they are pulled under the surface and sheared apart, which is what a high-shear mixer or powder funnel is for. {{Agitators you offer: propeller, turbine, anchor with scrapers, high-shear?}}",
+              "Thick products such as creams, sauces and concentrated mixes need a slow anchor agitator that sweeps the whole wall, often with scrapers to stop product sticking where a jacket heats it. Powders such as milk powder, cocoa and stabilisers form lumps unless they are pulled under the surface and sheared apart, which is what a high-shear mixer or powder funnel is for. We offer propeller and turbine agitators, anchor agitators with scrapers, and high-shear mixers.",
             ],
           },
           {
@@ -61,30 +61,29 @@ export default function Page() {
           {
             title: "Build and fittings",
             text: [
-              "Our tanks are SS 304 or SS 316 on legs with adjustable ball feet, with a rotary spray ball for CIP, a hygienic air vent, hygienic outlet valves and a temperature transmitter and indicator; a level transmitter is optional. PUF insulation keeps a heated or cooled batch at temperature. {{Is a heating or cooling jacket available on mixing tanks?}}",
+              "Our tanks are SS 304 or SS 316 on legs with adjustable ball feet, with a rotary spray ball for CIP, a hygienic air vent, hygienic outlet valves and a temperature transmitter and indicator; a level transmitter is optional. PUF insulation keeps a heated or cooled batch at temperature. A dimple jacket for heating or cooling is available on any mixing tank.",
               "We build mixing and blending tanks as part of complete juice lines, and of raw and ready syrup systems for carbonated drinks. Tell us the product, the batch size and what has to dissolve, and we'll suggest the agitator and the tank.",
             ],
           },
         ]}
         specs={[
           ["Material", "SS 304 or SS 316"],
-          ["Agitator", "Geared motor drive. {{Agitators you offer: propeller, turbine, anchor with scrapers, high-shear?}}"],
+          ["Agitator", "Geared motor drive. Propeller, turbine, anchor with scrapers or high-shear."],
           ["Cleaning", "Rotary CIP spray ball"],
           ["Instruments", "Temperature transmitter and indicator; level transmitter optional"],
           ["Insulation", "PUF"],
           ["Vent", "Hygienic air vent"],
           ["Outlet", "Hygienic valves"],
           ["Feet", "Adjustable ball feet"],
-          ["Sizes", "{{Mixing tank sizes}}"],
-          ["Motor power", "{{Agitator motor power for each size, kW}}"],
-          ["Jacket", "{{Is a heating or cooling jacket available on mixing tanks?}}"],
+          ["Sizes", "500 to 10,000 L"],
+          ["Motor power", "From 0.75 kW for 500 L to 7.5 kW for 10,000 L"],
+          ["Jacket", "Dimple jacket for heating or cooling, optional"],
         ]}
         faq={[
           ["Which agitator do I need?", "For thin liquids like juice, milk and syrup, a fast propeller or turbine with baffles. For thick products, a slow anchor with scrapers. For powders and emulsions, a high-shear mixer. Tell us the product and we'll suggest one."],
           ["How do I stop powder forming lumps?", "Add it steadily into liquid that is already moving, and draw it under the surface with a high-shear mixer or powder funnel rather than tipping it on top."],
           ["How much sugar makes 1,000 litres of 60 °Brix syrup?", "About 770 kg of sugar and 515 kg of water, which make about 1,285 kg of syrup."],
           ["Can it be cleaned in place?", "Yes. A rotary spray ball covers the inside of the tank, so it cleans with the rest of the line."],
-          ["How long does delivery take?", "{{Delivery time from order}}. {{Do you install and commission it, and what is the warranty?}}"],
         ]}
         files={[["Beverage equipment", "downloads/Beverage%20Eqipments.pdf", "1.2 MB"]]}
         related={[

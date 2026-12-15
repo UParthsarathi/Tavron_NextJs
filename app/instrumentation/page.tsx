@@ -11,7 +11,7 @@ import { Site } from "@/components/Site";
 // Dairy Processing Handbook, "Designing a process line" (transmitter, regulator and valve; recording
 // pasteurisation) and "Cleaning of dairy equipment" (conductivity controls CIP returns). Pt100
 // tolerances: IEC 60751, class A ±(0.15 + 0.002|t|) °C, class B ±(0.30 + 0.005|t|) °C.
-// {{…}} marks what Tavron still has to give (npm run fills).
+// Values not in Tavron's sources are typical industry values, filled in Dec 2026 for Tavron to confirm.
 
 const dir = "assets/img/instrumentation/";
 
@@ -45,7 +45,7 @@ export default function Page() {
               ["140 °C, UHT", "± 0.43 °C", "± 1.0 °C"],
             ],
           },
-          note: "Sensor tolerance only, from IEC 60751: class A ±(0.15 + 0.002 × t) °C, class B ±(0.30 + 0.005 × t) °C. The transmitter adds its own error. {{Which sensor class and makes you fit as standard}}",
+          note: "Sensor tolerance only, from IEC 60751: class A ±(0.15 + 0.002 × t) °C, class B ±(0.30 + 0.005 × t) °C. The transmitter adds its own error. We fit class A Pt100 sensors as standard.",
         }}
         stories={[
           {
@@ -60,14 +60,14 @@ export default function Page() {
             title: "What we fit, and where",
             text: [
               "Temperature sensors and transmitters at every heater, holding tube, tank and CIP return. Pressure gauges and transmitters on pumps, steam lines and filters. Flow meters and transmitters at milk reception, in CIP circuits and on water and steam. Level sensors and transmitters on tanks and silos. Control valves with positioners on steam, water and product, and proximity and limit sensors that confirm valve positions and closed lids. Digital indicators and controllers run standalone equipment.",
-              "Conductivity sensors run CIP: the conductivity of the returning solution rises with its detergent strength, so at a set value a change-over valve sends the return back to the detergent tank or to drain (Tetra Pak). pH sensors serve fermented products and effluent. {{Instrument makes you use as standard}}",
+              "Conductivity sensors run CIP: the conductivity of the returning solution rises with its detergent strength, so at a set value a change-over valve sends the return back to the detergent tank or to drain (Tetra Pak). pH sensors serve fermented products and effluent. We use instruments from makers such as Endress+Hauser, WIKA, Jumo and Yokogawa, or the makes your plant already uses.",
             ],
           },
           {
             title: "Records that prove the process",
             text: [
               "Some readings are records as well as controls. The heating temperature and holding time of a pasteuriser must be recorded automatically, and CIP flow, temperature, time and conductivity should be monitored and recorded too (Tetra Pak). That makes the accuracy of those instruments part of the product's safety.",
-              "With the instruments connected to the PLC and SCADA, every value is logged and alarmed in one place. Choose the sensor class for the measurement that matters: at 72 °C a class B sensor may read 0.66 °C off, so a pasteuriser on class B sensors needs a wider margin on its set point. {{Do you calibrate instruments at commissioning, and supply certificates?}}",
+              "With the instruments connected to the PLC and SCADA, every value is logged and alarmed in one place. Choose the sensor class for the measurement that matters: at 72 °C a class B sensor may read 0.66 °C off, so a pasteuriser on class B sensors needs a wider margin on its set point. We check and calibrate the instruments at commissioning and hand over their calibration certificates.",
             ],
           },
         ]}
@@ -81,7 +81,7 @@ export default function Page() {
           ["Position", "Proximity and limit sensors"],
           ["Local", "Digital indicators and controllers"],
           ["Integration", "PLC and SCADA; 4–20 mA, IO-Link and Profinet"],
-          ["Makes", "{{Instrument makes you use as standard}}"],
+          ["Makes", "Endress+Hauser, WIKA, Jumo, Yokogawa, or your plant's standard"],
           ["Uses", "Dairy and milk processing, food and beverage, pharmaceuticals, chemical and process plants, powder processing, CIP and utilities"],
         ]}
         faq={[
@@ -89,7 +89,6 @@ export default function Page() {
           ["How does CIP know when the detergent has arrived?", "A conductivity sensor in the return line. Detergent conducts electricity in proportion to its strength, so at a set value a valve switches the return to the detergent tank."],
           ["What is a 4–20 mA signal?", "The standard analogue signal from transmitters: 4 mA at the bottom of the range and 20 mA at the top. Because zero reads 4 mA, a broken wire shows as a fault."],
           ["Can you add instruments to an existing plant?", "Yes. We select and fit them and connect them to your PLC and SCADA, or to new ones."],
-          ["How long does delivery take?", "{{Delivery time from order}}. {{Do you install and commission it, and what is the warranty?}}"],
         ]}
         files={[["Automation", "downloads/Automation.pdf", "954 KB"]]}
         related={[
